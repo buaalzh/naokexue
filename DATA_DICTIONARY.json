@@ -1,0 +1,308 @@
+[
+  {
+    "file": "inputs/continuous_1000.txt",
+    "bytes": 42973,
+    "sha256": "b998e1b2c17b86de36207bcdfa6a7a6f9b8a6819982632629ff6cb8cb4a60203",
+    "rows": 1000,
+    "columns": [
+      "x",
+      "y",
+      "target"
+    ]
+  },
+  {
+    "file": "inputs/grid.txt",
+    "bytes": 14640,
+    "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+    "rows": 400,
+    "columns": [
+      "x",
+      "y",
+      "target"
+    ]
+  },
+  {
+    "file": "inputs/train.txt",
+    "bytes": 84032,
+    "sha256": "85fae33b4fb4e39ad72d0040c31cb71511ce0bfa9c17e5f419bc00d091c4d85f",
+    "rows": 2000,
+    "columns": [
+      "x",
+      "y",
+      "target"
+    ]
+  },
+  {
+    "file": "source_data/aggregate_results.csv",
+    "bytes": 3106,
+    "sha256": "dfea85acbd5d43236e3520e67a263a1ac7c151cfc4afea5734e7bb2a199f0987",
+    "rows": 33,
+    "columns": [
+      "task",
+      "condition",
+      "mode",
+      "metric",
+      "n",
+      "mean",
+      "sd",
+      "low",
+      "high"
+    ]
+  },
+  {
+    "file": "source_data/component_predictions.csv",
+    "bytes": 67271,
+    "sha256": "e9e6ce2134fa41297d5f1afea9a0615738c003d8a6789ed4ebdb1a29921afe8e",
+    "rows": 2000,
+    "columns": [
+      "seed",
+      "mode",
+      "index",
+      "target",
+      "probability"
+    ]
+  },
+  {
+    "file": "source_data/continuous_predictions.csv",
+    "bytes": 676197,
+    "sha256": "51146a3248d87880b776adb9bd4344138d702af4f8bb3b276afd57c103479a33",
+    "rows": 20000,
+    "columns": [
+      "seed",
+      "mode",
+      "index",
+      "target",
+      "probability"
+    ]
+  },
+  {
+    "file": "source_data/continuous_scores.csv",
+    "bytes": 1149,
+    "sha256": "e09da6debbed849c9c7a877303d114a3f0e7db84cefecc3cf6fe46f1ece7d892",
+    "rows": 20,
+    "columns": [
+      "seed",
+      "mode",
+      "accuracy",
+      "ce",
+      "quadrant0",
+      "quadrant1",
+      "quadrant2",
+      "quadrant3"
+    ]
+  },
+  {
+    "file": "source_data/counter_per_seed.csv",
+    "bytes": 2218,
+    "sha256": "463826ac257e337a0298b1c11c3be7414deab86091df77386205d99f86a1b16e",
+    "rows": 40,
+    "columns": [
+      "seed",
+      "mode",
+      "stage",
+      "count",
+      "added_mass",
+      "clips",
+      "clip_fraction"
+    ]
+  },
+  {
+    "file": "source_data/feedback_interaction_per_seed.csv",
+    "bytes": 393,
+    "sha256": "163a109b537e37423aeae6ace5555f1ce461648c61ce5dc07b652ddcee124fc4",
+    "rows": 5,
+    "columns": [
+      "seed",
+      "live_ce_benefit",
+      "free_ce_benefit",
+      "interaction"
+    ]
+  },
+  {
+    "file": "source_data/feedback_predictions.csv",
+    "bytes": 309275,
+    "sha256": "e044ceb044f3536a9adc55120e0dd0360c5a1becc9c8a047bd94f7e12eadca78",
+    "rows": 8000,
+    "columns": [
+      "seed",
+      "mode",
+      "feedback",
+      "index",
+      "target",
+      "probability"
+    ]
+  },
+  {
+    "file": "source_data/feedback_scores.csv",
+    "bytes": 816,
+    "sha256": "1a1d5c5b075dfc27a3ca7576d293d72a5411c95e2f7fbe0a3324f8926b454637",
+    "rows": 20,
+    "columns": [
+      "seed",
+      "mode",
+      "feedback",
+      "accuracy",
+      "ce"
+    ]
+  },
+  {
+    "file": "source_data/geometry_per_seed.csv",
+    "bytes": 8876,
+    "sha256": "fd1da710aeb745bea4e726d4473c3937aaf236d573edf7f45c08b8c6adde24a1",
+    "rows": 50,
+    "columns": [
+      "setting",
+      "seed",
+      "mode",
+      "accuracy",
+      "ce",
+      "recall0",
+      "recall1",
+      "positive_fraction",
+      "auc",
+      "signed_margin",
+      "b0",
+      "bx",
+      "by",
+      "xor_component"
+    ]
+  },
+  {
+    "file": "source_data/grid_inputs.txt",
+    "bytes": 14640,
+    "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+    "rows": 400,
+    "columns": [
+      "x",
+      "y",
+      "target"
+    ]
+  },
+  {
+    "file": "source_data/grid_predictions.csv",
+    "bytes": 1412066,
+    "sha256": "cd133f554f8374a2e6db057e6dd29fbde9285af46a27badde9d2db64dbdf8d5e",
+    "rows": 32000,
+    "columns": [
+      "seed",
+      "mode",
+      "probe",
+      "index",
+      "target",
+      "probability"
+    ]
+  },
+  {
+    "file": "source_data/grid_scores.csv",
+    "bytes": 1382,
+    "sha256": "f7ab0eef29b1201cf55a1fc3b43ed3dc6b2865fd7c517e1e0ab9f0cc786c0f8e",
+    "rows": 25,
+    "columns": [
+      "seed",
+      "mode",
+      "accuracy",
+      "ce",
+      "auc",
+      "recall0",
+      "recall1"
+    ]
+  },
+  {
+    "file": "source_data/implementation_parameters.csv",
+    "bytes": 18833,
+    "sha256": "963dfc8f550f496ea7b7269dfc0b512cf8fe19766522249411f8b53874680c37",
+    "rows": 146,
+    "columns": [
+      "category",
+      "parameter",
+      "value",
+      "unit",
+      "scope",
+      "source_ref",
+      "evidence_status",
+      "notes"
+    ]
+  },
+  {
+    "file": "source_data/paired_contrasts.csv",
+    "bytes": 2063,
+    "sha256": "1dc68e87f4b1359c23028f9771ee062b2c9b4dd0576c604c88f3dae877266852",
+    "rows": 15,
+    "columns": [
+      "task",
+      "contrast",
+      "metric",
+      "n",
+      "mean",
+      "sd",
+      "low",
+      "high",
+      "positive",
+      "p_exact"
+    ]
+  },
+  {
+    "file": "source_data/paired_contrasts_per_seed.csv",
+    "bytes": 4137,
+    "sha256": "1e63033e7bb28a43ff47ce684e3280e30c732a0f078f2435d2bec634c9969014",
+    "rows": 70,
+    "columns": [
+      "task",
+      "seed",
+      "comparison",
+      "metric",
+      "value"
+    ]
+  },
+  {
+    "file": "source_data/provenance.json",
+    "bytes": 2153,
+    "sha256": "3daec413b0ef3dea55a10816079e56895aa880d7360f9c8ae6bab00d7122b876"
+  },
+  {
+    "file": "source_data/training_blocks.csv",
+    "bytes": 18133,
+    "sha256": "d461e67619b52cbf26221beeec36bbaa85c44a99374820476ed0971dacabecf2",
+    "rows": 400,
+    "columns": [
+      "seed",
+      "mode",
+      "stage",
+      "end_example",
+      "pre",
+      "post"
+    ]
+  },
+  {
+    "file": "source_data/probe_features.csv",
+    "bytes": 3085007,
+    "sha256": "8a64faf856c6b71f7152d2668303d4303b62401845f26179502a687ba7255d26",
+    "rows": 48000,
+    "columns": [
+      "input1_event",
+      "input2_event",
+      "hidden1_event",
+      "hidden2_event",
+      "seed",
+      "mode",
+      "index",
+      "fit",
+      "target"
+    ]
+  },
+  {
+    "file": "source_data/probe_models.json",
+    "bytes": 22698,
+    "sha256": "62ddaf91581cae10c804fc575f39bf48650ac5d63d9bb6e73ba3b722c259020f",
+    "records": 60,
+    "columns": [
+      "seed",
+      "mode",
+      "probe",
+      "mean",
+      "scale",
+      "coef",
+      "intercept"
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+category,parameter,value,unit,scope,source_ref,evidence_status,notes
+architecture,neurons_per_circuit_population,500,neurons,all current studies,S:261-265;315-330;L1:1,source_and_launch_verified,Each of input1 input2 hidden1 hidden2 output
+architecture,circuit_population_count,5,populations,all current studies,S:315-330,source_verified,Two input and two hidden groups plus one output group
+architecture,total_circuit_neurons,2500,neurons,all current studies,S:315-330;L1:1,derived,Excludes external background spike generators
+architecture,background_groups,20,groups,all current studies,S:332-365,source_verified,Four groups per circuit population
+architecture,background_units_total,10000,spike_source_units,all current studies,S:332-365;L1:1,derived,Each external Poisson group also has N=500
+architecture,neuron_class,BurstPoissonGroup,class,all circuit populations,S:315-330,source_verified,Subclass of NaudGroup with overridden membrane and spike dynamics
+architecture,somatic_event_generation,adaptive_threshold_and_reset,mechanism,all circuit populations,P:45-118,inherited_local_source,Not a Poisson rate sampler
+architecture,stochastic_burst_generation,Bernoulli_from_dendritic_voltage,mechanism,all circuit populations,P:88-108,inherited_local_source,Stochastic second-spike surrogate
+numerics,integration_timestep,0.0001,s,all current studies,DT:31;S:643;SYS:611,inherited_source_and_log_consistent,0.1 ms; deployed feedback log confirms 8000 teaching ticks
+numerics,state_and_weight_precision,float32,type,all current studies,TYPES:157-160,inherited_local_source,AurynFloat AurynState and AurynWeight
+numerics,membrane_integrator,explicit_Euler,method,BurstPoissonGroup,P:45-85;N:39-58,inherited_local_source,Preserve update order and device scheduling
+numerics,trace_decay,exp(-dt/tau),factor,unforced EulerTrace,ET:51-68,inherited_local_source,Despite class name decay is exponential
+numerics,trace_rate_normalization,trace/tau,Hz,event and burst rate estimates,TR:67-69,inherited_local_source,Trace increments are unit events
+neuron,rest_and_reset_potential,-70,mV,all circuit populations,N:63-64,inherited_local_source,
+neuron,baseline_threshold,-50,mV,all circuit populations,N:66,inherited_local_source,
+neuron,threshold_time_constant,27,ms,all circuit populations,N:69,inherited_local_source,
+neuron,event_threshold_jump,2,mV,first somatic spike,N:70;P:98-101,inherited_local_source,Second spike does not increment threshold
+neuron,somatic_time_constant,16,ms,all circuit populations,N:73,inherited_local_source,
+neuron,somatic_capacitance,370,pF,all circuit populations,N:74,inherited_local_source,
+neuron,somatic_adaptation_time_constant,100,ms,all circuit populations,N:76,inherited_local_source,
+neuron,somatic_adaptation_amplitude,-200,pA,all circuit populations,N:77;P:50,inherited_local_source,Multiplies dimensionless wsoma
+neuron,somatic_adaptation_event_increment,1,dimensionless,first somatic spike,P:101;114-116,inherited_local_source,Not incremented on surrogate second spike
+neuron,dendritic_time_constant,7,ms,all circuit populations,N:80,inherited_local_source,
+neuron,dendritic_capacitance,170,pF,all circuit populations,N:81,inherited_local_source,
+neuron,dendritic_adaptation_time_constant,30,ms,all circuit populations,N:83,inherited_local_source,
+neuron,dendritic_adaptation_coefficient,-13,nS,all circuit populations,N:84;P:55,inherited_local_source,Multiplies wdend in voltage units
+neuron,initial_dendritic_adaptation,0.0001,V,all circuit populations,N:160,inherited_local_source,Not initialized to zero
+neuron,initial_somatic_adaptation,0,dimensionless,all circuit populations,N:159,inherited_local_source,
+neuron,initial_dendritic_voltage,-70,mV,all circuit populations,N:158,inherited_local_source,
+neuron,initial_somatic_voltage_mean,-70,mV,all circuit populations,S:850,source_verified,Gaussian random_mem
+neuron,initial_somatic_voltage_sd,5,mV,all circuit populations,S:850;NG:81-84,source_and_inherited,
+neuron,absolute_refractory_counter,200,ticks,first and second spikes,P:28;98;112,derived_from_inherited,20 ms at dt=0.1 ms; counter decremented before spike check
+neuron,burst_sigmoid_midpoint,-57,mV,all circuit populations,P:30;90,inherited_local_source,Overrides parent e_dend=-38 mV
+neuron,burst_sigmoid_scale,6,mV,all circuit populations,N:92-93;AV:438-446,inherited_local_source,p=1/(1+exp(-(Vd+57mV)/6mV))
+neuron,pending_burst_counter,int((0.005+u*0.010)/dt),ticks,successful burst draw,P:104-110,inherited_local_source,u uniform on [0;1); decrement-before-check determines exact ISI
+neuron,second_spike_reset_membrane,false,boolean,surrogate burst spike,P:110-116,inherited_local_source,Only emission and refractory reset are active
+neuron,parent_regenerative_and_bAP_terms,absent,implementation,BurstPoissonGroup,P:45-85;N:184-205,inherited_local_source,Do not import unmodified NaudGroup nonlinear coupling equations
+synapse,AMPA_time_constant,5,ms,soma and dendrite,N:96-148,inherited_local_source,
+synapse,GABA_time_constant,10,ms,soma and dendrite,N:96-148,inherited_local_source,
+synapse,NMDA_time_constant,100,ms,soma and dendrite,N:96-148,inherited_local_source,NMDA contribution disabled by amplitude ratio
+synapse,NMDA_to_AMPA_current_amplitude_ratio,0,ratio,all circuit populations,S:848-849;LC:89-105,source_and_inherited,Effective A_AMPA=1 and A_NMDA=0
+synapse,excitatory_reversal_potential,0,mV,soma and dendrite,N:134;140,inherited_local_source,
+synapse,inhibitory_reversal_potential,-80,mV,soma and dendrite,N:65;142-148,inherited_local_source,
+synapse,dendritic_synapse_reversal_factor,Erev_minus_parent_mem,implementation,inspected inherited synapse classes,LC:71;EC:58,inherited_binding_unresolved,Uses somatic mem not Vd in local implementation
+connectivity,forward_connection_probability,0.2,probability,all forward matrices,S:443;L1:1,derived,Formula 0.05*2000/N
+connectivity,expected_indegree_per_source_group,100,edges,all forward and feedback matrices,S:443;509;L1:1,derived,Expected not fixed degree
+connectivity,plastic_forward_matrix_count,6,matrices,all current joint-training studies,S:451-461;492-496,source_verified,Four input-hidden and two hidden-output
+connectivity,initial_forward_exc_weight,0.234,Auryn_weight,all six forward excitatory matrices,S:444-461;492-496,derived,1.3*0.18; actual storage float32
+connectivity,fixed_forward_inh_weight,0.25,Auryn_weight,six forward inhibitory event matrices,S:445-447;477-503,derived,2.5*0.1
+connectivity,feedback_connection_probability,0.2,probability,four output-hidden burst matrices,S:507-520,derived,p_fb=p_ff
+connectivity,output_to_hidden1_feedback_exc_weight,0.26,Auryn_weight,fixed burst feedback,S:507;512-513,source_verified,Targets g_ampa_dend
+connectivity,output_to_hidden1_feedback_inh_weight,0.06,Auryn_weight,fixed burst feedback,S:508;518-519,source_verified,Targets g_gaba_dend
+connectivity,output_to_hidden2_feedback_exc_weight,0.026,Auryn_weight,fixed burst feedback,S:514-515,derived,0.1*0.26
+connectivity,output_to_hidden2_feedback_inh_weight,0.27,Auryn_weight,fixed burst feedback,S:520-521,derived,4.5*0.06
+connectivity,feedback_weight_transport_or_learning,none,implementation,four output-hidden burst matrices,S:506-521;T:92-102,source_verified,Separately constructed fixed sparse projections not forward copies
+noise,input_soma_exc_and_inh_rate,500,Hz_per_stream,input1 and input2,S:333;356-364,derived,One-to-one background connections
+noise,input_soma_exc_and_inh_weight,0.35,Auryn_weight,input1 and input2,S:376-401,source_verified,E and I equal weights
+noise,hidden_soma_exc_and_inh_rate,150,Hz_per_stream,hidden1 and hidden2,S:333;343-350,derived,
+noise,hidden_soma_exc_weight,0.385,Auryn_weight,hidden1 and hidden2,S:406;418,derived,1.1*0.35
+noise,hidden_soma_inh_weight,0.49,Auryn_weight,hidden1 and hidden2,S:409;421,derived,1.4*0.35
+noise,output_soma_exc_and_inh_rate,150,Hz_per_stream,output,S:333;336-337,derived,
+noise,output_soma_exc_and_inh_weight,0.35,Auryn_weight,output,S:430-434,source_verified,
+noise,dendrite_exc_and_inh_rate,500,Hz_per_stream,all five populations,S:338-365,derived,
+noise,dendrite_exc_and_inh_weight,0.05,Auryn_weight,all five populations,S:378-439,source_verified,
+plasticity,input_hidden_eta,0.008,code_learning_rate,four hidden afferent excitatory matrices,S:177;451-461,derived,2*4e-3
+plasticity,hidden_output_eta,0.004,code_learning_rate,two output afferent excitatory matrices,S:176;492-496,derived,2*2e-3
+plasticity,weight_min,0,Auryn_weight,all plastic forward matrices,B:57-59,inherited_local_source,
+plasticity,weight_max,1,Auryn_weight,all plastic forward matrices,S:179;451;A:123-125,source_verified,Clip after combined signed and tonic update
+plasticity,presynaptic_event_trace_tau,0.1,s,all plastic forward matrices,S:180;E:43-44,source_and_inherited,
+plasticity,postsynaptic_event_and_burst_trace_tau,2,s,all plastic forward matrices,S:909-911;L1:1,source_and_launch_verified,alpha overrides inherited defaults
+plasticity,event_burst_detector_trace_tau,0.016,s,presynaptic and postsynaptic detectors,E:37-39;B:44-49;T:17-22,inherited_and_patched_source,
+plasticity,event_burst_detector_threshold,exp(-1),trace_value,spike classification,B:49;A:140;157,inherited_and_patched_source,Strict less-than for event and greater-than for second spike
+plasticity,minimum_homeostatic_event_rate,2,Hz,all plastic forward matrices,S:42;914;A:74-80,source_verified,Soft plasticity term not hard activity clamp
+plasticity,maximum_homeostatic_event_rate,10,Hz,all plastic forward matrices,S:41;913;A:89-92,source_verified,Overrides Adaptive constructor max_rate=12
+plasticity,bias_eta_declared,0.0001,code_learning_rate,BiasIdentityConnection,S:178;406;430,source_verified,Inactive because bias plasticity is false
+plasticity,bias_plasticity,false,boolean,all current studies,S:635-637;731-734,source_verified,
+plasticity,signed_hidden_flip_flag,0,integer,593381/384/387,S:170;466-473;L1:1,source_and_launch_verified,No polarity inversion requested
+tonic,delta,0.01982292762365659,coefficient,all tonic modes,S:171;L1:1,source_and_launch_verified,
+tonic,mode_reference,0,mode_id,593381 and reused arms,K:10;W381:27,source_verified,No added tonic term
+tonic,mode_full,1,mode_id,593381,K:21-23;W381:27,source_verified,delta*v_i
+tonic,mode_mean_only,3,mode_id,593387,K:14-19;W387:84,source_verified,delta*mean(v)
+tonic,mode_centered,4,mode_id,593381/384,K:14-19;W381:27;W384:79,source_verified,delta*(v_i-mean(v))
+tonic,mode_centered_reassigned,5,mode_id,593381,K:14-19;W381:27,source_verified,Half-pool cyclic reassignment of centered values
+tonic,afferent_pool,actual_input1_edges_then_input2_edges,ordering,one postsynaptic hidden neuron,A:101-107;S:462-465,source_verified,Sparse realized edge pool; not population-wide mean
+tonic,reassignment,(i+floor(M/2))_mod_M,index_mapping,modes 2 and 5,K:18;21-22,source_verified,Deterministic permutation
+tonic,trigger,postsynaptic_event_only,condition,plasticity enabled,A:99;140-151;K:10,source_verified,No tonic increment on detected second spike
+tonic,cached_trace_initial_value,0,trace_units,configured hidden afferent matrices,AH:59-61,source_verified,
+tonic,cached_trace_refresh,connection_evolve,phase,configured hidden afferent matrices,A:173-181;SYS:506-519,source_verified,Signed update reads current trace instead
+input,input_current_mapping,-350+500*x,pA,input1 and input2,S:596-597;683-685,source_verified,x in [0;1]; current divided by Cs for injection
+input,input_coordinate_range,0_to_1,dimensionless,TRAIN and grid,S:143,source_verified,0.5 explicitly rejected
+input,input_Poisson_rate_mapping,none,implementation,task input encoding,S:683-697,source_verified,Task input is somatic current not an assigned Poisson rate
+input,baseline_output_dendritic_current,400,pA,output,S:540,source_verified,Remains when teacher-specific current is reset
+input,baseline_hidden2_dendritic_current,500,pA,hidden2,S:541,source_verified,
+input,baseline_hidden1_dendritic_injector,0,pA,hidden1,S:527-549,source_verified,No nonzero baseline assignment
+teacher,base_deflection,1000,pA,output dendritic teacher,S:857,source_verified,Piecewise rule in METHODS_FACTS section 6
+teacher,rate_tolerance,1,Hz,output dendritic teacher,S:859,source_verified,Piecewise boundaries at 3 and 9 Hz
+teacher,recomputations_per_example,1,count,teaching interval,S:641;736-743,source_verified,
+teacher,injection_normalization,Iteach/Cd,V_per_s,output dendritic teacher,S:879,source_verified,Teacher does not directly set burst probability
+evaluation,native_probability,clip((mean_event_rate-2)/8;0.01;0.99),probability,all native endpoints,S:813-818,source_verified,Terminal 2-second trace at end of each 8-second input
+evaluation,probability_lower_bound,0.01,probability,all native endpoints,S:816;900-903,source_verified,
+evaluation,probability_upper_bound,0.99,probability,all native endpoints,S:816;900-903,source_verified,
+evaluation,decision_probability_threshold,0.5,probability,all native endpoints,collect_native_feedback_593384.py:54-59,source_verified,Positive when greater than or equal
+evaluation,equivalent_event_rate_threshold,6,Hz,all native endpoints,S:816;collect_native_feedback_593384.py:59,derived,
+evaluation,loss,binary_cross_entropy_natural_log,nats,all native endpoints,S:817;904,source_verified,
+schedule,seeds,65301_to_65305,seed_ids,593381/383/384/387,W381:11;W383:19;W384:66;W387:73,source_verified,A odd seeds; N even seeds
+schedule,training_stage_count,2,stages,593381/384/387,W381:16-24;W384:71-79;W387:79-91,source_and_launch_verified,New process for stage two
+schedule,examples_per_training_stage,2000,examples,593381/384/387,L1:1;L2:1;W384:74;W387:84,source_and_launch_verified,Exactly same ordered TRAIN in both stages
+schedule,total_training_exposures,4000,examples,each final trained model,W381:21-22,derived,2000 distinct inputs repeated; not uninterrupted training
+schedule,example_duration_nominal,8,s,all current studies,L1:1,launch_verified,
+schedule,prediction_duration_nominal,7.2,s,each training example,S:639,derived,Stored float32 then duration-to-tick truncation
+schedule,teaching_duration_nominal,0.8,s,each training example,S:640,derived,One output-teacher computation
+schedule,prediction_ticks,71999,ticks,each training example,S:639;SYS:611;CLOCK:8-11,derived_from_documented_clock,7.1999 seconds
+schedule,teaching_ticks,8000,ticks,each training example,S:643;SYS:611;LOG384:7,source_and_log_verified,0.8 seconds exactly on simulation clock
+schedule,total_training_example_ticks,79999,ticks,each training example,S:639-644;SYS:611,derived,7.9999 seconds not exactly 8 seconds
+schedule,evaluation_example_ticks,80000,ticks,each evaluation input,S:812;SYS:611,derived,Unsplit 8-second run
+schedule,burn_in,6,s,every training and replay process,S:647;L1:1,derived,3*alpha with plasticity off
+schedule,pretraining_corner_exposures,4,examples,every process including numex0,S:649-668,source_verified,Order 00 10 01 11; 8 seconds each
+schedule,posttraining_corner_exposures,4,examples,every process including numex0,S:759-790,source_verified,Order 00 10 01 11; 8 seconds each
+schedule,stage_grid_start_local_clock,16069.8,s,2000-example training process,S:647-668;759-812;SYS:611,derived,Includes both corner blocks
+schedule,stage_total_simulated_duration,19269.8,s,2000-example process with grid,S:647-820;SYS:611,derived,Not wall runtime
+schedule,replay_start_local_clock,70,s,numex0 frozen process,S:647-668;759-812,derived,Burn-in plus two corner blocks
+schedule,replay_grid_start_local_clock,16070,s,2400-input frozen process,R:50-52;S:812,derived,After 2000 teacher-free TRAIN inputs
+schedule,replay_total_simulated_duration,19270,s,2400-input frozen process,R:50-52;S:647-820,derived,
+restart,restored_weight_array_count,6,arrays,stage two and frozen replay,S:611-624,source_verified,No membrane trace adaptation counter or RNG-state checkpoint
+restart,hidden_freeze_flag,0,integer,593381/384/387 second stage,L2:1;W384:22;W387:28,source_and_launch_verified,All hidden and output excitatory matrices remain plastic in teaching windows
+restart,resume_learning_flag,1,integer,second training stage only,L2:1;W384:22;W387:28,source_and_launch_verified,Frozen replay has numex0 and does not resume learning
+data,TRAIN_generator,NumPy_Generator_PCG64,algorithm,TRAIN,G:24-30,generator_reproduced_exactly,
+data,TRAIN_generator_seed,63700,seed,TRAIN,G:24,generator_reproduced_exactly,
+data,TRAIN_rows,2000,rows,TRAIN,G:25-30,local_array_verified,500 blocks each containing all four quadrants
+data,TRAIN_rows_per_quadrant,500,rows,TRAIN,G:25-30,derived_and_local_array_verified,
+data,grid_generator_seed,63799,seed,grid order,G:31-35,generator_reproduced_exactly,
+data,grid_coordinates,(arange(20)+0.5)/20,dimensionless,each axis,G:32,local_array_verified,20 midpoints from 0.025 to 0.975
+data,grid_rows,400,rows,known grid,G:32-35,local_array_verified,100 per quadrant; no exact TRAIN overlap
+data,replay_rows,2400,rows,593381/384/387,R:50-52;W381:37,all_35_replays_verified,First 2000 TRAIN then 400 grid
+data,transfer_generator_seed,72001,seed,593383 reused inputs,G1000:6,generator_reproduced_exactly,NumPy default_rng
+data,transfer_rows,1000,rows,593383,G1000:7-15;W383:63,all_20_prediction_inputs_verified,250 per quadrant; global permutation
+data,task_label,XOR(x>0.5;y>0.5),binary,all current primary studies,G:29;32;S:144,source_verified,Historical XNOR experiments are distinct
+feedback_control,prior_free_window,8000,ticks,593384 training,F:29-35;S:643,source_and_log_verified,Half-open interval [t0-W;t0)
+feedback_control,replay_window,8000,ticks,593384 training,F:37-49;S:643,source_and_log_verified,Preserves source identities and relative offsets from prior window
+feedback_control,live_feedback_during_teaching,blocked,condition,593384 free-reference arm,T:83-89,source_verified,All four burst feedback pathways; teacher and output learning retained
+feedback_control,rate_matched,false,boolean,593384,NATIVE_FEEDBACK_INTERACTION_PROTOCOL_593384.md:14-17,protocol_and_source,Rate and timing can both change
+runtime,OMP_NUM_THREADS,1,threads,worker environment,W383:15-18;W384:10-11,worker_source_verified,Direct executable launches not mpirun commands
+monitor,rate_monitor_bin,0.4,s,all current studies,S:555-568;L1:1,derived,durex/20; native endpoint instead uses terminal event trace
+inference,seed_replicates,5,paired_seeds,current comparison families,NATIVE_CONFIRMATION_PROTOCOL_593381.md:37-38,protocol_verified,Do not use input points as independent replicate count
+inference,minimum_two_sided_exact_signflip_p,0.0625,p_value,n=5 paired seeds,NATIVE_CONFIRMATION_PROTOCOL_593381.md:37-38,protocol_and_math,No exact p<0.05 claim
+provenance,inherited_library_binding,unresolved,status,full executable reproduction,METHODS_FACTS.md:section_11,audit_boundary,Eight-file patched-source manifest does not independently hash inherited libraries

@@ -1,0 +1,3036 @@
+{
+  "resource": "Online Resource 3: code and reproducibility",
+  "files": [
+    {
+      "file": "ARTICLE_INFORMATION.txt",
+      "bytes": 316,
+      "sha256": "d4b108065f9ed1adf066fda1151c66b44c260db00f9d3c7e8c135dc432a5492e",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "DATA_DICTIONARY.json",
+      "bytes": 6715,
+      "sha256": "b7b8a9e448a70097ce8ebecb8c1de6fd4717450c194696cfc7623927ce0b757d",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "DATA_DICTIONARY.md",
+      "bytes": 11768,
+      "sha256": "6d784018cfff9b81c0b91389ca80dcd1d27990b3564d4e9a591083193253a78e",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "LICENSES.md",
+      "bytes": 2904,
+      "sha256": "befd3fc6e27fb5b12bf4fbd2487bd3c5bf8f6b36abb79712ee7433cedfa251d0",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "PORTABLE_METADATA.json",
+      "bytes": 3151,
+      "sha256": "57c4e846cfbe0fe815246ef83f065297aab497e9c28974d342800da619f56e26",
+      "origin": "portable metadata export record"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2121,
+      "sha256": "bdb3031d6c6ab0d7b5536863edac026bc38e41f97d1cf7ac04d32292dc94b9ac",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "REPRODUCTION.md",
+      "bytes": 6686,
+      "sha256": "082e8d9fbf1ac5de9e6c5b4fa3ece99bbd81e35a63679d53127543636edf4390",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "code/audit_panel_alignment.py",
+      "bytes": 40297,
+      "sha256": "0ac6e3aa71b4f27c35880bf96f535191566b0884fd6857e105149b43704777b9",
+      "origin": "nature-skills 0.1.0 nature-figure/scripts/audit_panel_alignment.py (Apache-2.0)"
+    },
+    {
+      "file": "code/build_figures.py",
+      "bytes": 4924,
+      "sha256": "b4f7761e9a28b18270142544c90a8c4e54678cc6ab1339868ac8285725e98f2b",
+      "origin": "paper_rewriting_output/build_figures.py"
+    },
+    {
+      "file": "code/publication_figures.py",
+      "bytes": 25725,
+      "sha256": "90c7619c4aa3c5844f9f264797c81910e2c8f641fd8b7d79ef33839ee2b550db",
+      "origin": "paper_rewriting_output/publication_figures.py"
+    },
+    {
+      "file": "code/reproduce_hidden_probe.py",
+      "bytes": 4688,
+      "sha256": "85a638a90bb75342deb520369771ac9c37304991d080ac6e595a451428beab18",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "inputs/continuous_1000.txt",
+      "bytes": 42973,
+      "sha256": "b998e1b2c17b86de36207bcdfa6a7a6f9b8a6819982632629ff6cb8cb4a60203",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/data/replay.txt"
+    },
+    {
+      "file": "inputs/grid.txt",
+      "bytes": 14640,
+      "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+      "origin": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/grid.txt"
+    },
+    {
+      "file": "inputs/train.txt",
+      "bytes": 84032,
+      "sha256": "85fae33b4fb4e39ad72d0040c31cb71511ce0bfa9c17e5f419bc00d091c4d85f",
+      "origin": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/train.txt"
+    },
+    {
+      "file": "licenses/AUTHOR_CODE_MIT.txt",
+      "bytes": 1082,
+      "sha256": "9048fea44b9c45d30765d72cfdc585f0f06f531840ea9a4b61732a25924aa877",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "licenses/DATA_CC_BY_4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "licenses/nature-skills_APACHE-2.0.txt",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "origin": "installed nature-skills 0.1.0 LICENSE (helper bytes matched)"
+    },
+    {
+      "file": "native_check/Dockerfile",
+      "bytes": 326,
+      "sha256": "6b5a0c0f1c5bb08b4a6a491c4d8ee07c2ca4802f902eb95d37fbb56c4a1a3d0f",
+      "origin": "paper_rewriting_output/submission_support/native_check/Dockerfile"
+    },
+    {
+      "file": "native_check/VALIDATION.md",
+      "bytes": 3827,
+      "sha256": "11337842de93f9e60fad673efa0cf06ebe1a59dee4cd5802db22c29d38e76f65",
+      "origin": "paper_rewriting_output/submission_support/native_check/VALIDATION.md"
+    },
+    {
+      "file": "native_check/build_auryn.txt",
+      "bytes": 121610,
+      "sha256": "0c7518126030a97c5d8cd43cc2388b0dab2109a14bf1764b7f099891da854cc9",
+      "origin": "paper_rewriting_output/submission_support/native_check/build_auryn.txt"
+    },
+    {
+      "file": "native_check/build_simulator.txt",
+      "bytes": 23546,
+      "sha256": "a7520c71576600f6327f3544ff902d9a343bfa2f66db0c13f9bf36a7aef6e05b",
+      "origin": "paper_rewriting_output/submission_support/native_check/build_simulator.txt"
+    },
+    {
+      "file": "native_check/cmake_version.txt",
+      "bytes": 91,
+      "sha256": "6c08f840b67782da73a6fe113b64712615441722b15cd2723062dd4cc00a10d8",
+      "origin": "paper_rewriting_output/submission_support/native_check/cmake_version.txt"
+    },
+    {
+      "file": "native_check/compiler.txt",
+      "bytes": 246,
+      "sha256": "9eaf9b7f4b11c2e84e2478c2ceb0e4f48f4ba88565bcfc832b3bce49847dda6d",
+      "origin": "paper_rewriting_output/submission_support/native_check/compiler.txt"
+    },
+    {
+      "file": "native_check/configure.txt",
+      "bytes": 1404,
+      "sha256": "cab27810b177193c895c0648abbb0e251cd011e3f6c291d3b48d0125bea7ff91",
+      "origin": "paper_rewriting_output/submission_support/native_check/configure.txt"
+    },
+    {
+      "file": "native_check/container_identity.json",
+      "bytes": 354,
+      "sha256": "a95467da20a309b6d8ebb5c08857e1a0466321a28ebe7cee33e7ac1576608de1",
+      "origin": "paper_rewriting_output/submission_support/native_check/container_identity.json"
+    },
+    {
+      "file": "native_check/linked_libraries.txt",
+      "bytes": 1527,
+      "sha256": "768ec65214d7b2379186907d77fa3d83518e8f6fd2db77dd1dcc34ec045ad52a",
+      "origin": "paper_rewriting_output/submission_support/native_check/linked_libraries.txt"
+    },
+    {
+      "file": "native_check/mpi_version.txt",
+      "bytes": 80,
+      "sha256": "4534cc2d3e419b5fe66cb6e6fb0adecbbf92958d8cf5b04e1208d3f165dea9a1",
+      "origin": "paper_rewriting_output/submission_support/native_check/mpi_version.txt"
+    },
+    {
+      "file": "native_check/native_smoke.py",
+      "bytes": 7452,
+      "sha256": "b3ef6cef0e97ea07cb0bc2810705044b019072aa63ab85ec7bf2bbab541a1c1f",
+      "origin": "paper_rewriting_output/submission_support/native_check/native_smoke.py"
+    },
+    {
+      "file": "native_check/packages.txt",
+      "bytes": 12370,
+      "sha256": "767035dc60515f644998784702510ebc9fe1cb7e4e84087f345791dceb109c7a",
+      "origin": "paper_rewriting_output/submission_support/native_check/packages.txt"
+    },
+    {
+      "file": "native_check/plot_rebuild_checks.json",
+      "bytes": 2277,
+      "sha256": "c672884362ae1d8689bb05313e7fcf45ca33d4f35f0b386ebe05e2d2bc68cc62",
+      "origin": "paper_rewriting_output/submission_support/native_check/plot_rebuild_checks.json"
+    },
+    {
+      "file": "native_check/result.json",
+      "bytes": 59499,
+      "sha256": "6ee29975bbdfc24d34e13e57e2c30eebbb59392021d54847f8ce54b09eedc4a6",
+      "origin": "paper_rewriting_output/submission_support/native_check/result.json"
+    },
+    {
+      "file": "probe_resources/README.md",
+      "bytes": 2145,
+      "sha256": "9a955afd4fe29a55e4f0d777834fef7a61f5b961d98365a8430990d6e30390c0",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m0_hidden1.txt.gz",
+      "bytes": 251597,
+      "sha256": "51e528d8454b804d60f134f65ffa12573c681904606b719ee4d393da73131180",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m0_hidden2.txt.gz",
+      "bytes": 274670,
+      "sha256": "b3e74282962398e13121c10ef3e535b161be5dc8f6b12f8e750a4223c3360abb",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m1_hidden1.txt.gz",
+      "bytes": 266437,
+      "sha256": "fe22cf571b14dce530b9d4b1c157889b5224eef44847523f3ecfbbde65334aed",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m1_hidden2.txt.gz",
+      "bytes": 280349,
+      "sha256": "eec6c4875f7513971814a3128d64d5f8e6267862166409760f933d5e7ceb78ad",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m4_hidden1.txt.gz",
+      "bytes": 255539,
+      "sha256": "46011bf08d2c077a5e3e2554bb3c353c1aaf0b63ed4bc78d3ecf157e4ed1a18b",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m4_hidden2.txt.gz",
+      "bytes": 277820,
+      "sha256": "c8ba13afd047fa14eb8cd2bbabada835e2a778465073f773cb67adf7059542a5",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m5_hidden1.txt.gz",
+      "bytes": 245969,
+      "sha256": "61b491ef7423b0d0af54df3750bd659f70400c290822662d1ca38889a5239a04",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65301_m5_hidden2.txt.gz",
+      "bytes": 272432,
+      "sha256": "367db17f3709fee370636ec67192e4961149fe5866b97438443611d20eed399f",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m0_hidden1.txt.gz",
+      "bytes": 251890,
+      "sha256": "b9b4c1eb82bc84b5f16b8eb17c82fcdf9e0bf9c1f01713531bfa650791bf00d5",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m0_hidden2.txt.gz",
+      "bytes": 274607,
+      "sha256": "6999832647b9569c43f181c29d3173e945595fdc8285ac204089f013621603de",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m1_hidden1.txt.gz",
+      "bytes": 265315,
+      "sha256": "b0300618ed90e2dd6eb60f90fe33d4b07145d322353ba6cfdd7e7713bf6749c8",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m1_hidden2.txt.gz",
+      "bytes": 280275,
+      "sha256": "9ea6018d0a933f1a3d7e43c5cc082a68df18f3695a783bd5f7f2b07fcc592ab5",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m4_hidden1.txt.gz",
+      "bytes": 257855,
+      "sha256": "88267f17141d26f63e34137a45d97c0d6872de5faac9425cd749d7f24d931d63",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m4_hidden2.txt.gz",
+      "bytes": 275580,
+      "sha256": "3ef270dea64d5f4f4d2bad1b7810329d48caed96ad4783081bbc5adaad652baa",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m5_hidden1.txt.gz",
+      "bytes": 247454,
+      "sha256": "0d83088fa915e54d9e240222f9284f945251d941db881fcce34ba764e2688f87",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65302_m5_hidden2.txt.gz",
+      "bytes": 272266,
+      "sha256": "acdb1d1a1a63f2b31e3b7bb561ffe03320679422d4878aa66592c6c50cb48589",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m0_hidden1.txt.gz",
+      "bytes": 251251,
+      "sha256": "697736a1ef6375093ad111ac9cd45e164a58fab58068acf2fb426f2686522bd2",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m0_hidden2.txt.gz",
+      "bytes": 274238,
+      "sha256": "0a69a817edc5e64ba8cd8010b3f76989438d9c40bb3e34c6dbe15f9ef6829919",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m1_hidden1.txt.gz",
+      "bytes": 264552,
+      "sha256": "d0b38386425b56519f05cf83683aa091ebe23b1d7dbdb9377d907ea2fd0b1e18",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m1_hidden2.txt.gz",
+      "bytes": 280112,
+      "sha256": "636e67d497167cfe859382e05f7013b5ec3c34ddd014baf5423c376445b58fd4",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m4_hidden1.txt.gz",
+      "bytes": 256729,
+      "sha256": "3ad58621314eceb973a4dbefb5a95c93cfbf72d61c54a071364e752723fde654",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m4_hidden2.txt.gz",
+      "bytes": 277197,
+      "sha256": "46096028681787e413b8983b68ee685498eee2c58b8d3c483a5d4babb6f137dd",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m5_hidden1.txt.gz",
+      "bytes": 245276,
+      "sha256": "becb3c55c447c1935f39cb5929cc95f735aee4b3c62cfb6dd105486b94cf471d",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65303_m5_hidden2.txt.gz",
+      "bytes": 272120,
+      "sha256": "5c84b8c97c9b61dc7da863e84bd750aed275427f82f2167335fae2153896773c",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m0_hidden1.txt.gz",
+      "bytes": 250714,
+      "sha256": "fddad087e249262bb0eb5a72b2aad93eace1d1d71e39399e4bb6b209bf01ec43",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m0_hidden2.txt.gz",
+      "bytes": 274892,
+      "sha256": "603b8ad52d9b4e22d7bbbf786ec830fffc3b7a2c21683c379e2b0703df00cdcb",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m1_hidden1.txt.gz",
+      "bytes": 264605,
+      "sha256": "aa76e2ab17246fa4682fd60200935e3f105710943ae389aa8f4da996cf2a1e49",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m1_hidden2.txt.gz",
+      "bytes": 280160,
+      "sha256": "abb2f9fb4ce8c6127aae2d57a7f2d4b4c139326b1b8788b7ef1f9c8d116cc501",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m4_hidden1.txt.gz",
+      "bytes": 255889,
+      "sha256": "ca6866ed78fd592848038878ccdb0b2c79f2d841bff9b46dd1438ba46f156098",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m4_hidden2.txt.gz",
+      "bytes": 276665,
+      "sha256": "89a31437b41164f9e9f769386296e1fd9b48b998dd86e75e79486d613d6db7ef",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m5_hidden1.txt.gz",
+      "bytes": 245726,
+      "sha256": "f5e8766df0ee6e61b058b2edfe3cb38d54c4ad653cef12d49a6b5de6d195c56c",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65304_m5_hidden2.txt.gz",
+      "bytes": 272045,
+      "sha256": "9bd408cb74a7bd913ddaf3bb2f6338e189c08d4a089122ce1055f6929b883c0f",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m0_hidden1.txt.gz",
+      "bytes": 251101,
+      "sha256": "540c6c0022fcd1f6bc42ea0a6dcf2a849a40b58b16dac24d502f07b8a5935465",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m0_hidden2.txt.gz",
+      "bytes": 274321,
+      "sha256": "6637dfc1c8f6fe24ce043ae6f686bf5f5cca30c4ebe45dcd66cd4bc0303234b8",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m1_hidden1.txt.gz",
+      "bytes": 265393,
+      "sha256": "ca48a5f80c0c21e6c10c6d091f183319421d6b1345bdccbb977a94df6fbc035f",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m1_hidden2.txt.gz",
+      "bytes": 280352,
+      "sha256": "ab0538621c1c29bc6ee37567aee83559791577e2eb472108a36335d6a9c46229",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m4_hidden1.txt.gz",
+      "bytes": 257708,
+      "sha256": "7aac229642ce6d7f32cab4d1acffaf9b2de04a32fc0fb4ff038991f0ba670cd2",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m4_hidden2.txt.gz",
+      "bytes": 276205,
+      "sha256": "a67da5b013b65ff0d704166a68ab436e072887c86f708fdbe937cd57644cdf41",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m5_hidden1.txt.gz",
+      "bytes": 245332,
+      "sha256": "8dd694b592c4bcf572753e3b43fe9f36b508058f65f12b007f7420103277a708",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/monitors/65305_m5_hidden2.txt.gz",
+      "bytes": 272353,
+      "sha256": "dfd5c307619ada5be4d1379708542516876a7fe4b3a349bc2633108b02edcec0",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "probe_resources/raw_manifest.json",
+      "bytes": 9483,
+      "sha256": "493f8f2ce09f8574fd62b38a7e4563f4f54ae786f7c27f56ce7fd0d6074334ab",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "release_checks/README.md",
+      "bytes": 1286,
+      "sha256": "a13d7ab0fba144722d478fb1dcb81fae4100c41b211bb973983dbce094bb7516",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "release_checks/probe_result.json",
+      "bytes": 332,
+      "sha256": "487327e4e3906e1c94d916510514a8cd5fce1e6160d281bfdd641318b0f1c82e",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "release_checks/probe_scores.csv",
+      "bytes": 857,
+      "sha256": "afbdf587f5b416c769348eeccf2638de5b7e489433809bd9cd5e864b59a08f34",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "reproducibility_snapshot/DEPENDENCIES.md",
+      "bytes": 2444,
+      "sha256": "7c43f84fc3d641722bb0ef038144c8546b8d0e9b765eee8d238501468f62d584",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "reproducibility_snapshot/dependency_manifest.json",
+      "bytes": 18992,
+      "sha256": "aa8cff21a44b536f8ff2fc0b7a05e3e808bf7e0120f981d1f546f362654bca3f",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/593341_dependencies.json",
+      "bytes": 580,
+      "sha256": "026585cb719d7ae25346be5f792475b6944259548fdd27a51f35ddfe4ebdf196",
+      "origin": "literature/deep_reading_20260919/evidence_593341/dependencies.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/593381_A.json",
+      "bytes": 9443,
+      "sha256": "d26234810e717b0a5f31f1e93a8cb45a9b3fbcff8983a22601e62bd87f102d73",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/manifest.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/593381_N.json",
+      "bytes": 9443,
+      "sha256": "904e67c71a9e423d959cf2fbc81e5f420c70ac931d8807e1d6b665cef579b1a3",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/N/manifest.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/IMPLEMENTATION_SOURCE_MAP.md",
+      "bytes": 30654,
+      "sha256": "256fd160fdbc46a0a7f62e06d0afac9f8c902162a4d1af97a7bd747b51c696d8",
+      "origin": "paper_rewriting_output/final_paper/IMPLEMENTATION_SOURCE_MAP.md"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/build_manifest.json",
+      "bytes": 330,
+      "sha256": "ba7eefe9daf137edc3afdcb3a7df119daaa916171c9203cbc16959106ec1a9e5",
+      "origin": "literature/deep_reading_20260919/evidence_593336/build_dependencies/build_manifest.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/compatibility.diff",
+      "bytes": 7619,
+      "sha256": "23ed8d3a96a07b34cb0ffca884106001b7bcbbf93333a2a69e5b761509bce939",
+      "origin": "literature/deep_reading_20260919/evidence_593336/build_dependencies/compatibility.diff"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/evidence_593383_bindings_A.json",
+      "bytes": 12893,
+      "sha256": "f7ada19e5fb989ad82f136f50db01a6fe66b801c67c5660e84af7e43cf07699e",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/bindings.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/evidence_593387_bindings_A.json",
+      "bytes": 4399,
+      "sha256": "a095ca93db0df5de89e3762b81b149131d4f07554a34a21042d5ee5e6c4a0b53",
+      "origin": "literature/deep_reading_20260919/evidence_593387/source/A/bindings.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/original_snapshot_manifest.json",
+      "bytes": 7309,
+      "sha256": "dd689cd84c32ce1e5c8279684194a90d9aa29d57290b636d32850a2e42738408",
+      "origin": "paper_rewriting_output/final_paper/reproducibility_snapshot/manifest.json"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_support/System.cpp",
+      "bytes": 25626,
+      "sha256": "07935e5e040bea82b49845b6b5cd60d9d3e2a76f505cce7daf9cf89632296d11",
+      "origin": "literature/deep_reading_20260919/evidence_593341/System.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_support/System.h",
+      "bytes": 12917,
+      "sha256": "c7e4a9066bce5f04b11b706eee8b264855cd6966cad561223747a60013668331",
+      "origin": "literature/deep_reading_20260919/evidence_593341/System.h"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_support/TIMING_SOURCE_NOTE.md",
+      "bytes": 1011,
+      "sha256": "5c2bc19ea5fdea569609a6f6dc38e080eab52a9e5833b18895ba3cacea07ca5d",
+      "origin": "literature/deep_reading_20260919/evidence_593341/TIMING_SOURCE_NOTE.md"
+    },
+    {
+      "file": "reproducibility_snapshot/historical_support/auryn_definitions.h",
+      "bytes": 15288,
+      "sha256": "ea238dda7970b4aad4c7d1511251ccd012be9accb1b7c854850a512b363dbe00",
+      "origin": "literature/deep_reading_20260919/evidence_593341/auryn_definitions.h"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/EulerTrace.cpp",
+      "bytes": 1917,
+      "sha256": "3f1cf21bcd75ed25efbd0590087d6ddb8beafd158387c4c2f4a4c9a33af08f9f",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/EulerTrace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/ExpCobaSynapse.cpp",
+      "bytes": 1888,
+      "sha256": "cfb6191d2dfb00ac372f394f3bc2b8ef89f5586a6b91836ea67032052bdd89a2",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/ExpCobaSynapse.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/LinearComboSynapse.cpp",
+      "bytes": 3229,
+      "sha256": "ad8969f00ecc5b95dd3f997fb56cf7232cfb47bc7cde5f6b6338cc94cf824568",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/LinearComboSynapse.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/NaudGroup.cpp",
+      "bytes": 8237,
+      "sha256": "3d51d0fe7a89a1cae47d2b51dc18f93bc441fcdbbd028f9d686094bc51b2f447",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/NaudGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/NaudGroup.h",
+      "bytes": 4597,
+      "sha256": "5a4be059ca3cef1f4cacd618fa3039ec594e40c29f48a7085fe99aae676f7787",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/NaudGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/Trace.cpp",
+      "bytes": 1679,
+      "sha256": "790047cad6bcdc6cc45def2ff16dba692cf2404f21540ffe4c0a67c14261afbd",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/Trace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_auryn/auryn_definitions.cpp",
+      "bytes": 4707,
+      "sha256": "772ab3f62c70293d10fc11abdea45ec10717d1f892a71b86cec7b49c6090a5f6",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/auryn_definitions.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_burstprop/BCPConnection.cpp",
+      "bytes": 6761,
+      "sha256": "f357be0aea13da0958f99c34012e95ff03ca7c8dc18961bfac1d202cff29e02b",
+      "origin": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_burstprop/BurstPoissonGroup.cpp",
+      "bytes": 4705,
+      "sha256": "ea32d2749731dd5209e5190db39cf662d03170eadcec0a1431c8d29ad4c57df9",
+      "origin": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BurstPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_burstprop/BurstPoissonGroup.h",
+      "bytes": 1941,
+      "sha256": "05693cb5d1473d0107c940ac4e87782017c63fcbe8b8975eb20f536f2175c4d5",
+      "origin": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BurstPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/inherited_burstprop/EBCPConnection.cpp",
+      "bytes": 5817,
+      "sha256": "b0752edcb2debb09794bc3c2d76f4b8efc43daff70863b6cf0588667e8c5233e",
+      "origin": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/EBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/inputs/continuous_1000.txt",
+      "bytes": 42973,
+      "sha256": "b998e1b2c17b86de36207bcdfa6a7a6f9b8a6819982632629ff6cb8cb4a60203",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/data/replay.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/inputs/grid.txt",
+      "bytes": 14640,
+      "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+      "origin": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/grid.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/inputs/train.txt",
+      "bytes": 84032,
+      "sha256": "85fae33b4fb4e39ad72d0040c31cb71511ce0bfa9c17e5f419bc00d091c4d85f",
+      "origin": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/train.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_launch.json",
+      "bytes": 753,
+      "sha256": "16c8e64bd8756ec295d900019facfcfb9a3bb982bb083a128694a3014f9e96c5",
+      "origin": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/launch.json"
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_stage1_launch.json",
+      "bytes": 752,
+      "sha256": "34e07bfb25166e6a651aa4a32476924337d74525080217783bc0be034ca9fbef",
+      "origin": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/stage1/launch.json"
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_stage2_launch.json",
+      "bytes": 922,
+      "sha256": "c5238da0d3b5b10ff4f8d6277d82b0d59d036056f698d5c616b5be62a3b56b04",
+      "origin": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/stage2/launch.json"
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593384_raw_A_65301_m0_replay_launch.json",
+      "bytes": 823,
+      "sha256": "e4160880c390dbbf933a746c5a5842cd764e0fb04e173bfb8a462b302c0ee64e",
+      "origin": "literature/deep_reading_20260919/evidence_593384/raw/A/65301_m0/replay/launch.json"
+    },
+    {
+      "file": "reproducibility_snapshot/manifest.json",
+      "bytes": 7705,
+      "sha256": "7131739d1e55d1ea41ed5ee53167f902f27a19135aae9011b5ba44536cc662a5",
+      "origin": "generated packaging documentation"
+    },
+    {
+      "file": "reproducibility_snapshot/observed_worktree/auryn/src/auryn/auryn_global.cpp",
+      "bytes": 3722,
+      "sha256": "34c6d6769d160b999a010fe22957532ece3022303f6a47965ac22bd41b86a3d4",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/auryn_global.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/sim/sim_xor.cpp",
+      "bytes": 48096,
+      "sha256": "94afc1666dd351b15425bea5a19a70a809ac4d3e8872e5813239988633d18006",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/sim/sim_xor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/AdaptiveEBCPConnection.cpp",
+      "bytes": 7050,
+      "sha256": "f50d218a50a8579cc1a7eb194b838341435b23f58309c9b251e767aff9c0cc4e",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/AdaptiveEBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/AdaptiveEBCPConnection.h",
+      "bytes": 3986,
+      "sha256": "ade35e9c96c97fb0bb08294e95eb2cfa88f43eb9ee52cc5751a3ee3d7d91b6ef",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/AdaptiveEBCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/TransmitBurstConnection.cpp",
+      "bytes": 2841,
+      "sha256": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/TransmitBurstConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/TransmitBurstConnection.h",
+      "bytes": 2987,
+      "sha256": "b32362a74a8d80ac5aabb7c6fb569f5d398e9e82362a07548148853c2cbc307f",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/TransmitBurstConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/feedback_window_593341.h",
+      "bytes": 1939,
+      "sha256": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/feedback_window_593341.h"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/polarity_kernel_593378.h",
+      "bytes": 243,
+      "sha256": "2ac9071774ed59dc71966a682483eab3675230f96307ba40d333684a0bbf63f7",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/polarity_kernel_593378.h"
+    },
+    {
+      "file": "reproducibility_snapshot/patched_burstprop/src/tonic_kernel_593330.h",
+      "bytes": 1186,
+      "sha256": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b",
+      "origin": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/tonic_kernel_593330.h"
+    },
+    {
+      "file": "reproducibility_snapshot/protocols/COMMON_COMPONENT_PROTOCOL_593387.md",
+      "bytes": 2547,
+      "sha256": "9e8f7e25133463f83c9c4cff1e3dff5c1f07114c92ad8e7fa88df728c33c8265",
+      "origin": "literature/deep_reading_20260919/COMMON_COMPONENT_PROTOCOL_593387.md"
+    },
+    {
+      "file": "reproducibility_snapshot/protocols/NATIVE_CONFIRMATION_PROTOCOL_593381.md",
+      "bytes": 3045,
+      "sha256": "d8924d61f840efd9cb4584b741a10b191cf9a1a065d3c35e3312e0e96277910a",
+      "origin": "literature/deep_reading_20260919/NATIVE_CONFIRMATION_PROTOCOL_593381.md"
+    },
+    {
+      "file": "reproducibility_snapshot/protocols/NATIVE_FEEDBACK_INTERACTION_PROTOCOL_593384.md",
+      "bytes": 2564,
+      "sha256": "3d40ea26071273b79773a123f0b85120d204791cf4b2bcab801c91fb1e9e87fd",
+      "origin": "literature/deep_reading_20260919/NATIVE_FEEDBACK_INTERACTION_PROTOCOL_593384.md"
+    },
+    {
+      "file": "reproducibility_snapshot/protocols/NATIVE_INPUT_TRANSFER_PROTOCOL_593383.md",
+      "bytes": 2349,
+      "sha256": "82bde4c30b65f7185343a23e3e0e8a76d53b4ee90f93a036f91bf5f845fcaffc",
+      "origin": "literature/deep_reading_20260919/NATIVE_INPUT_TRANSFER_PROTOCOL_593383.md"
+    },
+    {
+      "file": "reproducibility_snapshot/third_party_auryn_593313/COPYING",
+      "bytes": 35821,
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "origin": "literature/deep_reading_20260919/third_party_auryn_593313/COPYING"
+    },
+    {
+      "file": "reproducibility_snapshot/third_party_payeur2021_593298/LICENSE.md",
+      "bytes": 35823,
+      "sha256": "5f631fae467c82b8cd28fd1ec425c816895a35f9d94e36bee0e0164570e8e0f6",
+      "origin": "literature/deep_reading_20260919/third_party_payeur2021_593298/LICENSE.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/.travis.yml",
+      "bytes": 455,
+      "sha256": "dddfa675e3e1fe135c1bea197fc3dc8860a2e615e56c8897381cf0a62dd45705",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:.travis.yml"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/AUTHORS",
+      "bytes": 385,
+      "sha256": "55167fe5b36e8a0e1b8d77c9ac805c4314d9ed43055defd397230a71b7ac1448",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:AUTHORS"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/CMakeLists.txt",
+      "bytes": 1473,
+      "sha256": "3cd7bad7428c32cbef34e63927a96346b0fcc2187ca4a9913fd02595e6dd419d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:CMakeLists.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/COPYING",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:COPYING"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/ChangeLog",
+      "bytes": 46834,
+      "sha256": "0a33b588ce9046207bf9881ba0e1698a658d4c9c62f692c453eab6ea55da14bc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:ChangeLog"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/README.md",
+      "bytes": 3050,
+      "sha256": "5c0b8793e3166a3a9dcb506fc5a927a28061a3c0faa0f72ed231a9086f8a6d61",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:README.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/build/debug/bootstrap.sh",
+      "bytes": 51,
+      "sha256": "7f72a8de7725fa2df91df05cd63dd39bc9d9292cae054ad932ccf99306496352",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:build/debug/bootstrap.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/build/profiling/bootstrap.sh",
+      "bytes": 83,
+      "sha256": "00deff6881222eff0eef5c5c3495c2da11a4cbf50f48d9f9c11fe4ea3274151d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:build/profiling/bootstrap.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/build/release/bootstrap.sh",
+      "bytes": 53,
+      "sha256": "91a8f8c42a2594a550af29e4587c49945f16cd6b3058efb6bbe2c80216ff8ab0",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:build/release/bootstrap.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/build/release/plot_benchmark_results.gnu",
+      "bytes": 885,
+      "sha256": "3e2cb5ef16defdb93257290a423c4629671cf2847aa67375311e4c7cb938b9e9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:build/release/plot_benchmark_results.gnu"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/build/release/run_benchmark.sh",
+      "bytes": 1587,
+      "sha256": "89c6d253b5d12532485b30667233a8038a0cfebd1452557c7e4d6511f0d6d6e8",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:build/release/run_benchmark.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/doc/Doxyfile",
+      "bytes": 70756,
+      "sha256": "2f2b6f0a54080a196cf25efbe9cb2c004ae78161bc7ac1e7639eea465a73d124",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:doc/Doxyfile"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/doc/mainpage.md",
+      "bytes": 244,
+      "sha256": "fc58ccd68b171171f6c126681f24cb082b291526485007f104d7a0be59a845bb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:doc/mainpage.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/CMakeLists.txt",
+      "bytes": 326,
+      "sha256": "d47beec95b2bf55cf21fbad9682d141e357cc51b8708a2bc04ce64e19d0ddb98",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/CMakeLists.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_2comp_input.cpp",
+      "bytes": 2400,
+      "sha256": "603da53737566d1d4c379dbe62e0efed169c69d75d00ada63d1e904a031e9c14",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_2comp_input.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_2comp_neuron.cpp",
+      "bytes": 2655,
+      "sha256": "e027ab78905059b73e2ec33cdee044be2b505ee1427ed826da320eac3ddf3f15",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_2comp_neuron.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_background.cpp",
+      "bytes": 28784,
+      "sha256": "a9b53bba507eadd28404e30a2254234ce48bb2956f5ff2217ee51be1806549fe",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_background.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_bg_lowpass.cpp",
+      "bytes": 27769,
+      "sha256": "86d8f6be42461f2712be3a4537af593796718c04b5f493e4db3bfbf2bea08960",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_bg_lowpass.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_bg_scaling.cpp",
+      "bytes": 13624,
+      "sha256": "9800017bbd727962dbcbdfcfe37933d6c8dd381bad074ebc61af7ef2504ebd4f",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_bg_scaling.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_bg_scaling2.cpp",
+      "bytes": 13658,
+      "sha256": "77af283dfcaeb4ace2f436fe4db9880907265cb2a87941f76001c9766d2eaacc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_bg_scaling2.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_bg_static.cpp",
+      "bytes": 8482,
+      "sha256": "a3579c92047151c887be4f861da5585f542cdcf7a4000850b7be19d74f7bb592",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_bg_static.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_brunel2k.cpp",
+      "bytes": 8030,
+      "sha256": "b2da00debe4d5d8f74e219223ee2f1bc2dd79241afea5f006168d0c44f6a3946",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_brunel2k.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_brunel2k_pl.cpp",
+      "bytes": 8588,
+      "sha256": "8db5b653d3fd4c8f5099831460cc289cdfac6fae47e4ceb7be061116fb33793d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_brunel2k_pl.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_coba_benchmark.cpp",
+      "bytes": 6089,
+      "sha256": "d373732f4027e9d67e9fd6ea84446bbfe495dd1c648974c5435016579462e49e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_coba_benchmark.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_coba_binmon.cpp",
+      "bytes": 5022,
+      "sha256": "4f5365626a9b25e088e8ccd28d65714567137bbd667cd893960ece035e87b181",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_coba_binmon.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_current_inject.cpp",
+      "bytes": 1706,
+      "sha256": "6c2681f3800871166373cfcdb3f80e6f9a9775334c588f033226d444cb8f9101",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_current_inject.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_current_steps.cpp",
+      "bytes": 2115,
+      "sha256": "fddcb4701427eff9a5bc13bbda5bfd113301602173c95cb343b535f51cccb8dc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_current_steps.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_current_stim.cpp",
+      "bytes": 1989,
+      "sha256": "63ddaff3907b123cb4a83aa0860a31e015e42f05673ab3525cb93fbe3e2e3315",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_current_stim.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_dense.cpp",
+      "bytes": 5224,
+      "sha256": "79d11a7ec5471c8e30527c2fad78b2dd033495bcc30fdea10e9d0987a96e9275",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_dense.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_epsp.cpp",
+      "bytes": 2025,
+      "sha256": "2a77501ede7b084513f6d9d9567172f25de9b3a270b6dfe0ce9752391861ca67",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_epsp.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_epsp_binmon.cpp",
+      "bytes": 1994,
+      "sha256": "31e937d2c26d5a89e96a392cf385d98eab41ca83f161fcb5f7b76b9199ca0104",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_epsp_binmon.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_epsp_stp.cpp",
+      "bytes": 3097,
+      "sha256": "ab98f0f76d79b816bf4e37ad4de2c4a2898f9e7880754173f11bf2f0781f614e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_epsp_stp.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_inputchannels.cpp",
+      "bytes": 3210,
+      "sha256": "888a713bd34fcd2afa2cf157e2c1331f688dc45321d32199fabac65f862ac1d2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_inputchannels.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_isp_big.cpp",
+      "bytes": 9965,
+      "sha256": "44192e77de683ad5a8006bba5205b654c00922901559a184da7fa1a1e24d74a1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_isp_big.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_isp_orig.cpp",
+      "bytes": 8818,
+      "sha256": "e3e7a77896519d885cb03444a882e2cfe6961e4ea67d79543354677ac35c704c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_isp_orig.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_parrot.cpp",
+      "bytes": 4121,
+      "sha256": "fb93a413ccb9a70622f9bb861644697c7b56edb049e267f9738b59ed83a5c1c0",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_parrot.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_poisson.cpp",
+      "bytes": 3583,
+      "sha256": "0584252e4c84e7a4cf174bf046a108a1c316491a167f429920922c4d76654dfd",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_poisson.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_poisson_input.cpp",
+      "bytes": 2217,
+      "sha256": "63b4d2d387435c9fc78bf38c2ea60166600d0aa1180b77c15edc42aa31973c1b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_poisson_input.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_srm0_steps.cpp",
+      "bytes": 2129,
+      "sha256": "2b8bd8de0535155172718788abbf3b661faaf0dcfab8ce3b5848af25d63ad2c1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_srm0_steps.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_stdp.cpp",
+      "bytes": 5554,
+      "sha256": "69308aec592e408fc656742b2abfd15dcad52b5aba0f6eb4bc58ee7b5f49370a",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_stdp.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_step_current.cpp",
+      "bytes": 1780,
+      "sha256": "bd8fdb708fc35df200a335d3faee0ffd15c9b63410a38f14cd9b9a5d7b2e4911",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_step_current.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_stim_homtriplet.cpp",
+      "bytes": 14247,
+      "sha256": "264107a9e60f1579fa94cade6b20f21078387abc41411b8b9789412314506350",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_stim_homtriplet.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_stim_scaling.cpp",
+      "bytes": 14013,
+      "sha256": "116a32e07c245f8b5d0d7ad5e6911a3a424cd8788a314969fe7ac4587377d269",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_stim_scaling.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_tutorial1.cpp",
+      "bytes": 2241,
+      "sha256": "fda5ea2dd154e5af5b658025974e0cd7d82c5efb9cd4cd6e3c0cd38e5069c10e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_tutorial1.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_tutorial2.cpp",
+      "bytes": 3238,
+      "sha256": "56f3ee2ce6d3d10614a920cd1af1ad86ab8ec2406df7e4fac9ca8d60afc686fb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_tutorial2.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/sim_tutorial3.cpp",
+      "bytes": 3706,
+      "sha256": "bc1699867c9e24e353824e4e842aebf5d663855a635bbb18aab58bd4920d32af",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/sim_tutorial3.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/examples/tests.sh",
+      "bytes": 105,
+      "sha256": "d726326fe504802859b6621961de7889c3d8c22d89324042bbcf599dd161fdeb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:examples/tests.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/CMakeLists.txt",
+      "bytes": 1028,
+      "sha256": "7df97ee44880e7e5b86e15b33af3e3a979c42b3d1a9256fe19d9efa94202c2ab",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/CMakeLists.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn.h",
+      "bytes": 4505,
+      "sha256": "c447398378835fc2bfd141662171b01caf4d4a9534e66b6141d02db57437b95b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ABSConnection.cpp",
+      "bytes": 5117,
+      "sha256": "b5d4ad7207e11daeb1c5a0e5ce39bfb3eac647b26f51fb35bd5c8470892ccd1c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ABSConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ABSConnection.h",
+      "bytes": 2372,
+      "sha256": "ee92e8f33cf52d8ee4a654ec6b1dbfdfdb7087c0f7092796bc01231d958df5be",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ABSConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AIF2Group.cpp",
+      "bytes": 4103,
+      "sha256": "35e70d87e2bd5a0a793d49f3d687b2d4ae8a30863c5763116c4bfead4cc0bcc7",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AIF2Group.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AIF2Group.h",
+      "bytes": 1959,
+      "sha256": "e8ee09e7cc92cbd09adbebc916c4d60020189cfa55204c157d7a2039d0045bf2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AIF2Group.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AIFGroup.cpp",
+      "bytes": 5259,
+      "sha256": "b3c08975dc5246143a0a31faf30e4a92d1b1029da9249f27a1acdfa057633558",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AIFGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AIFGroup.h",
+      "bytes": 2490,
+      "sha256": "6dc10fd88efe44a94646eb792229f74b67779207431450d969ca9af3332975db",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AIFGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AdExGroup.cpp",
+      "bytes": 6767,
+      "sha256": "d058485ee7d1f6719bba7d2019fa193b92aadf7a8cc42ad0b65224dc51402cfb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AdExGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AdExGroup.h",
+      "bytes": 5062,
+      "sha256": "8cf5102252461564e0d5012e95f6d62ba45d1c33fc7a6175b07dca17a19206cd",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AdExGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AllToAllConnection.cpp",
+      "bytes": 3139,
+      "sha256": "a2ca087d59953f1abbb82c70000464d092310ff700ff29fca3346e711903d5cf",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AllToAllConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AllToAllConnection.h",
+      "bytes": 2850,
+      "sha256": "0ac88f2cdf8cae602d17b421ed2911de287cb7732d9a0b7e73fab4b34fddf35e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AllToAllConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AuditoryBeepGroup.cpp",
+      "bytes": 2718,
+      "sha256": "97a6ac720004a26fbd44a9b4c8bb09d39191d85c292e151ea46eab5f37e482e9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AuditoryBeepGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AuditoryBeepGroup.h",
+      "bytes": 3032,
+      "sha256": "104f7d9ef75f33cfed1e8a3ec81257eb7e095569fe9db81542a33e870723c1f8",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AuditoryBeepGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynDelayVector.cpp",
+      "bytes": 2497,
+      "sha256": "3aa28c84ab5ffd2ca199fb8bf0b79dc6383e5d8087f6a25df2d5f97f2c52d5db",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynDelayVector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynDelayVector.h",
+      "bytes": 3188,
+      "sha256": "aabbb42768e08301a6afe0bbb8897f4ff37c4494deec072b89d9824a443b98e9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynDelayVector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynVector.cpp",
+      "bytes": 8678,
+      "sha256": "8c94a97e18911b9c105db97846833a087fc5e68b18f4e6ac0bc8bc381c3d0610",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynVector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynVector.h",
+      "bytes": 20769,
+      "sha256": "525d4ee3ba3ca06c0acdbf93ea07c2b96e8c1e28293d436ddfcb9cd0eb2358c3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynVector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynVersion.cpp",
+      "bytes": 665,
+      "sha256": "7e796d983a529e96b06f8f03a5a93bf6d918e6e927313be69630924975de1408",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynVersion.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/AurynVersion.h",
+      "bytes": 1829,
+      "sha256": "58eb2bc6775d7ddbaeeb1bd35c1eb5173e5e6bfcefb5307773a0d04aa7d6db99",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/AurynVersion.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BinarySpikeMonitor.cpp",
+      "bytes": 3534,
+      "sha256": "7faf9ca4366cf829e1257c7a472adace8f85349bce51de35b0ed4a1a360d9464",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BinarySpikeMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BinarySpikeMonitor.h",
+      "bytes": 2546,
+      "sha256": "e0aa4393700d1b0763183547fa08d13d28c7dc226245e93e4cee3ad9416df828",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BinarySpikeMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BinaryStateMonitor.cpp",
+      "bytes": 5337,
+      "sha256": "0e15ea71117c51515f7ec836006a80dab45a7743e688c3e6283500d6d3e7e877",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BinaryStateMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BinaryStateMonitor.h",
+      "bytes": 4540,
+      "sha256": "9516fa89371d6d1ee6a0aefe794dc981b24950032e0b661415d324d8bd6e2ef1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BinaryStateMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BurstRateMonitor.cpp",
+      "bytes": 3366,
+      "sha256": "c4debeee0660eb0b5ba6b7e44e9428e5568e7f187035a58a207b72cd86242bc0",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BurstRateMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/BurstRateMonitor.h",
+      "bytes": 3099,
+      "sha256": "f13f77df0573d4b541b62e8da56334ab70f2e6c09ac58e420c5b691226ae4040",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/BurstRateMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Checker.cpp",
+      "bytes": 1320,
+      "sha256": "aadc251da306a0b857ff608c3436095edd423b17edefd6615fb6b8d5629b79c7",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Checker.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Checker.h",
+      "bytes": 2468,
+      "sha256": "71b129e8d17cef7590c4480201ce06f6073f047d32ca0ef32d9758f7c3beb1ba",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Checker.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ComplexMatrix.cpp",
+      "bytes": 120,
+      "sha256": "b109197456c349baceb9da3e5d47cb5ba4720840cad382555e4c504de40845a4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ComplexMatrix.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ComplexMatrix.h",
+      "bytes": 30851,
+      "sha256": "c3c42d236271804bd879d00b9d38b46081484ae028f228e9741cae5c89db6949",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ComplexMatrix.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Connection.cpp",
+      "bytes": 6119,
+      "sha256": "3085816d4e6976b36414d50d7576d2f7bd73dd2b419b3e17d8a97e85d6a7cee3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Connection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Connection.h",
+      "bytes": 11409,
+      "sha256": "a5248cbc118ba0958a8e2ae5b1261b8de1ca68d7fd3cda8f9626ab9cf60a7265",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Connection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CorrelatedPoissonGroup.cpp",
+      "bytes": 5713,
+      "sha256": "da49fc34fc572dd8df3d4aace1a6c7d54ce7c88a502760674577f898529c5aa6",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CorrelatedPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CorrelatedPoissonGroup.h",
+      "bytes": 3555,
+      "sha256": "50dd5d383a61172be99f77badb988411aa11bba3720eec09688e08bc15e66561",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CorrelatedPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CubaIFGroup.cpp",
+      "bytes": 3475,
+      "sha256": "f64183840a12583c5af58681a48df83459e47e8f2287ca0cc25ac71aeb825478",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CubaIFGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CubaIFGroup.h",
+      "bytes": 2889,
+      "sha256": "b4741733ab6681baa7425479e80c4b6b71da98d998a816671934cb216931f615",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CubaIFGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CurrentInjector.cpp",
+      "bytes": 1948,
+      "sha256": "c0c27852724eb8d9c67b867b7d5c64f5c3a001e9c2cb93a397be39b91a9283a4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CurrentInjector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/CurrentInjector.h",
+      "bytes": 3326,
+      "sha256": "5e5bdaacf1017a5c1a166a8dc7f28ea0816192d7b75942a139e262f91f91f6e9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/CurrentInjector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/DelayedSpikeMonitor.cpp",
+      "bytes": 2261,
+      "sha256": "9981c06a3e1d0509a2837f27014e36b27e1c7b4278a05984071158b3b83ed761",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/DelayedSpikeMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/DelayedSpikeMonitor.h",
+      "bytes": 2534,
+      "sha256": "cb909c54b572f69d071cfcd9a343dfbb2190a6a3b76b8dfd5a814c95989554ba",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/DelayedSpikeMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Device.cpp",
+      "bytes": 1730,
+      "sha256": "cfd2a655cb5152f0a11d74e3b853dfc987e8cd299bac63f734d7eed388b32577",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Device.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Device.h",
+      "bytes": 3219,
+      "sha256": "647675afb7ec066a2fdfd03de415be5963035fa7745bf748e3e38251ccdb05eb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Device.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/DuplexConnection.cpp",
+      "bytes": 5044,
+      "sha256": "ac4b4eeb67d4776a8d4e850ea2561ebd09174e543efd77559cf0ce4c34d4c938",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/DuplexConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/DuplexConnection.h",
+      "bytes": 3125,
+      "sha256": "efc7a3d9bfc06d9163112f09f382dc71b81cf6ab9d969546daf7d3053b36524e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/DuplexConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/EulerTrace.cpp",
+      "bytes": 1842,
+      "sha256": "a48e88effe7a25d5d9b52b4e8cbeb4ca79ad3c7d6ac1ffa466bc068e94610172",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/EulerTrace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/EulerTrace.h",
+      "bytes": 2911,
+      "sha256": "1fb8ab71c276dcb2b69934a861f7bf07f7d792230a6739625a22b5d35d897651",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/EulerTrace.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ExpCobaSynapse.cpp",
+      "bytes": 1826,
+      "sha256": "8d43ac6f779bb2a0476b358ba397a403f2cb6034a49d2e6cab5a71a32a834e44",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ExpCobaSynapse.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ExpCobaSynapse.h",
+      "bytes": 2241,
+      "sha256": "05684e1569941fb98269aba42702bfc090da7ce593bcd3d0a8b4f97f8876955a",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ExpCobaSynapse.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ExpCubaSynapse.cpp",
+      "bytes": 1564,
+      "sha256": "43c756316c32a82db0f1f82f7bca8ea2fa1c64cbff4f39e97271968c43f99115",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ExpCubaSynapse.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ExpCubaSynapse.h",
+      "bytes": 1819,
+      "sha256": "31827eb2fbe9eadbb2c2d0e1e02fce434a650e44347daf9f12d9f3dbbd957ad1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ExpCubaSynapse.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/FileInputGroup.cpp",
+      "bytes": 4457,
+      "sha256": "27f5ee541556daf2cbf19abec5525b33a5c75925cdb45dc5d57ceaecae010246",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/FileInputGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/FileInputGroup.h",
+      "bytes": 3707,
+      "sha256": "3c3a37ec26c416b1d15985d7c25b10439a62968707674004e4bd4a596c6e1ed9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/FileInputGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/FileModulatedPoissonGroup.cpp",
+      "bytes": 2484,
+      "sha256": "faf7a59cb2a37ef543264c1feeffaa7db51e5cb085ceec95c8b49a7f93c0c634",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/FileModulatedPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/FileModulatedPoissonGroup.h",
+      "bytes": 2029,
+      "sha256": "05f7dda83a0eac1582cbe748ba7130400dde36f67e68c8900094c98ead485aa2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/FileModulatedPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IFGroup.cpp",
+      "bytes": 5289,
+      "sha256": "981e3351e9364192ec9e50f7491cf561a20f43a84d96644b1213b8a79305b1fc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IFGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IFGroup.h",
+      "bytes": 4403,
+      "sha256": "15a5d4c702341ae335c8919d5505b7101de2eff62c1021831cfc7ac111493fea",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IFGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IafPscDeltaGroup.cpp",
+      "bytes": 3065,
+      "sha256": "1ec38eba69772f099918d48ccf9655a9bac3ac080c79c76821a7e956c6568cd2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IafPscDeltaGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IafPscDeltaGroup.h",
+      "bytes": 2278,
+      "sha256": "f2510d1d7403453dee84e766a4efc2b8ea43056025233e3ebfb92e4dcdc2fd86",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IafPscDeltaGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IafPscExpGroup.cpp",
+      "bytes": 4403,
+      "sha256": "cedabbd760c79830247936eb0e1a4a65214d1de8151fd44195e7219090d93b19",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IafPscExpGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IafPscExpGroup.h",
+      "bytes": 3538,
+      "sha256": "190d323062b2ef5a2b1cc6580f034da51c4d52ed017e8954e85587d942e777e5",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IafPscExpGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IdentityConnection.cpp",
+      "bytes": 4410,
+      "sha256": "40bfc4f1df72df8f1eac8071769ea97b600de470cf5dfe65305d89e70bad2db5",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IdentityConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IdentityConnection.h",
+      "bytes": 3243,
+      "sha256": "e3eb56d5e888739058ef14eb94d87828cf62e1a2584da2aef4ebc4875207c447",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IdentityConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/InputChannelGroup.cpp",
+      "bytes": 5164,
+      "sha256": "fb960b56379c4622e6e371d9eff9b1fadb11fe5fc689926a5e1272eafe8dce70",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/InputChannelGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/InputChannelGroup.h",
+      "bytes": 3330,
+      "sha256": "096964a569666bd6b92dcca87107aa9330e8e62b0cbe8a1625697506ea73174f",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/InputChannelGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IzhikevichGroup.cpp",
+      "bytes": 4493,
+      "sha256": "4734ce081f6894a169c78ae1cdc7d4a6cf01177c27c23422a466cea1052f3163",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IzhikevichGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/IzhikevichGroup.h",
+      "bytes": 4454,
+      "sha256": "3322f3325598b0694ed5fca706896d6f44af6cf321e19900e0226b15e651a22a",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/IzhikevichGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LPTripletConnection.cpp",
+      "bytes": 7240,
+      "sha256": "725e10eb99221a643a7d8976c5195c8e09c0bf447d59244fccc9317ca7377449",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LPTripletConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LPTripletConnection.h",
+      "bytes": 4780,
+      "sha256": "9b18068bd3eb44e4452c21c89fbeceb85704074f22c2b7c927becb4b3217c3a3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LPTripletConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LinearComboSynapse.cpp",
+      "bytes": 3119,
+      "sha256": "6bea6dd4aa8ea9f327e84ba5bb2a5855f1a1bfee73fed6467d3a13d30c7a1a5c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LinearComboSynapse.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LinearComboSynapse.h",
+      "bytes": 2583,
+      "sha256": "7a5a7efa9dc18d5ad0e64bac1570dc1d778efd37fa35a3ccbf56cf037f3125b3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LinearComboSynapse.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LinearTrace.cpp",
+      "bytes": 2317,
+      "sha256": "44e2ff418d8efe9b98af59283d06ca941ccc59195ad58c60f932dc0a11a350a2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LinearTrace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/LinearTrace.h",
+      "bytes": 2181,
+      "sha256": "9cccce7229802d135c4b1200f21060d1bcf8dfdd383efab5874777cdfe3d0c9d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/LinearTrace.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Logger.cpp",
+      "bytes": 3679,
+      "sha256": "9e6ad3c5522567280bf18ad1dfe991e28ca0de7186a3780cbd6156cea8dd477b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Logger.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Logger.h",
+      "bytes": 3033,
+      "sha256": "c65ffdfd2815252ede954c650b1e0a96ee16e334eb47482607f50825c601fa79",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Logger.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/MinimalTripletConnection.cpp",
+      "bytes": 6102,
+      "sha256": "927cfd5ff8e529fd4590b7f4e6237214cffb4f4ff62ace93e96672cac3ea822c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/MinimalTripletConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/MinimalTripletConnection.h",
+      "bytes": 4439,
+      "sha256": "c8b8d576cf2b21d9c60a39ab90019cc2c11a2c204fb799778242b8b930eb2934",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/MinimalTripletConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ModSynIFGroup.cpp",
+      "bytes": 4714,
+      "sha256": "3d320749121c596a18a0c7e7e659cd04641d600779b3bb612d7eb5b171cf0573",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ModSynIFGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ModSynIFGroup.h",
+      "bytes": 4392,
+      "sha256": "8682167f4f4efcffbb74b0208e4897070026b589d66713b175392969c385e218",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ModSynIFGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Monitor.cpp",
+      "bytes": 2583,
+      "sha256": "e4ebc53798702c935331e2a8f7a641422f6e70514b7afc6c58084a861bf7a6b4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Monitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Monitor.h",
+      "bytes": 3179,
+      "sha256": "8e0316667fd0ace34b2e9a591c9b65091cc37d98d6e799a7a24084e1bd660c3d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Monitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/MovingBumpGroup.cpp",
+      "bytes": 3304,
+      "sha256": "1537ee63856c0183575344d0845de4a5acf0cb1f3b017f2d1bcfe5aabfc197ef",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/MovingBumpGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/MovingBumpGroup.h",
+      "bytes": 3881,
+      "sha256": "7ae251625f5d47673a27a19498e884b365600e5d205c60d2a9c5a01ce8d3885d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/MovingBumpGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NaudGroup.cpp",
+      "bytes": 7942,
+      "sha256": "258b1b1c01b045f775334d0fe22f20544bf63f402503168d788726a602b231fa",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NaudGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NaudGroup.h",
+      "bytes": 4457,
+      "sha256": "202d363f7095ddb8e99acaad121d89e1e6f3481e4d201f6af2045de1ef8080dc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NaudGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NeuronGroup.cpp",
+      "bytes": 4011,
+      "sha256": "a03d85ec2f2bed767bc0726ef657cbf897fa35c0f855e6e0a559d8af8302cdce",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NeuronGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NeuronGroup.h",
+      "bytes": 4320,
+      "sha256": "706bbe44a8ad3ea5e41d0c8c22debb8de34f827796c983b3caf65b0051b8d51e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NeuronGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NormalStimulator.cpp",
+      "bytes": 2404,
+      "sha256": "51725cc7c4dc36fdaba45a91a9d4e2e48926c472c29d4cedf579ca30e93e76b3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NormalStimulator.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/NormalStimulator.h",
+      "bytes": 3054,
+      "sha256": "9aa9251ce3e5b408f703351dfe2b7140e01843855fe3c5ffaf5954e678214023",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/NormalStimulator.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PairInteractionConnection.cpp",
+      "bytes": 8524,
+      "sha256": "e1a604a7b4dbd33efcff5f2e03cb2cf3be26062125475e8d71ffd3b6339e1b07",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PairInteractionConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PairInteractionConnection.h",
+      "bytes": 3532,
+      "sha256": "47b93f7aa41479e531d76b89e758f80b8091a3d0d9e0e1833d26626bfb2f5196",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PairInteractionConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ParrotGroup.cpp",
+      "bytes": 1333,
+      "sha256": "aae613c532dfed48b6eb0145fb379bebd830a4d1beb683d70009203273f17818",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ParrotGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ParrotGroup.h",
+      "bytes": 2029,
+      "sha256": "96b9bdadeb71d71d1e280ee5bec3cab0e8d7d59d809b320253c954b72e37bc43",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ParrotGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PatternMonitor.cpp",
+      "bytes": 5314,
+      "sha256": "7a6cdfc624cade09d1dba12d2dcfce223ba9d231dd226418e708f898e4746328",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PatternMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PatternMonitor.h",
+      "bytes": 3509,
+      "sha256": "28965dcc3ff28833ca257c93cb80525cef86c412a51653563396639ce0b895e6",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PatternMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PatternStimulator.cpp",
+      "bytes": 5550,
+      "sha256": "cfa1cb932cf58fead1e8988e081121a216b5b9fe8556236a1f309f9cf3639265",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PatternStimulator.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PatternStimulator.h",
+      "bytes": 2944,
+      "sha256": "940cc4d4ab33a300ed60da1ba0b3dcc679bb3abb3d64fa2afcc2278b23c6d7b5",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PatternStimulator.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonGroup.cpp",
+      "bytes": 2867,
+      "sha256": "04ae68beaed2216d1b8b3a3fb9e0123dcb57371bc894cba0ad0aa43839301ad2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonGroup.h",
+      "bytes": 3194,
+      "sha256": "30e63c1f2d5d1e9fc812b7b2f1102344fb9d831990359353e7c4f46b1c6a93af",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonSpikeInjector.cpp",
+      "bytes": 1780,
+      "sha256": "571a1882631f049da9e9728b419cfbafdeebb0521059567d915af47b8ece4773",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonSpikeInjector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonSpikeInjector.h",
+      "bytes": 2023,
+      "sha256": "aa89122d5fb1fdf76d5529c074bcc71477384be8ef08d1c44d951ca3f587d10b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonSpikeInjector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonStimulator.cpp",
+      "bytes": 2643,
+      "sha256": "ef001ca979807d42b4b4efa1a150cbcc1b87fabc04ab8b44a737eef75f85fa92",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonStimulator.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PoissonStimulator.h",
+      "bytes": 3654,
+      "sha256": "e442c161c9a49a8ec3ac6a76c41e3d76e7e8610baf4393d57ce5a60f7b0d0a1b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PoissonStimulator.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PopulationRateMonitor.cpp",
+      "bytes": 2341,
+      "sha256": "d8f35683f20011086c491158ed84de20ef491a67a545189580306e94c06deea0",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PopulationRateMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/PopulationRateMonitor.h",
+      "bytes": 2759,
+      "sha256": "de5b834e042e5813f48ccfda849432336dca8db8adb99fb4fcbc4d194c496053",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/PopulationRateMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ProfilePoissonGroup.cpp",
+      "bytes": 4534,
+      "sha256": "6a52d6427400984b3119c18c3c12f0685984aa6962b4032afdd47d34f45aaa1f",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ProfilePoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/ProfilePoissonGroup.h",
+      "bytes": 4276,
+      "sha256": "3b6f10e5efde3003bdfdad699ce7699ccec20d52d8ecfe3275925fbdbb6a2482",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/ProfilePoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateChecker.cpp",
+      "bytes": 2199,
+      "sha256": "abeb64324936d7df317ef1660a3640ffff408f96e09b1f16923d64e25fc65ce1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateChecker.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateChecker.h",
+      "bytes": 4019,
+      "sha256": "4ed19167dc11e1afff978085eddc8df4f6abe65c8926aed87f29a26764845be2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateChecker.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateModulatedConnection.cpp",
+      "bytes": 5042,
+      "sha256": "69b68efa68ef37a4938b828fdbe4f4fa7619ffb53145d2eacb5e5f5ec2ea4c51",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateModulatedConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateModulatedConnection.h",
+      "bytes": 3892,
+      "sha256": "f486ebed7a69593a91414b45e145108ec23e615949be036bfc8a6225e9c6b296",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateModulatedConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateMonitor.cpp",
+      "bytes": 2112,
+      "sha256": "17a400c3272de331a1cafcb4ba8b984d02dcdd429fcd440609188af0e5f7a38d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RateMonitor.h",
+      "bytes": 2623,
+      "sha256": "f404617337bd1739eeb97db3d2cff3c4648fdd03de82868d3abf695747a62935",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RateMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RealTimeMonitor.cpp",
+      "bytes": 2125,
+      "sha256": "b9bcb6fcfffa09a60d1689f058d102414bbbfb8e2987996e2750c66443d8bcee",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RealTimeMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/RealTimeMonitor.h",
+      "bytes": 2129,
+      "sha256": "ef8733673ca47890becbf8822711d244188256a0e87b8ca303ae8f05326f5cd0",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/RealTimeMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SRM0Group.cpp",
+      "bytes": 3465,
+      "sha256": "d0516ce390ac9974369e473d68bd6f37637bb7fac4559497090690c6725ed7eb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SRM0Group.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SRM0Group.h",
+      "bytes": 3145,
+      "sha256": "29dfe8388bd2e619492568ddcc5f583b82e7ed390e6a5e2ad51862e07c78c2c9",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SRM0Group.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STDPConnection.cpp",
+      "bytes": 4680,
+      "sha256": "5fce8a9f3bec72fae5a3aad6e8608aa7522d158f948a938eff9e7d30c9e78e0e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STDPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STDPConnection.h",
+      "bytes": 2534,
+      "sha256": "501ed1bf7753ab6785a85b5156cb590618b9ddf11fc820dfbd0869c47d79f3e4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STDPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STDPwdConnection.cpp",
+      "bytes": 5815,
+      "sha256": "d72e1d2e15fa22bd7def67c8c8ed3e01b6c0049799ae4ca8790f35d0343527b2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STDPwdConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STDPwdConnection.h",
+      "bytes": 3077,
+      "sha256": "9aec586b6e34d36e66f0926ec9720253e4c6dec1af4cb5963112feea0cfbc3ba",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STDPwdConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STPConnection.cpp",
+      "bytes": 5559,
+      "sha256": "39416a6a597464029b7d9418d4db23207368fefb59a48d604116c491e2ffccb3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/STPConnection.h",
+      "bytes": 4606,
+      "sha256": "a3bc225549a77f54f786d9ad0df002b1cf231a199bf60b83710ed8c3b11380e1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/STPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SimpleMatrix.cpp",
+      "bytes": 93,
+      "sha256": "eb75e11bb6802d9f2a1fecc14e58f7cf9d7f768ab65e76dc73f27b414c04112e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SimpleMatrix.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SimpleMatrix.h",
+      "bytes": 16932,
+      "sha256": "b147838492f79acedf475249f55ff4c0784b663e33a465c4d4fd946a2a0908ce",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SimpleMatrix.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SparseConnection.cpp",
+      "bytes": 31952,
+      "sha256": "d5695f456ce20db73bccfae5f2e0d75d828afc1a4196de865b8dbbc97003a985",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SparseConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SparseConnection.h",
+      "bytes": 19061,
+      "sha256": "c64dd4d76d394775fb81305756ffc39c125051d81ed96d567c1f021c72cc35ad",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SparseConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeDelay.cpp",
+      "bytes": 3683,
+      "sha256": "8412e0bb4cce71117636eddc7f92ef5affd28998d04e5cba5f723154e6941fd2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeDelay.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeDelay.h",
+      "bytes": 5377,
+      "sha256": "ff25caa9900eded74122e596da941a7712969c90ab217c48961b9a55ec6f95cc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeDelay.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeMonitor.cpp",
+      "bytes": 2398,
+      "sha256": "7e62aa8e36cf03e2b7a8f7069c2c2fd28c5add46b845dda42cdbdbd6413e110b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeMonitor.h",
+      "bytes": 3744,
+      "sha256": "df00b259b6779e108c7210ef643dcd5ebcfaad05527a9323de66ec6863406c7e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeTimingStimGroup.cpp",
+      "bytes": 5658,
+      "sha256": "844bba1911619729c92fc07bff89041b30840b530f53b08c52e572031934bffb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeTimingStimGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikeTimingStimGroup.h",
+      "bytes": 2372,
+      "sha256": "e4d113ea6076caa69f69b0722d143e56cb6bfce6c3d114d0087963b1d0a1887a",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikeTimingStimGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikingGroup.cpp",
+      "bytes": 25728,
+      "sha256": "ddc848bcd2f8448b2f7aabfb67912b24ed87341347cceb455a63be3aade328fc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikingGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SpikingGroup.h",
+      "bytes": 16935,
+      "sha256": "60d3965c4ebc2de3d8931f27911f0271ce00f072674c23757fa4dacfb846f3ad",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SpikingGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StateMonitor.cpp",
+      "bytes": 4910,
+      "sha256": "f90cbadcc9786cbeb550785b1cb094ac086b6a99d2374dc32122290062c6e3d1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StateMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StateMonitor.h",
+      "bytes": 4716,
+      "sha256": "2240c2474eb60eca66c1c6d75bea7cef6aa221d67cb168109474fafcc147d65a",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StateMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StimulusGroup.cpp",
+      "bytes": 17010,
+      "sha256": "1cdb59254cbc8ddb83bd180a3dff817761faac7d5c4b5a7658907904b5ee6244",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StimulusGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StimulusGroup.h",
+      "bytes": 9756,
+      "sha256": "237e1678400511a3834fb438af9e38dc3c136ecb867b83f1accbed2742345ed6",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StimulusGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StructuredPoissonGroup.cpp",
+      "bytes": 3029,
+      "sha256": "67ba7daa58c4d4856a3d37ef5274558122891281597ce257a01ef09eb3553a14",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StructuredPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/StructuredPoissonGroup.h",
+      "bytes": 2719,
+      "sha256": "483d15fc67d5bbc56c97a85c18eb809478c18e900451d3a801038c54b164c7e4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/StructuredPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SymmetricSTDPConnection.cpp",
+      "bytes": 4445,
+      "sha256": "209028cf2c56b4477a0532a51268b9a8380075a359d00cc8147eb2baff36d116",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SymmetricSTDPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SymmetricSTDPConnection.h",
+      "bytes": 4186,
+      "sha256": "ecf0a8b00c58e1e3a219bb2fb844f1faa20f845f76a82729f9ac65f98da66a08",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SymmetricSTDPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SynapseModel.cpp",
+      "bytes": 1246,
+      "sha256": "7d9c2c7bc00815f5f7a66f0060aeb5729f9c72dbdc9985a56b81c37cb9f76436",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SynapseModel.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SynapseModel.h",
+      "bytes": 2168,
+      "sha256": "a8b7848c33d03941f57008eaa16861500c17fa99d749c9fe4c0b0edfaba5dc49",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SynapseModel.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SyncBuffer.cpp",
+      "bytes": 11684,
+      "sha256": "b6c408f346b76dfef57aa226f3938dcf5ba0dceae281fe2be9a4c580f9624eb1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SyncBuffer.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/SyncBuffer.h",
+      "bytes": 4188,
+      "sha256": "ae4b86849c9173bafddf0d9ebe49a1bd3218853d73d5eaa7321d7ee334d36456",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/SyncBuffer.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/System.cpp",
+      "bytes": 25626,
+      "sha256": "07935e5e040bea82b49845b6b5cd60d9d3e2a76f505cce7daf9cf89632296d11",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/System.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/System.h",
+      "bytes": 12917,
+      "sha256": "c7e4a9066bce5f04b11b706eee8b264855cd6966cad561223747a60013668331",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/System.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TIFGroup.cpp",
+      "bytes": 5195,
+      "sha256": "14cb3acd8743b6d24997d6dbce7971a9e9e46bc2f949ad56c3013be6b8826c37",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TIFGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TIFGroup.h",
+      "bytes": 3644,
+      "sha256": "bb6ce5e3d657dd4fb5dd6f77f7923e00f31de3befb4eaf2117679f4a917d3bd4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TIFGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Trace.cpp",
+      "bytes": 1608,
+      "sha256": "4d0356abe0cd60afb788f0ba97c6ab46ff02e6d34951dc7c522db7ee5a10682e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Trace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/Trace.h",
+      "bytes": 2603,
+      "sha256": "1debfac5e56a8da0ca2fb5ad81e287706dc994ba6744b65b62ab91e07bbf94e1",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/Trace.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletConnection.cpp",
+      "bytes": 6338,
+      "sha256": "1df3a62540d5235b2a7c011f02245020503e370fa7d58efe44071e50a748911c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletConnection.h",
+      "bytes": 6470,
+      "sha256": "09878e01498b6b6ecc20141fd890bd7891854d1174e12cb1c7ce379ec96d2ed3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletDecayConnection.cpp",
+      "bytes": 3112,
+      "sha256": "64feb1d53b5815a3036560759f0d6c3ac67caf647bf24ef42112f93b1606787c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletDecayConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletDecayConnection.h",
+      "bytes": 2583,
+      "sha256": "7484a47afb88b50f09f9364438f4adb2130de5fa79a0f185409820d3b9318844",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletDecayConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletScalingConnection.cpp",
+      "bytes": 7325,
+      "sha256": "016bd249efb1c1214839db5726e4e8e970515d333509962a0ad2acfc72a076b2",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletScalingConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/TripletScalingConnection.h",
+      "bytes": 3151,
+      "sha256": "00f7826124c735c859876521e37a80932dc79cb6954403fcf00efa2c864f5a3b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/TripletScalingConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/VoltageClampMonitor.cpp",
+      "bytes": 1675,
+      "sha256": "1db12582df1117994e1fd1b76dc1960ece588dcc27934b359edbf0e439dfa652",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/VoltageClampMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/VoltageClampMonitor.h",
+      "bytes": 2121,
+      "sha256": "fcafcd3321ac9c2420b8b8956d23dcd9ccdd72f38fa1491be7e6eabb57f0d058",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/VoltageClampMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/VoltageMonitor.cpp",
+      "bytes": 2352,
+      "sha256": "655dbcecee25d9e84209f85d9c5a512138ffc65e61899b12835c295eb7e6106e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/VoltageMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/VoltageMonitor.h",
+      "bytes": 2169,
+      "sha256": "c9a782bcecb8205421254537be403f49b9bdde682b9a5756eaa2771bca74156d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/VoltageMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightChecker.cpp",
+      "bytes": 2118,
+      "sha256": "055b259fefa9ef027197ce97a5a2d923f1665f051b2a48ef309063abb4a57e10",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightChecker.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightChecker.h",
+      "bytes": 2523,
+      "sha256": "1faa099dd3778e762676499b470f8a6c01dfc4893de06d91c97d43501b462a29",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightChecker.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightMatrixMonitor.cpp",
+      "bytes": 1938,
+      "sha256": "953ef706f2d92581d111800c1933c6be8bad4434669cce45c0e6822ba548fbea",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightMatrixMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightMatrixMonitor.h",
+      "bytes": 1704,
+      "sha256": "ed51b1c9a059fe5550a36bf240d1bad3bae2e5f26473557899c60c80fd163b55",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightMatrixMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightMonitor.cpp",
+      "bytes": 10120,
+      "sha256": "4d7c599c5c4fe6c468b8c00869c3354121bf63fe76ccb1fe27be5dff94e756b3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightMonitor.h",
+      "bytes": 8312,
+      "sha256": "6c38e975ceae266ce57c66263285c95923749a7b17d6e6aa2807f1e1fcf1907f",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightPatternMonitor.cpp",
+      "bytes": 4376,
+      "sha256": "1f5412005317c1da1d27bdcd92c364423ae49ffcbdf0bc3e67e372d242c2770c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightPatternMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightPatternMonitor.h",
+      "bytes": 2707,
+      "sha256": "c71c78b154f0cb77ef73bf34f04aa8309d2de898ade17dfe842fddd269157c3d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightPatternMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightStatsMonitor.cpp",
+      "bytes": 1884,
+      "sha256": "d401e215d5c9d47932ef99bbc2a4f4c3fe0c351da81950f53565a321b7153afc",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightStatsMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightStatsMonitor.h",
+      "bytes": 1753,
+      "sha256": "41e8443863d895d8ebe72e593a00b36082c1e579159caf80794c45e8e3e7e79b",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightStatsMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightSumMonitor.cpp",
+      "bytes": 1854,
+      "sha256": "86a4008b4575ebc78c1864022217895baa523b18e8efa8d1add282d19e1d3f05",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightSumMonitor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/WeightSumMonitor.h",
+      "bytes": 1723,
+      "sha256": "56f8c95d12bfa93a1494e210c71213acb379407b2c2fe3b81967071a8ec09c57",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/WeightSumMonitor.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/auryn_definitions.cpp",
+      "bytes": 4534,
+      "sha256": "d70296ac693dfb89f3d2f9bb594a697b609c073b3d229da02b7a47a88b5b11e3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/auryn_definitions.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/auryn_definitions.h",
+      "bytes": 15288,
+      "sha256": "ea238dda7970b4aad4c7d1511251ccd012be9accb1b7c854850a512b363dbe00",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/auryn_definitions.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/auryn_global.cpp",
+      "bytes": 3589,
+      "sha256": "df14890521fb2aa52544024d7fe136aed558e09f0bb3105cbc2e8c528f8ced33",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/auryn_global.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/auryn_global.h",
+      "bytes": 5572,
+      "sha256": "5e76f754308d30a849986448a776b987c90acd8004611f82449eed8384317c07",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/auryn_global.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/src/auryn/mk_version_info.sh",
+      "bytes": 1191,
+      "sha256": "f24cb9c9e921bf594a57a46dcc1da1a9260e463c526c5ea5b79f41d8c602f7ab",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:src/auryn/mk_version_info.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/coba_test/run_coba_parallel_test.sh",
+      "bytes": 1152,
+      "sha256": "14e17519d1bc7bc1e83b2261cdb8ffd29735dcfb5d640d872fa50a9853621d3e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/coba_test/run_coba_parallel_test.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/coba_test/run_coba_test.sh",
+      "bytes": 1196,
+      "sha256": "f70912867a53dcc021d525db4e2cbe74d8ee55284299c694ebd3fc6e2769d48e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/coba_test/run_coba_test.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/run_network_tests.sh",
+      "bytes": 92,
+      "sha256": "7d16c8d22e3a23a5cd73ead87608187906f6ae6fa0133c0991a7e9770a5e8f62",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/run_network_tests.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/run_tests.sh",
+      "bytes": 150,
+      "sha256": "df6d6ee962e9d78be846d202e891a7181cc94f02e6c531cd7b15ab4c65b3208c",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/run_tests.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/run_unit_tests.sh",
+      "bytes": 381,
+      "sha256": "a5b36090ea3d3cebe3d45bf4ff2c126533eaffacd58b95f475eb486c9d6cde9d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/run_unit_tests.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/CMakeLists.txt",
+      "bytes": 374,
+      "sha256": "be21ff30d9a809d36198d632fd735d4c456dace586233bd9db8e41acea18be39",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/CMakeLists.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/README.md",
+      "bytes": 156,
+      "sha256": "5836750c351062def25faf9e121d14f2c239659fd0e152e7ed8a5e4984b0bb97",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/README.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_AurynDelayVector.cpp",
+      "bytes": 987,
+      "sha256": "61b5b7ded6824b260828c22096081fccbb36d180fe604c922aabf17302bff417",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_AurynDelayVector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_AurynStateVector.cpp",
+      "bytes": 2020,
+      "sha256": "103551e496e30c9d64d1077124f49a8a54b14b13b20835bb7cda2750c33d08fd",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_AurynStateVector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_AurynVector.cpp",
+      "bytes": 921,
+      "sha256": "648d70d960b8e9bbfd6fbf1dd439372d92cd6b2f74471ef14988c88f6f896bd3",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_AurynVector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_ComplexMatrix.cpp",
+      "bytes": 4618,
+      "sha256": "c00fbf7e857bebe5035e16ea3dc49123894bdaf6e194591dd6abda31d952b680",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_ComplexMatrix.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_EulerTrace.cpp",
+      "bytes": 1701,
+      "sha256": "739aed88630d0d6f2c3a5afa809df0c98246b204ad20510a31715ef6d4ba9233",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_EulerTrace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_LinearTrace.cpp",
+      "bytes": 2769,
+      "sha256": "86cf85e8e94248a80d9bbf6646b0232bd9d32f4d8264516cf133bb54939813d4",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_LinearTrace.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/test/src/test_SimpleMatrix.cpp",
+      "bytes": 2926,
+      "sha256": "1bba9dd095dce24de531a780761ea7c0dae4d8e3c1a35ebc78e6f528ea5b0bcb",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:test/src/test_SimpleMatrix.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/CMakeLists.txt",
+      "bytes": 253,
+      "sha256": "3117e0e64d3ee365a4ab625a792f9cb99179bbefb079396f6ea4089bd4ff8645",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/CMakeLists.txt"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/aube.cpp",
+      "bytes": 9547,
+      "sha256": "9189e8ba885bb8d8cefcb8c26ddcc90a736acfe74f1eb75449460a5969d2715e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/aube.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/aubs.cpp",
+      "bytes": 8355,
+      "sha256": "8d919f601979ffd065e46c46f81ab37fddd11456533312f0fe20ddf9314c344e",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/aubs.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/README.md",
+      "bytes": 386,
+      "sha256": "40a290928db6bace72a95617688b756c5b77cc1443cf39d7790fa0e73a3b0b38",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/README.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/auryntools/__init__.py",
+      "bytes": 133,
+      "sha256": "e4af0d3c0145e25a2bfd090f370be4a55ab04522aebaaf522704a51d9158df30",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/auryntools/__init__.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/auryntools/file_access.py",
+      "bytes": 13460,
+      "sha256": "36c5d33335ba6bd07934d208a9e2b684ba3daf92258710f1c1414df74eb99b6d",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/auryntools/file_access.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/auryntools/stats.py",
+      "bytes": 3326,
+      "sha256": "053e424a583ef67d9711bfcf4886fa82141ee711e762d477d50e1c28c3e34e75",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/auryntools/stats.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/auryntools/utils.py",
+      "bytes": 865,
+      "sha256": "50925f3acbd158d6eda326d80788ed1e2d3b3aacaa5d3637f8aeeda67109047f",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/auryntools/utils.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/linear_receptive_field.py",
+      "bytes": 1111,
+      "sha256": "e6073fb50d29786203eae16396225cfbcbf67e8d7b0f58c4fbb7f8812d963267",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/linear_receptive_field.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/membrane_potential.py",
+      "bytes": 527,
+      "sha256": "5fee3bda38628bbbe7e7498df1dc64bac5b5b5e4ea20e0a15f1577cd4c427368",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/membrane_potential.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/merged_spike_raster.py",
+      "bytes": 551,
+      "sha256": "4d0a6e0c2c0a7df985713dcb43129e7553006a98e32d949647464a93bac6e7ed",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/merged_spike_raster.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/simple_spike_raster.py",
+      "bytes": 484,
+      "sha256": "72329f864af9954c9cd9da5819e79cadfab367cf70a27d9e173ccf112ecabeaa",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/simple_spike_raster.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/auryn/tools/python/simple_spike_stats.py",
+      "bytes": 1065,
+      "sha256": "9ed7746a570631f6b90d92f2ac26f0bd5d41bce8203f2e406347a69bf0e44bd6",
+      "origin": "git:auryn@4a757b0f366d01d5b23002e77dc05ced33c42ea3:tools/python/simple_spike_stats.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/LICENSE.md",
+      "bytes": 35148,
+      "sha256": "0ae0485a5bd37a63e63603596417e4eb0e653334fa6c7f932ca3a0e85d4af227",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:LICENSE.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/README.md",
+      "bytes": 3635,
+      "sha256": "ddbac434cc59ec931246b63a606dceedf3baf7b9a4cc9eb6aede70a0272d6e56",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:README.md"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/credit-assign/build_current.py",
+      "bytes": 3276,
+      "sha256": "cebeb8a33c2cac219ddf0fc0b1114ae3af85a9c84de84e36beb97d519109492d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/credit-assign/build_current.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/credit-assign/plot_creditassign.py",
+      "bytes": 3622,
+      "sha256": "dd50d6499306b5d002097c80d4c7c096f0a42559b7290edd0234ccf9a66d03c2",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/credit-assign/plot_creditassign.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/fftransfer/plot_fftransfer.py",
+      "bytes": 6348,
+      "sha256": "6dd46dc7b502515495059d6925a40203db1cb7f3655486ed3b9a44de96537751",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/fftransfer/plot_fftransfer.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/learning-rule/plot_all.py",
+      "bytes": 7932,
+      "sha256": "4e94a04f49148087906d1693edab696a1af3f7e66619ce5528d64158af35a030",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/learning-rule/plot_all.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/learning-rule/plot_bp.gp",
+      "bytes": 173,
+      "sha256": "1399cd76d5fc258cba0f27356fa385a565bc97d1194080ac0562404b63b61eea",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/learning-rule/plot_bp.gp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/learning-rule/plot_wsum.gp",
+      "bytes": 152,
+      "sha256": "b039885a6edf472b4b98838e0d565a0321b2184e0fbfea098ead39c79f43386e",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/learning-rule/plot_wsum.gp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/learning-rule/plot_wsum_single.py",
+      "bytes": 395,
+      "sha256": "edd039172fc614cc9a74852c8a35b495d79b9b0c5fa2d356dc879d404d2aca0c",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/learning-rule/plot_wsum_single.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/ebsynapse.py",
+      "bytes": 1034,
+      "sha256": "f7311e5f3f8de2bd92ddcb775a150e6e4d63e8860c3f46b639f21a07db30e75b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/ebsynapse.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/env_py3.yml",
+      "bytes": 1834,
+      "sha256": "bc210bf2ccf60df1f66f879b917e98f18fb952fcc8cbf455059a3e4801abfb4e",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/env_py3.yml"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/neuronstate.py",
+      "bytes": 4484,
+      "sha256": "c944906374e9b97479ce23acad7dc75c6ea265dacc9defda824ff46a0c59b31b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/neuronstate.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/pairingprotocols.py",
+      "bytes": 8341,
+      "sha256": "4761d4b7d50690caa55647bcbc9c0380ef6e0a52e179d93081304e7e2c74b994",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/pairingprotocols.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/plot_all.py",
+      "bytes": 1593,
+      "sha256": "afadfc29c55d2b78aacda8a660d4add4e0d442cf16ec108266a6c4dc7b35016c",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/plot_all.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/plot_all_adaptive_rule.py",
+      "bytes": 3646,
+      "sha256": "28126d454b046c2cb4c79569cbb60a32a611a132d11117972067e8403bf2aa52",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/plot_all_adaptive_rule.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/preeventsynapse.py",
+      "bytes": 2827,
+      "sha256": "7a8a3641b4b113d19ce478e9e564af1e8b22465c15eabb7e773944aa1a6392b5",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/preeventsynapse.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/simulate_Sjostromprotocol.py",
+      "bytes": 2877,
+      "sha256": "8822737f1d46cbfaa42aa9d3b39cfc200ec2f3b01f2e82ab3398dddef4062765",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/simulate_Sjostromprotocol.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/simulate_burstpoissonprotocol.py",
+      "bytes": 3474,
+      "sha256": "5c7bfe07ecdd16b044147f8a2d09a181ffca66dbc3053797b60a32751c456106",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/simulate_burstpoissonprotocol.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/simulate_periodicprotocol.py",
+      "bytes": 2525,
+      "sha256": "314f40f47c8303372b54b446b755312d1502802adcb602261b7b0a9197df27f5",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/simulate_periodicprotocol.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/plasticity-protocol/simulate_randomprotocol.py",
+      "bytes": 5810,
+      "sha256": "2e854b21d52dc676490f1ba62b8cb8d5e8fd2dbca21d16028b6fb2ddd4e085d7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/plasticity-protocol/simulate_randomprotocol.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/propagation/plot_ficurves.py",
+      "bytes": 1529,
+      "sha256": "6cfd4e8aa70994b950b1ab0e7eef5c8fe1f5737dad4e8cbe1283f24159723fa5",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/propagation/plot_ficurves.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/propagation/plot_propagation.py",
+      "bytes": 9409,
+      "sha256": "3d76e43ff53ec1eafdda9eedc09c9466c3535af79f5af598bdfc33877317c899",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/propagation/plot_propagation.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/propagation/plot_propagation_inverted.py",
+      "bytes": 10432,
+      "sha256": "dbbba316c92598c7c8cd9e143e05fea77bd86dee099cd155abeef96181e8770f",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/propagation/plot_propagation_inverted.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/propagation/plot_raster.py",
+      "bytes": 596,
+      "sha256": "769c8fcc1a409d3f94b34256a4ecc9ae931bfb2329af95154415ca2ebffbebc9",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/propagation/plot_raster.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/raster_analysis.py",
+      "bytes": 30882,
+      "sha256": "2846f3ee84179162bbe67e9ac7373459a1b8123148ccb08e8b9a01c344a9f42d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/raster_analysis.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/single-pop/mean_voltage.py",
+      "bytes": 6809,
+      "sha256": "2d9467919e41d99ddaf5c3eee939de80fdd27c8d9ebd721b5204a1706e986db9",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/single-pop/mean_voltage.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/single-pop/plot_singlepop.py",
+      "bytes": 2260,
+      "sha256": "9bb131020cdd5f00211c7b8d9343a728e7fb3ce7618ae32dc246b900e17ff6d0",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/single-pop/plot_singlepop.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/thesis_mplrc.dms",
+      "bytes": 5540,
+      "sha256": "d79b04359425ba69c10a396651018117429d116ce9daa6d4647d0854ca9894ae",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/thesis_mplrc.dms"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/utils_plotting.py",
+      "bytes": 1582,
+      "sha256": "80b78a412dcb3cf7f2354bf8fd799af614a5c17b4762681716cbebaeb67b37ec",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/utils_plotting.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/voltage_analysis.py",
+      "bytes": 3209,
+      "sha256": "86294e7b63985b5fd4b1e03bb2c1321532bfc938f20eaa8bc90051ac07bcc96d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/voltage_analysis.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/xor/plot_FigS3.py",
+      "bytes": 3986,
+      "sha256": "b3061f1e002c09fd0667c0baabb2ad15fdf7c15f0d23b78a52f2a2376a1785fd",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/xor/plot_FigS3.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/xor/plot_figsupp_timescale.py",
+      "bytes": 2606,
+      "sha256": "a3c31afbf3863020d8e0284336aee6db74030eefa5fbd1e067309f7319895141",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/xor/plot_figsupp_timescale.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/analysis/xor/plot_xor.py",
+      "bytes": 13508,
+      "sha256": "674dcb704183bc03dd00269e6ce90287b2302b3084815af67088947808fb9518",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:analysis/xor/plot_xor.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/Makefile",
+      "bytes": 1440,
+      "sha256": "35696603296f298faad6dd800e58a1f94575e38bd3c9034509acbd50eb25c302",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/Makefile"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/run_plasticity_rule.sh",
+      "bytes": 1144,
+      "sha256": "afd95511d3f3e1b021bf88514e71d67e0ebddf76a6b151e0074eb68574de382b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/run_plasticity_rule.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/run_propagation.sh",
+      "bytes": 667,
+      "sha256": "5e8b7f6ec93bbccedd5124aada16ec70f8631346da617100cfa5d1f02eb1e7a4",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/run_propagation.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/run_xor.sh",
+      "bytes": 691,
+      "sha256": "489d004f97f216c7ee2524257677d8246ce491cc210e017bc7eabb80b6779e90",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/run_xor.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/sim_plasticity_rule.cpp",
+      "bytes": 12797,
+      "sha256": "7498650e42520d89a27d4a5b8e98d2acbe02c607573f19117f89a1b31aa32418",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/sim_plasticity_rule.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/sim_propagation.cpp",
+      "bytes": 19204,
+      "sha256": "5cb9cc350e98c9dbe71494a3df66127564dbf179c2553f181c1eb4b7b00d64d4",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/sim_propagation.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/sim/sim_xor.cpp",
+      "bytes": 35246,
+      "sha256": "dec2ea463b8bfb3d4f130ccaf6d79a6fdcb7aa9c427fde6f95e01b4d38072696",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:sim/sim_xor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/AdaptiveEBCPConnection.cpp",
+      "bytes": 5525,
+      "sha256": "fef9d4aecba6cccb137a6b5eadd9cbc44c427f6c241ed18ccca605ed041df3a8",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/AdaptiveEBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/AdaptiveEBCPConnection.h",
+      "bytes": 2649,
+      "sha256": "133d1c8cf35ff5da9c88cac5169f73e4c53f5266cd937f2e64acef846a5f39f7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/AdaptiveEBCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BCPConnection.cpp",
+      "bytes": 6514,
+      "sha256": "803b85e865335a327a88de9ab13cd9e167127ca6bb39df290ee2e46e776ab11f",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BCPConnection.h",
+      "bytes": 2959,
+      "sha256": "1553f07d597887a62696fbd5113aca9d8012f4659a9d190d076f1565250c320f",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BiasConnection.cpp",
+      "bytes": 5256,
+      "sha256": "a5b9dd7917d072009043d396eaada7ed4107ebee3b32687f7c9dfcfafccb13fe",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BiasConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BiasConnection.h",
+      "bytes": 2027,
+      "sha256": "6d45852e474df22bf4cd83704a976a4d5550caeec409feffb5f3781fdc3694d7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BiasConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BiasIdentityConnection.cpp",
+      "bytes": 6619,
+      "sha256": "dc505e4677980c2b4328a4461465af963be92654b2b039e922fac7d44b980f3b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BiasIdentityConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BiasIdentityConnection.h",
+      "bytes": 2953,
+      "sha256": "3f41ef0859377f5f0fff8fad6a46915a9f4483d90566e1d4db386df775632ca7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BiasIdentityConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BurstPoissonGroup.cpp",
+      "bytes": 4564,
+      "sha256": "710dce59ec36d61aedc47e2e2fef86d366ba552d4b53b4af14528c869a470193",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BurstPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/BurstPoissonGroup.h",
+      "bytes": 1872,
+      "sha256": "f7fd05e70985d03562828cce43e26b859af88af4be53c3a96cdadd364070050f",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/BurstPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/EBCPConnection.cpp",
+      "bytes": 5641,
+      "sha256": "64741544b5257df33fa820841641891c7586b760936c97bc638f36031e4a64a0",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/EBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/EBCPConnection.h",
+      "bytes": 2269,
+      "sha256": "15030c535159160b402d4b74fe44177766340794c2ab9d675cd8ff01bad81ec3",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/EBCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/EventBurstPoissonGroup.cpp",
+      "bytes": 4125,
+      "sha256": "f617d3ec40278211e63481835262fc26fe216defdd31ad5e13dbe7aee5c0ab9d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/EventBurstPoissonGroup.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/EventBurstPoissonGroup.h",
+      "bytes": 1520,
+      "sha256": "404d0f0ae8299e139f19dac7d55d22ff58b6934ac57b18d0da749d4c5732151b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/EventBurstPoissonGroup.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/FileCurrentInjector.cpp",
+      "bytes": 4049,
+      "sha256": "7a9832bbb4149640bce710efc2e521b4c3a62823b193753ad17ab1564f41ba64",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/FileCurrentInjector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/FileCurrentInjector.h",
+      "bytes": 4484,
+      "sha256": "115db6d055bb70a258a4292b5a90684f80bf306181981ba72299d58ec6746fae",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/FileCurrentInjector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/STPeTMConnection.cpp",
+      "bytes": 3704,
+      "sha256": "c84da9fe005a2982cd7652b13316571ede7d6c2ea9394488e124ae3db0582a1c",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/STPeTMConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/STPeTMConnection.h",
+      "bytes": 4122,
+      "sha256": "89484a38e95eebb38a040d66336fd602ac5518344c222bb126f897c8c436aaad",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/STPeTMConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/SineCurrentInjector.cpp",
+      "bytes": 2310,
+      "sha256": "82b9f0322cfc9b00cdb90b588d0cd89d3d647ba2eea7c8db93f79073020186db",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/SineCurrentInjector.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/SineCurrentInjector.h",
+      "bytes": 3647,
+      "sha256": "7835c5b90ad11ddb944cf1c40a1cbbbee5db0a04eb74f5141253d8024d2cab16",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/SineCurrentInjector.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/TransmitBurstConnection.cpp",
+      "bytes": 2347,
+      "sha256": "b561021e712241bac54117a32502246fc2f7313f6c7ae9572e0c3489b0b3ccec",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/TransmitBurstConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/TransmitBurstConnection.h",
+      "bytes": 2014,
+      "sha256": "7fb96d51d92cf81106044defa5c81a95a6fc24bcf8f7304a420f8aba1f8095f7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/TransmitBurstConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/TransmitEventConnection.cpp",
+      "bytes": 1535,
+      "sha256": "b2110151827631c479ffa30e9f0a3e58fc2cc65ceb8b0252f1bb36d3d2104e66",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/TransmitEventConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/src/TransmitEventConnection.h",
+      "bytes": 1247,
+      "sha256": "3ee0a5d3fcf938df1edf2d51797e461c0cadae6ffc6a54b34b62b6866eb9f1a9",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:src/TransmitEventConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/Makefile",
+      "bytes": 500,
+      "sha256": "8cd500e63a4267e31b60505d1716751db49eee9cd4fb37f7ff880f40e812991a",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/Makefile"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/analysis/plot_timedep.py",
+      "bytes": 5143,
+      "sha256": "8fceff583d3eef6c5f0afad11735a5feda5de41bb0172e8b22c0f5f8223f8fdd",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/analysis/plot_timedep.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/main.cpp",
+      "bytes": 21189,
+      "sha256": "441793edb117e25332b453bbc66eb13c69cbc04593d89d5ecf412935b0242376",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/main.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/readMNIST.cpp",
+      "bytes": 5400,
+      "sha256": "20534bf19499733754c3b916fa61bc75d53f7e42061c9f607332f0ada2613e40",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/readMNIST.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/readMNIST.hpp",
+      "bytes": 620,
+      "sha256": "e53ca9797bc2268ab37949543aaad4f055787b1b0ec1a3ec64447d55fcfe6d2e",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/readMNIST.hpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/coarse-grained-model/run_coarse_grained.sh",
+      "bytes": 52,
+      "sha256": "fad403078dc197e38ef7940f3477efe7aaabdbe326bd797e11c07309b920a7cc",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/coarse-grained-model/run_coarse_grained.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-analysis/ficurve.py",
+      "bytes": 4080,
+      "sha256": "c62ce3c645703b2ef11e8d547a164ce7408ed3eac86002112be9f56d7c16099f",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-analysis/ficurve.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-analysis/transfer.py",
+      "bytes": 4744,
+      "sha256": "216ddaefcb40cdb0025dd13e09029d834219146ed657d2852d57155fe4c72880",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-analysis/transfer.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/Makefile",
+      "bytes": 1375,
+      "sha256": "50a0678bd5d011905970aadec125578819213acd5963fb9ba198a17989f55e1d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/Makefile"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/run_dendritic_modulation.sh",
+      "bytes": 1302,
+      "sha256": "1d66ea79691f71f9553c98473e2be037647576a2b16ad9b990b4ec7e95f7427d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/run_dendritic_modulation.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/run_normalization_of_bpcurves.sh",
+      "bytes": 430,
+      "sha256": "a7e31ecf84f09d53d441eb063c9808d346ad6f64e8f9bb984e5ec7eb86b704b2",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/run_normalization_of_bpcurves.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/sim_dendritic_transfer_func_modulation.cpp",
+      "bytes": 11546,
+      "sha256": "35317432eec116cd5c8cfcc6f94ac8ebe3e52021edfc07fac2fd63f551deb779",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/sim_dendritic_transfer_func_modulation.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/sim_direct_transmit.cpp",
+      "bytes": 3335,
+      "sha256": "4275100ed338d04fdb4e233c64add8b98cde47b86cb98226aa2f0968c975ce53",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/sim_direct_transmit.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/sim_normalization_of_bpcurves.cpp",
+      "bytes": 8462,
+      "sha256": "b61bfe6abda12f8e59eca00775d7be8bdcd3fe5c9182783e02553f9f418d78f7",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/sim_normalization_of_bpcurves.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/supplementary-figures/supp-sim/sim_xor_symfb.cpp",
+      "bytes": 35398,
+      "sha256": "6e4377c0e6c4ca75e0ea2250f1e5896942617789f3f33ebfb5eb791013d1c723",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:supplementary-figures/supp-sim/sim_xor_symfb.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/Makefile",
+      "bytes": 1375,
+      "sha256": "fcdd9bfcff4d5b03c562240ed5082f34cdcd514aea9be1eff3bd0708d6219000",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/Makefile"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/construct_identity_connection.py",
+      "bytes": 698,
+      "sha256": "b0c0e6dd8a7125b0bc78d639d5299dc6fe42872069ea6f7f8cad4f348837228b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/construct_identity_connection.py"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/run_test_adaptive_ebcp.sh",
+      "bytes": 475,
+      "sha256": "c0e233f09b574147b480e8f2116b2a3fd49293c95b3e35bfe7ceaae7d9fceb73",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/run_test_adaptive_ebcp.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/run_test_bias_conn.sh",
+      "bytes": 453,
+      "sha256": "bca3338c87659eabc47f8c77f88e1340ce41bc4d8b96e4daa2db86c4b10821b4",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/run_test_bias_conn.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/run_test_bias_ident_conn.sh",
+      "bytes": 496,
+      "sha256": "3e9ca63727a76b7caf03c3d4d5d49f8c8abdf92ceff394d0da28f55fce1517ab",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/run_test_bias_ident_conn.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/run_test_burstpoisson.sh",
+      "bytes": 104,
+      "sha256": "300840e3e1de19669affbb19496b9d1f90da26629d3b7dbaa6259708c1178894",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/run_test_burstpoisson.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/run_test_ficurve_bpoisson.sh",
+      "bytes": 175,
+      "sha256": "664752be5f5a33cde6a73a2b806e7498e6df6e8c6cdd721288e1d4cde945972d",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/run_test_ficurve_bpoisson.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test.sh",
+      "bytes": 61,
+      "sha256": "4694c7984c378201c0132e156bd762f393e43555a42af3f3b4b4875796871e7b",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test.sh"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_adaptive_ebcp.cpp",
+      "bytes": 11490,
+      "sha256": "54a8514ebd29872c8b5608c7b85f046002bd056edfe2404b8f945ff2cf9dc2d6",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_adaptive_ebcp.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_bias_conn.cpp",
+      "bytes": 12071,
+      "sha256": "c7459f3a53644290b745c40162634122cdd4dc9a4e073ace7de1e2b40ed426db",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_bias_conn.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_bias_ident_conn.cpp",
+      "bytes": 11748,
+      "sha256": "75d90bc9122b31a985e8f0acc5d308e89abf10f7b665de4afce59a59fd510238",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_bias_ident_conn.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_burstpoisson.cpp",
+      "bytes": 6973,
+      "sha256": "1f300ff008c1d2f6411d32687bfc68eff8227f00e16f93dc0bba10b6ea832c16",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_burstpoisson.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_burstpoisson_simple.cpp",
+      "bytes": 4311,
+      "sha256": "6901ece512d5b2294bac08948bf03f772c2f77ffcbc36bf06d1b27a3bf37bfa8",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_burstpoisson_simple.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_ficurve_burstpoisson.cpp",
+      "bytes": 5725,
+      "sha256": "4f8b4ad66d4a7cea0cd3bb39557f8b5a90f9726e8b4f512c564161e747d6388e",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_ficurve_burstpoisson.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/upstream/spikingburstprop/test/test_identity_connection.cpp",
+      "bytes": 2506,
+      "sha256": "4b77eff89705fd4e68c1e59d315fa4f46b09720f2ae6cd7d92aea57e71d91fba",
+      "origin": "git:spikingburstprop@a8ff7ca77924b026f9680be5f73420fe20de5e5f:test/test_identity_connection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/sim/sim_xor.cpp",
+      "bytes": 46088,
+      "sha256": "bd56a02d2e65db078c31d630a36c568a966607cf361a461e5c8703f0c6d9fd89",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/sim/sim_xor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/AdaptiveEBCPConnection.cpp",
+      "bytes": 6905,
+      "sha256": "ad4253022039f78f350c394f08070abf2c362894ec8b866b52cb1ff45d54f977",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/AdaptiveEBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/AdaptiveEBCPConnection.h",
+      "bytes": 3883,
+      "sha256": "c725ec6783608d7c81d12490bdb1f2048a0fbfeb396822a2e977af2449b83a2c",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/AdaptiveEBCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/TransmitBurstConnection.cpp",
+      "bytes": 2841,
+      "sha256": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/TransmitBurstConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/TransmitBurstConnection.h",
+      "bytes": 2987,
+      "sha256": "b32362a74a8d80ac5aabb7c6fb569f5d398e9e82362a07548148853c2cbc307f",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/TransmitBurstConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/feedback_window_593341.h",
+      "bytes": 1939,
+      "sha256": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/feedback_window_593341.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/frozen_593368/src/tonic_kernel_593330.h",
+      "bytes": 1186,
+      "sha256": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b",
+      "origin": "literature/deep_reading_20260919/evidence_593368/source/A/burstprop/src/tonic_kernel_593330.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/sim/sim_xor.cpp",
+      "bytes": 46162,
+      "sha256": "33c0255d48c8246901956335abc4deb35ffa6ddf5df9f5eae25905ed1ea7c42d",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/sim/sim_xor.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/AdaptiveEBCPConnection.cpp",
+      "bytes": 6905,
+      "sha256": "ad4253022039f78f350c394f08070abf2c362894ec8b866b52cb1ff45d54f977",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/AdaptiveEBCPConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/AdaptiveEBCPConnection.h",
+      "bytes": 3883,
+      "sha256": "c725ec6783608d7c81d12490bdb1f2048a0fbfeb396822a2e977af2449b83a2c",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/AdaptiveEBCPConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/TransmitBurstConnection.cpp",
+      "bytes": 2841,
+      "sha256": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/TransmitBurstConnection.cpp"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/TransmitBurstConnection.h",
+      "bytes": 2987,
+      "sha256": "b32362a74a8d80ac5aabb7c6fb569f5d398e9e82362a07548148853c2cbc307f",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/TransmitBurstConnection.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/feedback_window_593341.h",
+      "bytes": 1939,
+      "sha256": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/feedback_window_593341.h"
+    },
+    {
+      "file": "reproducibility_snapshot/variants/transfer_593369_r1/src/tonic_kernel_593330.h",
+      "bytes": 1186,
+      "sha256": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b",
+      "origin": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/burstprop/src/tonic_kernel_593330.h"
+    },
+    {
+      "file": "source_data/aggregate_results.csv",
+      "bytes": 3106,
+      "sha256": "dfea85acbd5d43236e3520e67a263a1ac7c151cfc4afea5734e7bb2a199f0987",
+      "origin": "paper_rewriting_output/final_paper/source_data/aggregate_results.csv"
+    },
+    {
+      "file": "source_data/component_predictions.csv",
+      "bytes": 67271,
+      "sha256": "e9e6ce2134fa41297d5f1afea9a0615738c003d8a6789ed4ebdb1a29921afe8e",
+      "origin": "paper_rewriting_output/final_paper/source_data/component_predictions.csv"
+    },
+    {
+      "file": "source_data/continuous_predictions.csv",
+      "bytes": 676197,
+      "sha256": "51146a3248d87880b776adb9bd4344138d702af4f8bb3b276afd57c103479a33",
+      "origin": "paper_rewriting_output/final_paper/source_data/continuous_predictions.csv"
+    },
+    {
+      "file": "source_data/continuous_scores.csv",
+      "bytes": 1149,
+      "sha256": "e09da6debbed849c9c7a877303d114a3f0e7db84cefecc3cf6fe46f1ece7d892",
+      "origin": "paper_rewriting_output/final_paper/source_data/continuous_scores.csv"
+    },
+    {
+      "file": "source_data/counter_per_seed.csv",
+      "bytes": 2218,
+      "sha256": "463826ac257e337a0298b1c11c3be7414deab86091df77386205d99f86a1b16e",
+      "origin": "paper_rewriting_output/final_paper/source_data/counter_per_seed.csv"
+    },
+    {
+      "file": "source_data/feedback_interaction_per_seed.csv",
+      "bytes": 393,
+      "sha256": "163a109b537e37423aeae6ace5555f1ce461648c61ce5dc07b652ddcee124fc4",
+      "origin": "paper_rewriting_output/final_paper/source_data/feedback_interaction_per_seed.csv"
+    },
+    {
+      "file": "source_data/feedback_predictions.csv",
+      "bytes": 309275,
+      "sha256": "e044ceb044f3536a9adc55120e0dd0360c5a1becc9c8a047bd94f7e12eadca78",
+      "origin": "paper_rewriting_output/final_paper/source_data/feedback_predictions.csv"
+    },
+    {
+      "file": "source_data/feedback_scores.csv",
+      "bytes": 816,
+      "sha256": "1a1d5c5b075dfc27a3ca7576d293d72a5411c95e2f7fbe0a3324f8926b454637",
+      "origin": "paper_rewriting_output/final_paper/source_data/feedback_scores.csv"
+    },
+    {
+      "file": "source_data/geometry_per_seed.csv",
+      "bytes": 8876,
+      "sha256": "fd1da710aeb745bea4e726d4473c3937aaf236d573edf7f45c08b8c6adde24a1",
+      "origin": "paper_rewriting_output/final_paper/source_data/geometry_per_seed.csv"
+    },
+    {
+      "file": "source_data/grid_inputs.txt",
+      "bytes": 14640,
+      "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+      "origin": "paper_rewriting_output/final_paper/source_data/grid_inputs.txt"
+    },
+    {
+      "file": "source_data/grid_predictions.csv",
+      "bytes": 1412066,
+      "sha256": "cd133f554f8374a2e6db057e6dd29fbde9285af46a27badde9d2db64dbdf8d5e",
+      "origin": "paper_rewriting_output/final_paper/source_data/grid_predictions.csv"
+    },
+    {
+      "file": "source_data/grid_scores.csv",
+      "bytes": 1382,
+      "sha256": "f7ab0eef29b1201cf55a1fc3b43ed3dc6b2865fd7c517e1e0ab9f0cc786c0f8e",
+      "origin": "paper_rewriting_output/final_paper/source_data/grid_scores.csv"
+    },
+    {
+      "file": "source_data/implementation_parameters.csv",
+      "bytes": 18833,
+      "sha256": "963dfc8f550f496ea7b7269dfc0b512cf8fe19766522249411f8b53874680c37",
+      "origin": "paper_rewriting_output/final_paper/source_data/implementation_parameters.csv"
+    },
+    {
+      "file": "source_data/paired_contrasts.csv",
+      "bytes": 2063,
+      "sha256": "1dc68e87f4b1359c23028f9771ee062b2c9b4dd0576c604c88f3dae877266852",
+      "origin": "paper_rewriting_output/final_paper/source_data/paired_contrasts.csv"
+    },
+    {
+      "file": "source_data/paired_contrasts_per_seed.csv",
+      "bytes": 4137,
+      "sha256": "1e63033e7bb28a43ff47ce684e3280e30c732a0f078f2435d2bec634c9969014",
+      "origin": "paper_rewriting_output/final_paper/source_data/paired_contrasts_per_seed.csv"
+    },
+    {
+      "file": "source_data/probe_features.csv",
+      "bytes": 3085007,
+      "sha256": "8a64faf856c6b71f7152d2668303d4303b62401845f26179502a687ba7255d26",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "source_data/probe_models.json",
+      "bytes": 22698,
+      "sha256": "62ddaf91581cae10c804fc575f39bf48650ac5d63d9bb6e73ba3b722c259020f",
+      "origin": "probe reconstruction or revised resource documentation"
+    },
+    {
+      "file": "source_data/provenance.json",
+      "bytes": 2153,
+      "sha256": "3daec413b0ef3dea55a10816079e56895aa880d7360f9c8ae6bab00d7122b876",
+      "origin": "paper_rewriting_output/final_paper/source_data/provenance.json"
+    },
+    {
+      "file": "source_data/training_blocks.csv",
+      "bytes": 18133,
+      "sha256": "d461e67619b52cbf26221beeec36bbaa85c44a99374820476ed0971dacabecf2",
+      "origin": "paper_rewriting_output/final_paper/source_data/training_blocks.csv"
+    }
+  ],
+  "checksum_scope": "SHA256SUMS.txt covers all files except itself; ZIP CRC covers every member"
+}

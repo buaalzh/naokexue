@@ -1,0 +1,14 @@
+[
+  {
+    "path": "historical_archive/experiments/published_reference_593314/auryn/src/auryn/System.cpp",
+    "sha256": "07935e5e040bea82b49845b6b5cd60d9d3e2a76f505cce7daf9cf89632296d11"
+  },
+  {
+    "path": "historical_archive/experiments/published_reference_593314/auryn/src/auryn/System.h",
+    "sha256": "c7e4a9066bce5f04b11b706eee8b264855cd6966cad561223747a60013668331"
+  },
+  {
+    "path": "historical_archive/experiments/published_reference_593314/auryn/src/auryn/auryn_definitions.h",
+    "sha256": "ea238dda7970b4aad4c7d1511251ccd012be9accb1b7c854850a512b363dbe00"
+  }
+]

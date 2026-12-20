@@ -1,0 +1,29 @@
+{
+  "command": [
+    "historical_archive/experiments/frozen_representation_593368/burstprop/sim/sim_xor",
+    "--dir",
+    "historical_archive/experiments/native_confirmation_593381/replay/65301_m0",
+    "--seed",
+    "65301",
+    "--numex",
+    "0",
+    "--N",
+    "500",
+    "--durex",
+    "8",
+    "--alpha",
+    "2",
+    "--tonic-mode",
+    "0",
+    "--tonic-delta",
+    "0.01982292762365659",
+    "--continuous-eval",
+    "historical_archive/experiments/frozen_representation_593368/data/replay.txt",
+    "--restore-weights",
+    "historical_archive/experiments/native_confirmation_593381/runs/65301_m0"
+  ],
+  "seed": 65301,
+  "mode": 0,
+  "stage": "replay",
+  "binary_sha256": "099ee4a6e5ac06b625a6d4d1406a1c5d9f551f60ea217d716e09dbf936230bb8"
+}

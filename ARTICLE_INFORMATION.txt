@@ -1,0 +1,6 @@
+Article: Afferent-specific plasticity allocation shapes learning in a burst-mediated spiking circuit
+Journal: Cognitive Neurodynamics
+Authors: Zehan Luo and Binghui Guo
+Corresponding author: Binghui Guo
+Affiliation: School of Artificial Intelligence, Beihang University, Beijing, China
+Email: guobinghui@buaa.edu.cn

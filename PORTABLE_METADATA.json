@@ -1,0 +1,53 @@
+{
+  "purpose": "Portable copies of experimental provenance records",
+  "changes": [
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_stage1_launch.json",
+      "original_record_sha256": "b15f123ce11aa8260989f985cd00fcc62fc31d72b3f1dc35c50908687d3eb5fd",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_stage2_launch.json",
+      "original_record_sha256": "6c03d094dfe4a62069d50e2ecbb7e3c04466b5db03b2b129108e2f451032dda6",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593381_raw_A_65301_m0_launch.json",
+      "original_record_sha256": "c78f1f55ca4299a2d0e040f00295ed6616284a0a81c6068f7baa99211dbd7632",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/launch_examples/evidence_593384_raw_A_65301_m0_replay_launch.json",
+      "original_record_sha256": "b38a8cbb80978e5e872707d26f52b61a818bbbf7b0774180d35c03412e778fa7",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "source_data/provenance.json",
+      "original_record_sha256": "67544da32e0cb9827d1ff76071b0e138296363f6d9ae9362f7b430f3b09b3bc5",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/593341_dependencies.json",
+      "original_record_sha256": "f723d294a37ba18f57b5505e0e081b0cb470ab401d14ecc077742e7c70ed5114",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/original_snapshot_manifest.json",
+      "original_record_sha256": "47eafbb91ae90a4a8bd11f7cae3a0740b9f3c576e89a8198826276d859f83591",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/dependency_manifest.json",
+      "original_record_sha256": "3b35b8573ab12648d1e0cfb4d168b52b922b7470f115b2248e1396b6e4809e35",
+      "change": "Private path prefixes and process identifiers removed; scientific values retained."
+    },
+    {
+      "file": "reproducibility_snapshot/historical_records/IMPLEMENTATION_SOURCE_MAP.md",
+      "original_record_sha256": "87049c77975c90e91bab17cd0add9a1b0a5d6e1f40ef340024c4a2ac068c4e86",
+      "change": "Private root replaced by a historical archive identifier."
+    }
+  ],
+  "numerical_tables_inputs_and_simulator_sources": "unchanged",
+  "historical_archive_prefix": "Provenance identifier, not a runnable path. Use REPRODUCTION.md for executable commands.",
+  "native_check_record": "The prior validation hashes describe its original snapshot; source-code hashes remain applicable. Metadata-only copies are identified here."
+}

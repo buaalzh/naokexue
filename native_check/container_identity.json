@@ -1,0 +1,10 @@
+{
+  "image_id": "sha256:27bd710157b02182c5ebbaa2cb236eebbae3d85a0b3848beab63ce587debf106",
+  "architecture": "amd64",
+  "os": "linux",
+  "base_image": "ubuntu:22.04@sha256:0a9887931b0e38af2e3487ed39e29436b0535c4f3f52e57745baaf79d1898956",
+  "native_runtime_network": "none",
+  "cpu_limit": 2,
+  "memory_limit": "4g",
+  "image_published": false
+}

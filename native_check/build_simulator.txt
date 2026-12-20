@@ -1,0 +1,261 @@
+make: Entering directory '/check/native_output/work/burstprop/sim'
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c sim_xor.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/program_options/options_description.hpp:16,
+                 from /usr/include/boost/program_options.hpp:15,
+                 from /check/native_output/work/auryn/src/auryn.h:34,
+                 from sim_xor.cpp:7:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/BiasIdentityConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/BiasIdentityConnection.h:11,
+                 from ../src/BiasIdentityConnection.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/BiasConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/BiasConnection.h:11,
+                 from ../src/BiasConnection.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/STPeTMConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/STPeTMConnection.h:29,
+                 from ../src/STPeTMConnection.cpp:26:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/BCPConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/BCPConnection.h:24,
+                 from ../src/BCPConnection.cpp:21:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/EBCPConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/EBCPConnection.h:11,
+                 from ../src/EBCPConnection.cpp:22:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/AdaptiveEBCPConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/AdaptiveEBCPConnection.h:11,
+                 from ../src/AdaptiveEBCPConnection.cpp:1:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/SineCurrentInjector.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/SineCurrentInjector.h:29,
+                 from ../src/SineCurrentInjector.cpp:26:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/FileCurrentInjector.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/FileCurrentInjector.h:29,
+                 from ../src/FileCurrentInjector.cpp:26:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/BurstPoissonGroup.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/BurstPoissonGroup.h:12,
+                 from ../src/BurstPoissonGroup.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/EventBurstPoissonGroup.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/EventBurstPoissonGroup.h:12,
+                 from ../src/EventBurstPoissonGroup.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/TransmitBurstConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/TransmitBurstConnection.h:11,
+                 from ../src/TransmitBurstConnection.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src -c ../src/TransmitEventConnection.cpp
+In file included from /usr/include/boost/smart_ptr/detail/sp_thread_sleep.hpp:22,
+                 from /usr/include/boost/smart_ptr/detail/yield_k.hpp:23,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_gcc_atomic.hpp:14,
+                 from /usr/include/boost/smart_ptr/detail/spinlock.hpp:42,
+                 from /usr/include/boost/smart_ptr/detail/spinlock_pool.hpp:25,
+                 from /usr/include/boost/smart_ptr/shared_ptr.hpp:29,
+                 from /usr/include/boost/shared_ptr.hpp:17,
+                 from /usr/include/boost/mpi/communicator.hpp:21,
+                 from /usr/include/boost/mpi/collectives.hpp:21,
+                 from /usr/include/boost/mpi.hpp:23,
+                 from /check/native_output/work/auryn/src/auryn/auryn_definitions.h:120,
+                 from ../src/TransmitEventConnection.h:11,
+                 from ../src/TransmitEventConnection.cpp:8:
+/usr/include/boost/progress.hpp:23:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp> instead.’
+   23 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp> or <boost/timer/progress_display.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/boost/timer.hpp:21:1: note: ‘#pragma message: This header is deprecated. Use the facilities in <boost/timer/timer.hpp> instead.’
+   21 | BOOST_HEADER_DEPRECATED( "the facilities in <boost/timer/timer.hpp>" )
+      | ^~~~~~~~~~~~~~~~~~~~~~~
+mpicxx -O3 -DNDEBUG -DBOOST_TIMER_ENABLE_DEPRECATED -std=c++11 -ffast-math -funsafe-math-optimizations -march=native -mtune=native -I../src -I/check/native_output/work/auryn/src/auryn -I/check/native_output/work/auryn/src BiasIdentityConnection.o BiasConnection.o STPeTMConnection.o BCPConnection.o EBCPConnection.o AdaptiveEBCPConnection.o SineCurrentInjector.o FileCurrentInjector.o BurstPoissonGroup.o EventBurstPoissonGroup.o TransmitBurstConnection.o TransmitEventConnection.o  sim_xor.o /check/native_output/work/auryn/build/release/src/libauryn.a -lboost_program_options -lboost_serialization -lboost_mpi -lboost_system -lboost_filesystem -lboost_timer -lboost_chrono -o sim_xor
+make: Leaving directory '/check/native_output/work/burstprop/sim'

@@ -1,0 +1,57 @@
+[
+  {
+    "file": "grid_inputs.txt",
+    "source": "historical_archive/evidence_593337/raw/A/source/data/grid.txt",
+    "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a"
+  },
+  {
+    "file": "grid_scores.csv",
+    "source": "historical_archive/evidence_593387/combined_scores.csv",
+    "sha256": "f7ab0eef29b1201cf55a1fc3b43ed3dc6b2865fd7c517e1e0ab9f0cc786c0f8e"
+  },
+  {
+    "file": "continuous_scores.csv",
+    "source": "historical_archive/evidence_593383/scores.csv",
+    "sha256": "e09da6debbed849c9c7a877303d114a3f0e7db84cefecc3cf6fe46f1ece7d892"
+  },
+  {
+    "file": "feedback_scores.csv",
+    "source": "historical_archive/evidence_593384/scores.csv",
+    "sha256": "1a1d5c5b075dfc27a3ca7576d293d72a5411c95e2f7fbe0a3324f8926b454637"
+  },
+  {
+    "file": "training_blocks.csv",
+    "source": "historical_archive/evidence_593385/training_blocks.csv",
+    "sha256": "d461e67619b52cbf26221beeec36bbaa85c44a99374820476ed0971dacabecf2"
+  },
+  {
+    "file": "grid_predictions.csv",
+    "source": "historical_archive/evidence_593381/predictions.csv",
+    "sha256": "cd133f554f8374a2e6db057e6dd29fbde9285af46a27badde9d2db64dbdf8d5e"
+  },
+  {
+    "file": "component_predictions.csv",
+    "source": "historical_archive/evidence_593387/predictions.csv",
+    "sha256": "e9e6ce2134fa41297d5f1afea9a0615738c003d8a6789ed4ebdb1a29921afe8e"
+  },
+  {
+    "file": "feedback_predictions.csv",
+    "source": "historical_archive/evidence_593384/predictions.csv",
+    "sha256": "e044ceb044f3536a9adc55120e0dd0360c5a1becc9c8a047bd94f7e12eadca78"
+  },
+  {
+    "file": "continuous_predictions.csv",
+    "source": "historical_archive/evidence_593383/predictions.csv",
+    "sha256": "51146a3248d87880b776adb9bd4344138d702af4f8bb3b276afd57c103479a33"
+  },
+  {
+    "file": "counter_per_seed.csv",
+    "source": "historical_archive/evidence_593385/counter_per_seed.csv",
+    "sha256": "463826ac257e337a0298b1c11c3be7414deab86091df77386205d99f86a1b16e"
+  },
+  {
+    "file": "geometry_per_seed.csv",
+    "source": "historical_archive/evidence_593386/per_seed.csv",
+    "sha256": "fd1da710aeb745bea4e726d4473c3937aaf236d573edf7f45c08b8c6adde24a1"
+  }
+]

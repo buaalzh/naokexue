@@ -1,0 +1,547 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-26T02:48:25.744723+00:00",
+  "scope": "Bounded source/data packaging only; no builds, simulations, uploads or network access",
+  "upstream_sources": {
+    "spikingburstprop": {
+      "head": "a8ff7ca77924b026f9680be5f73420fe20de5e5f",
+      "remotes": [
+        {
+          "name": "origin",
+          "url": "https://github.com/apayeur/spikingburstprop.git"
+        }
+      ],
+      "snapshot_basis": "exact HEAD Git blobs; tracked working changes separate",
+      "source_files": 94,
+      "excluded_non_source_or_cache": [
+        ".gitignore",
+        "analysis/__pycache__/utils_plotting.cpython-36.pyc",
+        "analysis/__pycache__/voltage_analysis.cpython-36.pyc",
+        "analysis/credit-assign/__pycache__/build_current.cpython-36.pyc",
+        "analysis/plasticity-protocol/.gitignore",
+        "analysis/plasticity-protocol/.idea/dictionaries/alexandrepayeur.xml",
+        "analysis/plasticity-protocol/.idea/misc.xml",
+        "analysis/plasticity-protocol/.idea/modules.xml",
+        "analysis/plasticity-protocol/.idea/plasticity-rule.iml",
+        "analysis/raster_analysis.pyc",
+        "analysis/single-pop/__pycache__/mean_voltage.cpython-36.pyc",
+        "analysis/utils_plotting.pyc",
+        "analysis/voltage_analysis.pyc",
+        "supplementary-figures/coarse-grained-model/mnist/t10k-images-idx3-ubyte.gz",
+        "supplementary-figures/coarse-grained-model/mnist/t10k-labels-idx1-ubyte.gz",
+        "supplementary-figures/coarse-grained-model/mnist/train-images-idx3-ubyte.gz",
+        "supplementary-figures/coarse-grained-model/mnist/train-labels-idx1-ubyte.gz",
+        "supplementary-figures/coarse-grained-model/rateMNIST",
+        "supplementary-figures/supp-sim/sim_dendritic_transfer_func_modulation",
+        "supplementary-figures/supp-sim/sim_direct_transmit",
+        "supplementary-figures/supp-sim/sim_normalization_of_bpcurves",
+        "test/test_adaptive_ebcp",
+        "test/test_bias_conn",
+        "test/test_bias_ident_conn",
+        "test/test_burstpoisson",
+        "test/test_burstpoisson_simple",
+        "test/test_ficurve_burstpoisson"
+      ],
+      "tracked_worktree_changes": [],
+      "recorded_build_commit": "a8ff7ca77924b026f9680be5f73420fe20de5e5f",
+      "observed_head_matches_record": true
+    },
+    "auryn": {
+      "head": "4a757b0f366d01d5b23002e77dc05ced33c42ea3",
+      "remotes": [
+        {
+          "name": "origin",
+          "url": "https://github.com/apayeur/auryn"
+        }
+      ],
+      "snapshot_basis": "exact HEAD Git blobs; tracked working changes separate",
+      "source_files": 253,
+      "excluded_non_source_or_cache": [
+        ".gitignore",
+        "doc/auryn_logo_small.png",
+        "test/coba_test/coba_checksums.ref",
+        "test/coba_test/pynn.ee.wmat",
+        "test/coba_test/pynn.ei.wmat",
+        "test/coba_test/pynn.ie.wmat",
+        "test/coba_test/pynn.ii.wmat"
+      ],
+      "tracked_worktree_changes": [
+        {
+          "path": "src/auryn/auryn_global.cpp",
+          "status": " M",
+          "archive_file": "reproducibility_snapshot/observed_worktree/auryn/src/auryn/auryn_global.cpp",
+          "sha256": "34c6d6769d160b999a010fe22957532ece3022303f6a47965ac22bd41b86a3d4"
+        }
+      ],
+      "recorded_build_commit": "4a757b0f366d01d5b23002e77dc05ced33c42ea3",
+      "observed_head_matches_record": true
+    }
+  },
+  "recorded_build_reference": {
+    "file": "literature/deep_reading_20260919/evidence_593336/build_dependencies/build_manifest.json",
+    "sha256_observed": "ba7eefe9daf137edc3afdcb3a7df119daaa916171c9203cbc16959106ec1a9e5",
+    "contents": {
+      "auryn_commit": "4a757b0f366d01d5b23002e77dc05ced33c42ea3",
+      "burstprop_commit": "a8ff7ca77924b026f9680be5f73420fe20de5e5f",
+      "changes": "Build variables: AURYNDIR, CC, Linux library names/rpath, BOOST_TIMER_ENABLE_DEPRECATED enables original wall-clock helper; log basename replaced with path.stem.string; no model edits"
+    }
+  },
+  "python_packaging_environment_observed": {
+    "python": "3.9.5",
+    "implementation": "CPython",
+    "system": "Windows",
+    "packages": {
+      "numpy": "1.26.3",
+      "pandas": "2.3.2",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4",
+      "scikit-learn": "1.6.1"
+    },
+    "versions_are_not_a_tested_lockfile": true
+  },
+  "native_requirements_from_upstream": {
+    "auryn_cmake_project_version": "0.8",
+    "boost_minimum_declared": "1.41.0",
+    "cxx_standard_makefile": "c++11",
+    "tools": [
+      "C++ compiler",
+      "CMake <4",
+      "make",
+      "MPI C++ compiler/development libraries",
+      "Boost development libraries"
+    ]
+  },
+  "historical_dependency_log_observation": {
+    "file": "literature/deep_reading_20260919/evidence_593336/build_dependencies/dependency.log",
+    "sha256_observed": "2a74e0394c27ba366d6dc0063d23d2a9ebe0e7f74a63e56db93fccb0b953c41e",
+    "package_versions_listed": {
+      "boost-cpp": "1.85.0",
+      "cmake": "3.31.8",
+      "make": "4.4.1",
+      "openmpi": "5.0.10"
+    },
+    "qualification": "Recorded dependency-install log only, not final-run compiler/library attestation"
+  },
+  "source_bindings_recorded_and_patched_files_byte_checked": [
+    {
+      "role": "A",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/A/manifest.json",
+      "evidence_sha256": "d26234810e717b0a5f31f1e93a8cb45a9b3fbcff8983a22601e62bd87f102d73",
+      "patched_sources": {
+        "src/AdaptiveEBCPConnection.h": "ade35e9c96c97fb0bb08294e95eb2cfa88f43eb9ee52cc5751a3ee3d7d91b6ef",
+        "src/AdaptiveEBCPConnection.cpp": "f50d218a50a8579cc1a7eb194b838341435b23f58309c9b251e767aff9c0cc4e",
+        "sim/sim_xor.cpp": "94afc1666dd351b15425bea5a19a70a809ac4d3e8872e5813239988633d18006",
+        "src/tonic_kernel_593330.h": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b",
+        "src/TransmitBurstConnection.h": "b32362a74a8d80ac5aabb7c6fb569f5d398e9e82362a07548148853c2cbc307f",
+        "src/TransmitBurstConnection.cpp": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3",
+        "src/feedback_window_593341.h": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005",
+        "src/polarity_kernel_593378.h": "2ac9071774ed59dc71966a682483eab3675230f96307ba40d333684a0bbf63f7"
+      }
+    },
+    {
+      "role": "N",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/N/manifest.json",
+      "evidence_sha256": "904e67c71a9e423d959cf2fbc81e5f420c70ac931d8807e1d6b665cef579b1a3",
+      "patched_sources": {
+        "src/AdaptiveEBCPConnection.h": "ade35e9c96c97fb0bb08294e95eb2cfa88f43eb9ee52cc5751a3ee3d7d91b6ef",
+        "src/AdaptiveEBCPConnection.cpp": "f50d218a50a8579cc1a7eb194b838341435b23f58309c9b251e767aff9c0cc4e",
+        "sim/sim_xor.cpp": "94afc1666dd351b15425bea5a19a70a809ac4d3e8872e5813239988633d18006",
+        "src/tonic_kernel_593330.h": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b",
+        "src/TransmitBurstConnection.h": "b32362a74a8d80ac5aabb7c6fb569f5d398e9e82362a07548148853c2cbc307f",
+        "src/TransmitBurstConnection.cpp": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3",
+        "src/feedback_window_593341.h": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005",
+        "src/polarity_kernel_593378.h": "2ac9071774ed59dc71966a682483eab3675230f96307ba40d333684a0bbf63f7"
+      }
+    }
+  ],
+  "historical_support_source_bindings_byte_checked": [
+    {
+      "source": "literature/deep_reading_20260919/evidence_593341/System.cpp",
+      "sha256_recorded": "07935e5e040bea82b49845b6b5cd60d9d3e2a76f505cce7daf9cf89632296d11",
+      "sha256_observed": "07935e5e040bea82b49845b6b5cd60d9d3e2a76f505cce7daf9cf89632296d11",
+      "evidence": "literature/deep_reading_20260919/evidence_593341/dependencies.json"
+    },
+    {
+      "source": "literature/deep_reading_20260919/evidence_593341/System.h",
+      "sha256_recorded": "c7e4a9066bce5f04b11b706eee8b264855cd6966cad561223747a60013668331",
+      "sha256_observed": "c7e4a9066bce5f04b11b706eee8b264855cd6966cad561223747a60013668331",
+      "evidence": "literature/deep_reading_20260919/evidence_593341/dependencies.json"
+    },
+    {
+      "source": "literature/deep_reading_20260919/evidence_593341/auryn_definitions.h",
+      "sha256_recorded": "ea238dda7970b4aad4c7d1511251ccd012be9accb1b7c854850a512b363dbe00",
+      "sha256_observed": "ea238dda7970b4aad4c7d1511251ccd012be9accb1b7c854850a512b363dbe00",
+      "evidence": "literature/deep_reading_20260919/evidence_593341/dependencies.json"
+    }
+  ],
+  "binary_hashes_recorded_not_freshly_rehashed": [
+    {
+      "role": "A",
+      "kind": "training_593381",
+      "sha256_recorded": "501f88860d865a90f86a887197446ea8131c0f70eea21e46831931cb83bef428",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/A/manifest.json",
+      "bytes_rehashed": false,
+      "binary_in_archive": false
+    },
+    {
+      "role": "A",
+      "kind": "frozen_593368",
+      "sha256_recorded": "099ee4a6e5ac06b625a6d4d1406a1c5d9f551f60ea217d716e09dbf936230bb8",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/A/manifest.json",
+      "bytes_rehashed": false,
+      "binary_in_archive": false
+    },
+    {
+      "role": "N",
+      "kind": "training_593381",
+      "sha256_recorded": "b300fc5204ec93a8f933ef9c3f6ed390807e110fe82358b19955efaa88ef3017",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/N/manifest.json",
+      "bytes_rehashed": false,
+      "binary_in_archive": false
+    },
+    {
+      "role": "N",
+      "kind": "frozen_593368",
+      "sha256_recorded": "672f9c20d58dc30eedaf2aa80c5b9c8fbf1d401e120f7f358f59ce435474fa20",
+      "evidence": "literature/deep_reading_20260919/evidence_593381/source/N/manifest.json",
+      "bytes_rehashed": false,
+      "binary_in_archive": false
+    },
+    {
+      "role": "A",
+      "kind": "transfer_593369_r1",
+      "sha256_recorded": "b455a34c92bd2b1a75f52fd30f9d233f77154aba349d762b29b76cb60ab8dab0",
+      "evidence": "literature/deep_reading_20260919/evidence_593383/source/A/bindings.json",
+      "bytes_rehashed": false,
+      "binary_in_archive": false
+    }
+  ],
+  "historical_binding_limitation": "Historical executable-to-inherited-library binding remains unresolved: recorded commits, source hashes and executable hashes do not establish the exact linked Auryn/Boost/MPI bytes, compiler versions/flags or RNG/topology equivalence for the historical runs. Historical executable/library bytes were not rehashed. The packaging script itself performs no native build or simulation. See native_check/VALIDATION.md for the separately executed current source-build and minimal execution check when included.",
+  "current_plotting_code": [
+    {
+      "file": "code/audit_panel_alignment.py",
+      "source": "nature-skills 0.1.0 nature-figure/scripts/audit_panel_alignment.py (Apache-2.0)",
+      "sha256": "0ac6e3aa71b4f27c35880bf96f535191566b0884fd6857e105149b43704777b9"
+    },
+    {
+      "file": "code/build_figures.py",
+      "source": "paper_rewriting_output/build_figures.py",
+      "sha256": "b4f7761e9a28b18270142544c90a8c4e54678cc6ab1339868ac8285725e98f2b"
+    },
+    {
+      "file": "code/publication_figures.py",
+      "source": "paper_rewriting_output/publication_figures.py",
+      "sha256": "4760a9e196d8f9ae0ef40ac63590bb23f9d577f53f287ce5e290b0c1dfad05a3"
+    }
+  ],
+  "plotting_input_files_required": [
+    "component_predictions.csv",
+    "continuous_predictions.csv",
+    "continuous_scores.csv",
+    "counter_per_seed.csv",
+    "feedback_predictions.csv",
+    "feedback_scores.csv",
+    "geometry_per_seed.csv",
+    "grid_inputs.txt",
+    "grid_predictions.csv",
+    "grid_scores.csv",
+    "training_blocks.csv"
+  ],
+  "frozen_files_verified": 31,
+  "data_files": [
+    {
+      "file": "inputs/continuous_1000.txt",
+      "bytes": 42973,
+      "sha256": "b998e1b2c17b86de36207bcdfa6a7a6f9b8a6819982632629ff6cb8cb4a60203",
+      "rows": 1000,
+      "columns": [
+        "x",
+        "y",
+        "target"
+      ]
+    },
+    {
+      "file": "inputs/grid.txt",
+      "bytes": 14640,
+      "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+      "rows": 400,
+      "columns": [
+        "x",
+        "y",
+        "target"
+      ]
+    },
+    {
+      "file": "inputs/train.txt",
+      "bytes": 84032,
+      "sha256": "85fae33b4fb4e39ad72d0040c31cb71511ce0bfa9c17e5f419bc00d091c4d85f",
+      "rows": 2000,
+      "columns": [
+        "x",
+        "y",
+        "target"
+      ]
+    },
+    {
+      "file": "source_data/aggregate_results.csv",
+      "bytes": 3106,
+      "sha256": "dfea85acbd5d43236e3520e67a263a1ac7c151cfc4afea5734e7bb2a199f0987",
+      "rows": 33,
+      "columns": [
+        "task",
+        "condition",
+        "mode",
+        "metric",
+        "n",
+        "mean",
+        "sd",
+        "low",
+        "high"
+      ]
+    },
+    {
+      "file": "source_data/component_predictions.csv",
+      "bytes": 67271,
+      "sha256": "e9e6ce2134fa41297d5f1afea9a0615738c003d8a6789ed4ebdb1a29921afe8e",
+      "rows": 2000,
+      "columns": [
+        "seed",
+        "mode",
+        "index",
+        "target",
+        "probability"
+      ]
+    },
+    {
+      "file": "source_data/continuous_predictions.csv",
+      "bytes": 676197,
+      "sha256": "51146a3248d87880b776adb9bd4344138d702af4f8bb3b276afd57c103479a33",
+      "rows": 20000,
+      "columns": [
+        "seed",
+        "mode",
+        "index",
+        "target",
+        "probability"
+      ]
+    },
+    {
+      "file": "source_data/continuous_scores.csv",
+      "bytes": 1149,
+      "sha256": "e09da6debbed849c9c7a877303d114a3f0e7db84cefecc3cf6fe46f1ece7d892",
+      "rows": 20,
+      "columns": [
+        "seed",
+        "mode",
+        "accuracy",
+        "ce",
+        "quadrant0",
+        "quadrant1",
+        "quadrant2",
+        "quadrant3"
+      ]
+    },
+    {
+      "file": "source_data/counter_per_seed.csv",
+      "bytes": 2218,
+      "sha256": "463826ac257e337a0298b1c11c3be7414deab86091df77386205d99f86a1b16e",
+      "rows": 40,
+      "columns": [
+        "seed",
+        "mode",
+        "stage",
+        "count",
+        "added_mass",
+        "clips",
+        "clip_fraction"
+      ]
+    },
+    {
+      "file": "source_data/feedback_interaction_per_seed.csv",
+      "bytes": 393,
+      "sha256": "163a109b537e37423aeae6ace5555f1ce461648c61ce5dc07b652ddcee124fc4",
+      "rows": 5,
+      "columns": [
+        "seed",
+        "live_ce_benefit",
+        "free_ce_benefit",
+        "interaction"
+      ]
+    },
+    {
+      "file": "source_data/feedback_predictions.csv",
+      "bytes": 309275,
+      "sha256": "e044ceb044f3536a9adc55120e0dd0360c5a1becc9c8a047bd94f7e12eadca78",
+      "rows": 8000,
+      "columns": [
+        "seed",
+        "mode",
+        "feedback",
+        "index",
+        "target",
+        "probability"
+      ]
+    },
+    {
+      "file": "source_data/feedback_scores.csv",
+      "bytes": 816,
+      "sha256": "1a1d5c5b075dfc27a3ca7576d293d72a5411c95e2f7fbe0a3324f8926b454637",
+      "rows": 20,
+      "columns": [
+        "seed",
+        "mode",
+        "feedback",
+        "accuracy",
+        "ce"
+      ]
+    },
+    {
+      "file": "source_data/geometry_per_seed.csv",
+      "bytes": 8876,
+      "sha256": "fd1da710aeb745bea4e726d4473c3937aaf236d573edf7f45c08b8c6adde24a1",
+      "rows": 50,
+      "columns": [
+        "setting",
+        "seed",
+        "mode",
+        "accuracy",
+        "ce",
+        "recall0",
+        "recall1",
+        "positive_fraction",
+        "auc",
+        "signed_margin",
+        "b0",
+        "bx",
+        "by",
+        "xor_component"
+      ]
+    },
+    {
+      "file": "source_data/grid_inputs.txt",
+      "bytes": 14640,
+      "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a",
+      "rows": 400,
+      "columns": [
+        "x",
+        "y",
+        "target"
+      ]
+    },
+    {
+      "file": "source_data/grid_predictions.csv",
+      "bytes": 1412066,
+      "sha256": "cd133f554f8374a2e6db057e6dd29fbde9285af46a27badde9d2db64dbdf8d5e",
+      "rows": 32000,
+      "columns": [
+        "seed",
+        "mode",
+        "probe",
+        "index",
+        "target",
+        "probability"
+      ]
+    },
+    {
+      "file": "source_data/grid_scores.csv",
+      "bytes": 1382,
+      "sha256": "f7ab0eef29b1201cf55a1fc3b43ed3dc6b2865fd7c517e1e0ab9f0cc786c0f8e",
+      "rows": 25,
+      "columns": [
+        "seed",
+        "mode",
+        "accuracy",
+        "ce",
+        "auc",
+        "recall0",
+        "recall1"
+      ]
+    },
+    {
+      "file": "source_data/implementation_parameters.csv",
+      "bytes": 18833,
+      "sha256": "963dfc8f550f496ea7b7269dfc0b512cf8fe19766522249411f8b53874680c37",
+      "rows": 146,
+      "columns": [
+        "category",
+        "parameter",
+        "value",
+        "unit",
+        "scope",
+        "source_ref",
+        "evidence_status",
+        "notes"
+      ]
+    },
+    {
+      "file": "source_data/paired_contrasts.csv",
+      "bytes": 2063,
+      "sha256": "1dc68e87f4b1359c23028f9771ee062b2c9b4dd0576c604c88f3dae877266852",
+      "rows": 15,
+      "columns": [
+        "task",
+        "contrast",
+        "metric",
+        "n",
+        "mean",
+        "sd",
+        "low",
+        "high",
+        "positive",
+        "p_exact"
+      ]
+    },
+    {
+      "file": "source_data/paired_contrasts_per_seed.csv",
+      "bytes": 4137,
+      "sha256": "1e63033e7bb28a43ff47ce684e3280e30c732a0f078f2435d2bec634c9969014",
+      "rows": 70,
+      "columns": [
+        "task",
+        "seed",
+        "comparison",
+        "metric",
+        "value"
+      ]
+    },
+    {
+      "file": "source_data/provenance.json",
+      "bytes": 2663,
+      "sha256": "67544da32e0cb9827d1ff76071b0e138296363f6d9ae9362f7b430f3b09b3bc5"
+    },
+    {
+      "file": "source_data/training_blocks.csv",
+      "bytes": 18133,
+      "sha256": "d461e67619b52cbf26221beeec36bbaa85c44a99374820476ed0971dacabecf2",
+      "rows": 400,
+      "columns": [
+        "seed",
+        "mode",
+        "stage",
+        "end_example",
+        "pre",
+        "post"
+      ]
+    }
+  ],
+  "history_policy": "Original protocols, launches, source-map and provenance bytes retained; legacy absolute paths in these frozen documents are historical, not new metadata",
+  "author_material_licenses": {
+    "independent_code": "MIT",
+    "numerical_data": "CC-BY-4.0",
+    "copyright_notice": "Copyright (c) 2026 Zehan Luo and Binghui Guo",
+    "scope": "Explicit file map in LICENSES.md; inherited licenses unchanged"
+  },
+  "validation": {
+    "zip_crc_all_members": true,
+    "zip_payload_bytes": true,
+    "sha256_all_payloads": true,
+    "all_current_source_data_bytes": true,
+    "original_snapshot_and_sources_bytes": true,
+    "source_syntax_ast_only": true,
+    "credential_pattern_and_path_screen": true,
+    "new_metadata_has_no_private_absolute_paths": true,
+    "figures_rendered": false,
+    "native_compiled": false,
+    "simulation_run": false
+  }
+}

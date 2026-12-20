@@ -1,0 +1,5 @@
+{
+  "auryn_commit": "4a757b0f366d01d5b23002e77dc05ced33c42ea3",
+  "burstprop_commit": "a8ff7ca77924b026f9680be5f73420fe20de5e5f",
+  "changes": "Build variables: AURYNDIR, CC, Linux library names/rpath, BOOST_TIMER_ENABLE_DEPRECATED enables original wall-clock helper; log basename replaced with path.stem.string; no model edits"
+}

@@ -1,0 +1,71 @@
+task,seed,comparison,metric,value
+grid,65301,Reference,accuracy_gain_pp,11.249999999999993
+grid,65302,Reference,accuracy_gain_pp,3.2500000000000084
+grid,65303,Reference,accuracy_gain_pp,7.250000000000001
+grid,65304,Reference,accuracy_gain_pp,9.499999999999996
+grid,65305,Reference,accuracy_gain_pp,9.749999999999993
+grid,65301,Reference,ce_reduction,0.04083076936437291
+grid,65302,Reference,ce_reduction,0.04216718607549996
+grid,65303,Reference,ce_reduction,0.04018079317138201
+grid,65304,Reference,ce_reduction,0.04501343604831565
+grid,65305,Reference,ce_reduction,0.04345998337001078
+grid,65301,Full tonic,accuracy_gain_pp,6.75
+grid,65302,Full tonic,accuracy_gain_pp,-1.0000000000000009
+grid,65303,Full tonic,accuracy_gain_pp,0.24999999999999467
+grid,65304,Full tonic,accuracy_gain_pp,2.749999999999997
+grid,65305,Full tonic,accuracy_gain_pp,-5.500000000000005
+grid,65301,Full tonic,ce_reduction,0.014262344100747226
+grid,65302,Full tonic,ce_reduction,0.01057578502058898
+grid,65303,Full tonic,ce_reduction,0.014734550210996344
+grid,65304,Full tonic,ce_reduction,0.015828676285917553
+grid,65305,Full tonic,ce_reduction,0.01672160059256178
+grid,65301,Mean only,accuracy_gain_pp,13.749999999999996
+grid,65302,Mean only,accuracy_gain_pp,10.750000000000004
+grid,65303,Mean only,accuracy_gain_pp,10.999999999999998
+grid,65304,Mean only,accuracy_gain_pp,8.749999999999991
+grid,65305,Mean only,accuracy_gain_pp,6.25
+grid,65301,Mean only,ce_reduction,0.06051608416589338
+grid,65302,Mean only,ce_reduction,0.06317870550762905
+grid,65303,Mean only,ce_reduction,0.07000927131620094
+grid,65304,Mean only,ce_reduction,0.06192993380816658
+grid,65305,Mean only,ce_reduction,0.06357847226899405
+grid,65301,Reassigned,accuracy_gain_pp,17.75
+grid,65302,Reassigned,accuracy_gain_pp,8.250000000000002
+grid,65303,Reassigned,accuracy_gain_pp,4.999999999999993
+grid,65304,Reassigned,accuracy_gain_pp,8.999999999999996
+grid,65305,Reassigned,accuracy_gain_pp,10.999999999999998
+grid,65301,Reassigned,ce_reduction,0.0890621852914355
+grid,65302,Reassigned,ce_reduction,0.08486663418155527
+grid,65303,Reassigned,ce_reduction,0.08610742297694884
+grid,65304,Reassigned,ce_reduction,0.0843575370254982
+grid,65305,Reassigned,ce_reduction,0.08913973157362665
+continuous,65301,Reference,accuracy_gain_pp,12.9
+continuous,65302,Reference,accuracy_gain_pp,3.7000000000000033
+continuous,65303,Reference,accuracy_gain_pp,10.100000000000009
+continuous,65304,Reference,accuracy_gain_pp,9.799999999999997
+continuous,65305,Reference,accuracy_gain_pp,8.600000000000009
+continuous,65301,Reference,ce_reduction,0.04008283813522595
+continuous,65302,Reference,ce_reduction,0.038657820289160094
+continuous,65303,Reference,ce_reduction,0.038068672466246345
+continuous,65304,Reference,ce_reduction,0.043872145102423765
+continuous,65305,Reference,ce_reduction,0.042207576614588405
+continuous,65301,Full tonic,accuracy_gain_pp,8.299999999999997
+continuous,65302,Full tonic,accuracy_gain_pp,-2.500000000000002
+continuous,65303,Full tonic,accuracy_gain_pp,1.5000000000000013
+continuous,65304,Full tonic,accuracy_gain_pp,3.600000000000003
+continuous,65305,Full tonic,accuracy_gain_pp,-5.899999999999994
+continuous,65301,Full tonic,ce_reduction,0.014943534390361224
+continuous,65302,Full tonic,ce_reduction,0.009147218317768213
+continuous,65303,Full tonic,ce_reduction,0.014220615354185062
+continuous,65304,Full tonic,ce_reduction,0.014469311420854947
+continuous,65305,Full tonic,ce_reduction,0.016796794654179936
+continuous,65301,Reassigned,accuracy_gain_pp,18.499999999999993
+continuous,65302,Reassigned,accuracy_gain_pp,5.800000000000005
+continuous,65303,Reassigned,accuracy_gain_pp,7.100000000000007
+continuous,65304,Reassigned,accuracy_gain_pp,9.199999999999998
+continuous,65305,Reassigned,accuracy_gain_pp,12.0
+continuous,65301,Reassigned,ce_reduction,0.08695119563058606
+continuous,65302,Reassigned,ce_reduction,0.0823398075067523
+continuous,65303,Reassigned,ce_reduction,0.08334496652395063
+continuous,65304,Reassigned,ce_reduction,0.08200040097441386
+continuous,65305,Reassigned,ce_reduction,0.08811099027162428

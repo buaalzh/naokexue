@@ -1,0 +1,157 @@
+[
+  {
+    "file": "patched_burstprop/sim/sim_xor.cpp",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/sim/sim_xor.cpp",
+    "sha256": "94afc1666dd351b15425bea5a19a70a809ac4d3e8872e5813239988633d18006"
+  },
+  {
+    "file": "patched_burstprop/src/AdaptiveEBCPConnection.cpp",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/AdaptiveEBCPConnection.cpp",
+    "sha256": "f50d218a50a8579cc1a7eb194b838341435b23f58309c9b251e767aff9c0cc4e"
+  },
+  {
+    "file": "patched_burstprop/src/AdaptiveEBCPConnection.h",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/AdaptiveEBCPConnection.h",
+    "sha256": "ade35e9c96c97fb0bb08294e95eb2cfa88f43eb9ee52cc5751a3ee3d7d91b6ef"
+  },
+  {
+    "file": "patched_burstprop/src/tonic_kernel_593330.h",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/tonic_kernel_593330.h",
+    "sha256": "e43cee8506e7e57dcaddc5dd7ee0012789c9c479de9fbfadf9277c8f20fae94b"
+  },
+  {
+    "file": "patched_burstprop/src/feedback_window_593341.h",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/feedback_window_593341.h",
+    "sha256": "e7f5fe7129890eec9940b2dd1ba525cee840d7de51f6e50cc771f24b19fa8005"
+  },
+  {
+    "file": "patched_burstprop/src/TransmitBurstConnection.cpp",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/TransmitBurstConnection.cpp",
+    "sha256": "393cfbe7b08eba1387bb65ca4966d4f220d8e082124a20e436f3b55949641bf3"
+  },
+  {
+    "file": "patched_burstprop/src/polarity_kernel_593378.h",
+    "source": "literature/deep_reading_20260919/evidence_593381/source/A/burstprop/src/polarity_kernel_593378.h",
+    "sha256": "2ac9071774ed59dc71966a682483eab3675230f96307ba40d333684a0bbf63f7"
+  },
+  {
+    "file": "inherited_burstprop/BurstPoissonGroup.cpp",
+    "source": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BurstPoissonGroup.cpp",
+    "sha256": "ea32d2749731dd5209e5190db39cf662d03170eadcec0a1431c8d29ad4c57df9"
+  },
+  {
+    "file": "inherited_burstprop/BurstPoissonGroup.h",
+    "source": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BurstPoissonGroup.h",
+    "sha256": "05693cb5d1473d0107c940ac4e87782017c63fcbe8b8975eb20f536f2175c4d5"
+  },
+  {
+    "file": "inherited_burstprop/EBCPConnection.cpp",
+    "source": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/EBCPConnection.cpp",
+    "sha256": "b0752edcb2debb09794bc3c2d76f4b8efc43daff70863b6cf0588667e8c5233e"
+  },
+  {
+    "file": "inherited_burstprop/BCPConnection.cpp",
+    "source": "literature/deep_reading_20260919/third_party_payeur2021_593298/src/BCPConnection.cpp",
+    "sha256": "f357be0aea13da0958f99c34012e95ff03ca7c8dc18961bfac1d202cff29e02b"
+  },
+  {
+    "file": "inherited_auryn/NaudGroup.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/NaudGroup.cpp",
+    "sha256": "3d51d0fe7a89a1cae47d2b51dc18f93bc441fcdbbd028f9d686094bc51b2f447"
+  },
+  {
+    "file": "inherited_auryn/NaudGroup.h",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/NaudGroup.h",
+    "sha256": "5a4be059ca3cef1f4cacd618fa3039ec594e40c29f48a7085fe99aae676f7787"
+  },
+  {
+    "file": "inherited_auryn/LinearComboSynapse.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/LinearComboSynapse.cpp",
+    "sha256": "ad8969f00ecc5b95dd3f997fb56cf7232cfb47bc7cde5f6b6338cc94cf824568"
+  },
+  {
+    "file": "inherited_auryn/ExpCobaSynapse.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/ExpCobaSynapse.cpp",
+    "sha256": "cfb6191d2dfb00ac372f394f3bc2b8ef89f5586a6b91836ea67032052bdd89a2"
+  },
+  {
+    "file": "inherited_auryn/EulerTrace.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/EulerTrace.cpp",
+    "sha256": "3f1cf21bcd75ed25efbd0590087d6ddb8beafd158387c4c2f4a4c9a33af08f9f"
+  },
+  {
+    "file": "inherited_auryn/Trace.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/Trace.cpp",
+    "sha256": "790047cad6bcdc6cc45def2ff16dba692cf2404f21540ffe4c0a67c14261afbd"
+  },
+  {
+    "file": "inherited_auryn/auryn_definitions.cpp",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/src/auryn/auryn_definitions.cpp",
+    "sha256": "772ab3f62c70293d10fc11abdea45ec10717d1f892a71b86cec7b49c6090a5f6"
+  },
+  {
+    "file": "protocols/NATIVE_CONFIRMATION_PROTOCOL_593381.md",
+    "source": "literature/deep_reading_20260919/NATIVE_CONFIRMATION_PROTOCOL_593381.md",
+    "sha256": "d8924d61f840efd9cb4584b741a10b191cf9a1a065d3c35e3312e0e96277910a"
+  },
+  {
+    "file": "protocols/NATIVE_INPUT_TRANSFER_PROTOCOL_593383.md",
+    "source": "literature/deep_reading_20260919/NATIVE_INPUT_TRANSFER_PROTOCOL_593383.md",
+    "sha256": "82bde4c30b65f7185343a23e3e0e8a76d53b4ee90f93a036f91bf5f845fcaffc"
+  },
+  {
+    "file": "protocols/NATIVE_FEEDBACK_INTERACTION_PROTOCOL_593384.md",
+    "source": "literature/deep_reading_20260919/NATIVE_FEEDBACK_INTERACTION_PROTOCOL_593384.md",
+    "sha256": "3d40ea26071273b79773a123f0b85120d204791cf4b2bcab801c91fb1e9e87fd"
+  },
+  {
+    "file": "protocols/COMMON_COMPONENT_PROTOCOL_593387.md",
+    "source": "literature/deep_reading_20260919/COMMON_COMPONENT_PROTOCOL_593387.md",
+    "sha256": "9e8f7e25133463f83c9c4cff1e3dff5c1f07114c92ad8e7fa88df728c33c8265"
+  },
+  {
+    "file": "inputs/train.txt",
+    "source": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/train.txt",
+    "sha256": "85fae33b4fb4e39ad72d0040c31cb71511ce0bfa9c17e5f419bc00d091c4d85f"
+  },
+  {
+    "file": "inputs/grid.txt",
+    "source": "literature/deep_reading_20260919/evidence_593337/raw/A/source/data/grid.txt",
+    "sha256": "5dab4c9bda8eaecb24844d4e760cb1484996103528f63133e36111db42bbe78a"
+  },
+  {
+    "file": "inputs/continuous_1000.txt",
+    "source": "literature/deep_reading_20260919/evidence_593383/source/A/prospective_inputs_593369_r1/data/replay.txt",
+    "sha256": "b998e1b2c17b86de36207bcdfa6a7a6f9b8a6819982632629ff6cb8cb4a60203"
+  },
+  {
+    "file": "launch_examples/evidence_593381_raw_A_65301_m0_stage1_launch.json",
+    "source": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/stage1/launch.json",
+    "sha256": "b15f123ce11aa8260989f985cd00fcc62fc31d72b3f1dc35c50908687d3eb5fd"
+  },
+  {
+    "file": "launch_examples/evidence_593381_raw_A_65301_m0_stage2_launch.json",
+    "source": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/stage2/launch.json",
+    "sha256": "6c03d094dfe4a62069d50e2ecbb7e3c04466b5db03b2b129108e2f451032dda6"
+  },
+  {
+    "file": "launch_examples/evidence_593381_raw_A_65301_m0_launch.json",
+    "source": "literature/deep_reading_20260919/evidence_593381/raw/A/65301_m0/launch.json",
+    "sha256": "c78f1f55ca4299a2d0e040f00295ed6616284a0a81c6068f7baa99211dbd7632"
+  },
+  {
+    "file": "launch_examples/evidence_593384_raw_A_65301_m0_replay_launch.json",
+    "source": "literature/deep_reading_20260919/evidence_593384/raw/A/65301_m0/replay/launch.json",
+    "sha256": "b38a8cbb80978e5e872707d26f52b61a818bbbf7b0774180d35c03412e778fa7"
+  },
+  {
+    "file": "third_party_payeur2021_593298/LICENSE.md",
+    "source": "literature/deep_reading_20260919/third_party_payeur2021_593298/LICENSE.md",
+    "sha256": "5f631fae467c82b8cd28fd1ec425c816895a35f9d94e36bee0e0164570e8e0f6"
+  },
+  {
+    "file": "third_party_auryn_593313/COPYING",
+    "source": "literature/deep_reading_20260919/third_party_auryn_593313/COPYING",
+    "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+  }
+]

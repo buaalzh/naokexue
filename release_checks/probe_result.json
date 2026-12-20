@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "groups": 20,
+  "input_rows": 2400,
+  "fit_rows": 2000,
+  "evaluation_rows": 400,
+  "sklearn_version": "1.6.1",
+  "numpy_version": "1.26.3",
+  "maximum_prediction_error": 5.551115123125783e-16,
+  "means_percent": {
+    "0": 87.05000000000001,
+    "1": 84.3,
+    "4": 85.1,
+    "5": 85.55
+  }
+}
