@@ -1,0 +1,11 @@
+2026-04-28 22:40:50,239 | INFO | dataset_split train=6525 val=1631 test=2264 val_split=0.2 split_seed=0 checkpoint_selection=best_val_accuracy
+2026-04-28 22:41:22,797 | INFO | epoch=1 lr=0.000100 train_acc=0.0463 val_acc=0.0493 val_loss=3.0004 train_grad=0.1601 peak_mem_mb=281.1
+2026-04-28 22:41:54,997 | INFO | epoch=2 lr=0.000250 train_acc=0.0512 val_acc=0.0493 val_loss=2.9966 train_grad=0.1507 peak_mem_mb=281.1
+2026-04-28 22:42:24,788 | INFO | epoch=3 lr=0.000400 train_acc=0.0513 val_acc=0.0499 val_loss=2.9915 train_grad=0.1504 peak_mem_mb=281.1
+2026-04-28 22:42:52,527 | INFO | epoch=4 lr=0.000550 train_acc=0.0503 val_acc=0.0594 val_loss=2.9870 train_grad=0.1508 peak_mem_mb=281.1
+2026-04-28 22:43:20,142 | INFO | epoch=5 lr=0.000700 train_acc=0.0558 val_acc=0.0561 val_loss=2.9855 train_grad=0.1486 peak_mem_mb=281.1
+2026-04-28 22:43:51,410 | INFO | epoch=6 lr=0.000850 train_acc=0.0573 val_acc=0.0523 val_loss=2.9810 train_grad=0.1386 peak_mem_mb=281.1
+2026-04-28 22:44:24,445 | INFO | epoch=7 lr=0.001000 train_acc=0.0565 val_acc=0.0541 val_loss=2.9765 train_grad=0.1419 peak_mem_mb=281.1
+2026-04-28 22:44:56,874 | INFO | epoch=8 lr=0.000999 train_acc=0.0555 val_acc=0.0515 val_loss=2.9782 train_grad=0.1381 peak_mem_mb=281.1
+2026-04-28 22:45:29,487 | INFO | epoch=9 lr=0.000995 train_acc=0.0527 val_acc=0.0457 val_loss=2.9751 train_grad=0.1383 peak_mem_mb=281.1
+2026-04-28 22:45:58,693 | INFO | epoch=10 lr=0.000989 train_acc=0.0532 val_acc=0.0659 val_loss=2.9732 train_grad=0.1377 peak_mem_mb=281.1

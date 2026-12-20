@@ -1,0 +1,17 @@
+_base_:
+  - configs/experiments/shd_three_hybrid_formal_v2.yaml
+
+experiment:
+  name: shd_three_fixed_mech_3seed
+  description: SHD optimized-pipeline three-compartment apical three-factor control with fixed feedback.
+  seeds: [0, 1, 2]
+
+training:
+  mode: apical_three_factor
+  feedback_mode: fixed
+  epochs: 36
+  local_update_start_epoch: 1
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false

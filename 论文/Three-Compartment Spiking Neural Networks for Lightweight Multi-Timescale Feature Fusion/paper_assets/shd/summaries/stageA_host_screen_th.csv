@@ -1,0 +1,10 @@
+run_name,T,hidden_dim,batch_size,returncode,duration_sec,best_val_acc,best_test_acc,last_val_acc,last_test_acc,last_train_acc,best_epoch,save_dir
+shdA_host_screen_t064_h128_s025_seed0,64,128,128,0,211.8,27.34375,25.390625,27.34375,25.390625,28.369140625,4,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t064_h128_s025_seed0
+shdA_host_screen_t064_h256_s025_seed0,64,256,128,0,181.3,32.8125,29.296875,32.8125,29.296875,38.525390625,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t064_h256_s025_seed0
+shdA_host_screen_t064_h384_s025_seed0,64,384,64,0,259.2,39.453125,40.625,39.453125,40.625,57.470703125,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t064_h384_s025_seed0
+shdA_host_screen_t100_h128_s025_seed0,100,128,128,0,215.6,22.65625,20.703125,22.65625,19.53125,31.93359375,5,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t100_h128_s025_seed0
+shdA_host_screen_t100_h256_s025_seed0,100,256,128,0,219.4,23.828125,25.78125,23.828125,25.0,45.1171875,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t100_h256_s025_seed0
+shdA_host_screen_t100_h384_s025_seed0,100,384,64,0,367.0,33.203125,28.125,33.203125,28.125,72.900390625,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t100_h384_s025_seed0
+shdA_host_screen_t128_h128_s025_seed0,128,128,64,0,446.9,25.78125,18.359375,22.265625,17.1875,47.216796875,4,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t128_h128_s025_seed0
+shdA_host_screen_t128_h256_s025_seed0,128,256,64,0,444.0,24.21875,24.21875,24.21875,22.65625,66.748046875,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t128_h256_s025_seed0
+shdA_host_screen_t128_h384_s025_seed0,128,384,64,0,446.5,29.6875,22.65625,29.6875,20.3125,74.462890625,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_screen_t128_h384_s025_seed0

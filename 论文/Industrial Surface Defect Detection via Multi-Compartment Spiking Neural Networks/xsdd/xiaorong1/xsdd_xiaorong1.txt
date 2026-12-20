@@ -1,0 +1,117 @@
+
+开始 MC-DCSNN 训练...
+模型参数量: 0.0400 M
+  Epoch 01 | Loss: 1.9149 | Train Acc: 18.47% | Test Acc: 18.01% | Best: 18.01%
+  Epoch 02 | Loss: 1.8642 | Train Acc: 23.81% | Test Acc: 33.82% | Best: 33.82%
+  Epoch 03 | Loss: 1.7620 | Train Acc: 27.48% | Test Acc: 38.24% | Best: 38.24%
+  Epoch 04 | Loss: 1.6975 | Train Acc: 34.01% | Test Acc: 41.18% | Best: 41.18%
+  Epoch 05 | Loss: 1.6000 | Train Acc: 38.14% | Test Acc: 50.00% | Best: 50.00%
+  Epoch 06 | Loss: 1.5169 | Train Acc: 40.72% | Test Acc: 54.41% | Best: 54.41%
+  Epoch 07 | Loss: 1.4892 | Train Acc: 41.82% | Test Acc: 51.47% | Best: 54.41%
+  Epoch 08 | Loss: 1.3434 | Train Acc: 48.90% | Test Acc: 56.25% | Best: 56.25%
+  Epoch 09 | Loss: 1.2808 | Train Acc: 50.92% | Test Acc: 61.40% | Best: 61.40%
+  Epoch 10 | Loss: 1.1414 | Train Acc: 54.14% | Test Acc: 62.50% | Best: 62.50%
+  Epoch 11 | Loss: 1.1513 | Train Acc: 54.04% | Test Acc: 58.82% | Best: 62.50%
+  Epoch 12 | Loss: 1.0945 | Train Acc: 55.70% | Test Acc: 63.97% | Best: 63.97%
+  Epoch 13 | Loss: 1.0812 | Train Acc: 56.34% | Test Acc: 63.60% | Best: 63.97%
+  Epoch 14 | Loss: 0.9665 | Train Acc: 62.59% | Test Acc: 62.87% | Best: 63.97%
+  Epoch 15 | Loss: 0.8451 | Train Acc: 67.46% | Test Acc: 68.75% | Best: 68.75%
+  Epoch 16 | Loss: 0.8376 | Train Acc: 65.81% | Test Acc: 55.15% | Best: 68.75%
+  Epoch 17 | Loss: 0.8669 | Train Acc: 64.80% | Test Acc: 67.28% | Best: 68.75%
+  Epoch 18 | Loss: 0.8589 | Train Acc: 65.26% | Test Acc: 58.82% | Best: 68.75%
+  Epoch 19 | Loss: 0.8127 | Train Acc: 68.47% | Test Acc: 72.06% | Best: 72.06%
+  Epoch 20 | Loss: 0.7438 | Train Acc: 68.84% | Test Acc: 57.35% | Best: 72.06%
+  Epoch 21 | Loss: 0.7352 | Train Acc: 72.33% | Test Acc: 75.74% | Best: 75.74%
+  Epoch 22 | Loss: 0.7199 | Train Acc: 72.06% | Test Acc: 57.35% | Best: 75.74%
+  Epoch 23 | Loss: 0.6819 | Train Acc: 71.60% | Test Acc: 77.57% | Best: 77.57%
+  Epoch 24 | Loss: 0.6716 | Train Acc: 74.72% | Test Acc: 81.25% | Best: 81.25%
+  Epoch 25 | Loss: 0.6512 | Train Acc: 73.44% | Test Acc: 85.29% | Best: 85.29%
+  Epoch 26 | Loss: 0.6584 | Train Acc: 74.45% | Test Acc: 77.57% | Best: 85.29%
+  Epoch 27 | Loss: 0.5746 | Train Acc: 77.67% | Test Acc: 82.35% | Best: 85.29%
+  Epoch 28 | Loss: 0.6098 | Train Acc: 74.63% | Test Acc: 81.25% | Best: 85.29%
+  Epoch 29 | Loss: 0.5594 | Train Acc: 76.75% | Test Acc: 85.29% | Best: 85.29%
+  Epoch 30 | Loss: 0.5730 | Train Acc: 77.30% | Test Acc: 84.93% | Best: 85.29%
+  Epoch 31 | Loss: 0.5254 | Train Acc: 79.23% | Test Acc: 80.88% | Best: 85.29%
+  Epoch 32 | Loss: 0.5449 | Train Acc: 80.61% | Test Acc: 88.24% | Best: 88.24%
+  Epoch 33 | Loss: 0.5188 | Train Acc: 80.70% | Test Acc: 81.99% | Best: 88.24%
+  Epoch 34 | Loss: 0.4675 | Train Acc: 81.16% | Test Acc: 84.56% | Best: 88.24%
+  Epoch 35 | Loss: 0.4649 | Train Acc: 81.89% | Test Acc: 89.71% | Best: 89.71%
+  Epoch 36 | Loss: 0.4563 | Train Acc: 84.01% | Test Acc: 86.40% | Best: 89.71%
+  Epoch 37 | Loss: 0.4635 | Train Acc: 83.55% | Test Acc: 87.50% | Best: 89.71%
+  Epoch 38 | Loss: 0.4410 | Train Acc: 84.01% | Test Acc: 84.56% | Best: 89.71%
+  Epoch 39 | Loss: 0.4329 | Train Acc: 84.47% | Test Acc: 84.93% | Best: 89.71%
+  Epoch 40 | Loss: 0.3892 | Train Acc: 85.85% | Test Acc: 89.71% | Best: 89.71%
+  Epoch 41 | Loss: 0.4092 | Train Acc: 83.55% | Test Acc: 88.24% | Best: 89.71%
+  Epoch 42 | Loss: 0.4305 | Train Acc: 84.28% | Test Acc: 85.29% | Best: 89.71%
+  Epoch 43 | Loss: 0.3923 | Train Acc: 86.49% | Test Acc: 75.74% | Best: 89.71%
+  Epoch 44 | Loss: 0.4464 | Train Acc: 83.92% | Test Acc: 79.78% | Best: 89.71%
+  Epoch 45 | Loss: 0.3612 | Train Acc: 87.04% | Test Acc: 78.31% | Best: 89.71%
+  Epoch 46 | Loss: 0.3414 | Train Acc: 87.78% | Test Acc: 88.97% | Best: 89.71%
+  Epoch 47 | Loss: 0.3671 | Train Acc: 86.49% | Test Acc: 80.51% | Best: 89.71%
+  Epoch 48 | Loss: 0.3257 | Train Acc: 88.42% | Test Acc: 83.46% | Best: 89.71%
+  Epoch 49 | Loss: 0.3600 | Train Acc: 87.13% | Test Acc: 84.56% | Best: 89.71%
+  Epoch 50 | Loss: 0.3429 | Train Acc: 87.78% | Test Acc: 81.62% | Best: 89.71%
+  Epoch 51 | Loss: 0.3513 | Train Acc: 87.68% | Test Acc: 89.71% | Best: 89.71%
+  Epoch 52 | Loss: 0.3409 | Train Acc: 88.24% | Test Acc: 90.44% | Best: 90.44%
+  Epoch 53 | Loss: 0.3516 | Train Acc: 87.96% | Test Acc: 89.71% | Best: 90.44%
+  Epoch 54 | Loss: 0.3322 | Train Acc: 87.50% | Test Acc: 88.24% | Best: 90.44%
+  Epoch 55 | Loss: 0.2896 | Train Acc: 89.71% | Test Acc: 91.91% | Best: 91.91%
+  Epoch 56 | Loss: 0.3242 | Train Acc: 89.06% | Test Acc: 91.91% | Best: 91.91%
+  Epoch 57 | Loss: 0.3192 | Train Acc: 89.61% | Test Acc: 89.34% | Best: 91.91%
+  Epoch 58 | Loss: 0.2835 | Train Acc: 89.43% | Test Acc: 93.38% | Best: 93.38%
+  Epoch 59 | Loss: 0.3034 | Train Acc: 89.43% | Test Acc: 93.01% | Best: 93.38%
+  Epoch 60 | Loss: 0.2751 | Train Acc: 90.26% | Test Acc: 91.91% | Best: 93.38%
+  Epoch 61 | Loss: 0.3132 | Train Acc: 87.87% | Test Acc: 90.07% | Best: 93.38%
+  Epoch 62 | Loss: 0.2844 | Train Acc: 90.99% | Test Acc: 93.01% | Best: 93.38%
+  Epoch 63 | Loss: 0.2220 | Train Acc: 92.00% | Test Acc: 90.44% | Best: 93.38%
+  Epoch 64 | Loss: 0.2767 | Train Acc: 91.18% | Test Acc: 91.91% | Best: 93.38%
+  Epoch 65 | Loss: 0.2410 | Train Acc: 90.17% | Test Acc: 92.28% | Best: 93.38%
+  Epoch 66 | Loss: 0.2977 | Train Acc: 89.25% | Test Acc: 91.18% | Best: 93.38%
+  Epoch 67 | Loss: 0.2967 | Train Acc: 90.26% | Test Acc: 90.81% | Best: 93.38%
+  Epoch 68 | Loss: 0.2487 | Train Acc: 92.19% | Test Acc: 93.38% | Best: 93.38%
+  Epoch 69 | Loss: 0.2668 | Train Acc: 90.53% | Test Acc: 91.18% | Best: 93.38%
+  Epoch 70 | Loss: 0.2762 | Train Acc: 90.44% | Test Acc: 89.71% | Best: 93.38%
+  Epoch 71 | Loss: 0.2597 | Train Acc: 91.54% | Test Acc: 94.12% | Best: 94.12%
+  Epoch 72 | Loss: 0.2447 | Train Acc: 92.28% | Test Acc: 93.38% | Best: 94.12%
+  Epoch 73 | Loss: 0.2367 | Train Acc: 92.46% | Test Acc: 93.38% | Best: 94.12%
+  Epoch 74 | Loss: 0.2441 | Train Acc: 91.91% | Test Acc: 93.01% | Best: 94.12%
+  Epoch 75 | Loss: 0.2420 | Train Acc: 91.64% | Test Acc: 92.65% | Best: 94.12%
+  Epoch 76 | Loss: 0.2472 | Train Acc: 91.91% | Test Acc: 92.28% | Best: 94.12%
+  Epoch 77 | Loss: 0.2326 | Train Acc: 92.00% | Test Acc: 93.38% | Best: 94.12%
+  Epoch 78 | Loss: 0.2488 | Train Acc: 92.37% | Test Acc: 91.54% | Best: 94.12%
+  Epoch 79 | Loss: 0.2332 | Train Acc: 90.90% | Test Acc: 92.28% | Best: 94.12%
+  Epoch 80 | Loss: 0.2438 | Train Acc: 91.82% | Test Acc: 94.12% | Best: 94.12%
+  Epoch 81 | Loss: 0.2455 | Train Acc: 92.74% | Test Acc: 93.75% | Best: 94.12%
+  Epoch 82 | Loss: 0.2270 | Train Acc: 91.91% | Test Acc: 94.12% | Best: 94.12%
+  Epoch 83 | Loss: 0.2384 | Train Acc: 92.28% | Test Acc: 95.22% | Best: 95.22%
+  Epoch 84 | Loss: 0.2054 | Train Acc: 93.01% | Test Acc: 93.38% | Best: 95.22%
+  Epoch 85 | Loss: 0.2171 | Train Acc: 91.45% | Test Acc: 94.12% | Best: 95.22%
+  Epoch 86 | Loss: 0.2280 | Train Acc: 91.54% | Test Acc: 93.38% | Best: 95.22%
+  Epoch 87 | Loss: 0.2386 | Train Acc: 91.91% | Test Acc: 94.49% | Best: 95.22%
+  Epoch 88 | Loss: 0.1981 | Train Acc: 93.84% | Test Acc: 94.12% | Best: 95.22%
+  Epoch 89 | Loss: 0.2224 | Train Acc: 91.73% | Test Acc: 95.96% | Best: 95.96%
+  Epoch 90 | Loss: 0.2350 | Train Acc: 91.91% | Test Acc: 95.22% | Best: 95.96%
+  Epoch 91 | Loss: 0.2314 | Train Acc: 92.10% | Test Acc: 94.49% | Best: 95.96%
+  Epoch 92 | Loss: 0.2302 | Train Acc: 93.38% | Test Acc: 92.65% | Best: 95.96%
+  Epoch 93 | Loss: 0.2074 | Train Acc: 93.11% | Test Acc: 94.12% | Best: 95.96%
+  Epoch 94 | Loss: 0.2407 | Train Acc: 91.82% | Test Acc: 94.12% | Best: 95.96%
+  Epoch 95 | Loss: 0.2352 | Train Acc: 92.74% | Test Acc: 94.49% | Best: 95.96%
+  Epoch 96 | Loss: 0.2285 | Train Acc: 92.28% | Test Acc: 93.75% | Best: 95.96%
+  Epoch 97 | Loss: 0.2029 | Train Acc: 93.93% | Test Acc: 94.12% | Best: 95.96%
+  Epoch 98 | Loss: 0.2252 | Train Acc: 92.74% | Test Acc: 94.85% | Best: 95.96%
+  Epoch 99 | Loss: 0.1981 | Train Acc: 93.93% | Test Acc: 93.75% | Best: 95.96%
+  Epoch 100 | Loss: 0.2425 | Train Acc: 91.27% | Test Acc: 94.85% | Best: 95.96%
+
+============================================================
+                          消融1测试结果                           
+============================================================
+  模型参数量 (Params)    : 0.0400 M
+  总识别精度 (Accuracy)  : 95.96 %
+------------------------------------------------------------
+  宏精确率 (Macro-P)     : 94.74 %
+  宏召回率 (Macro-R)     : 96.03 %
+  宏F1分数 (Macro-F1)    : 95.20 %
+------------------------------------------------------------
+  平均脉冲发放率 (FR)    : 11.99 %
+============================================================
+✅ 训练日志已保存至 xsdd_xiaorong1.csv，可用于绘图。

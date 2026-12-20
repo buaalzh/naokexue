@@ -1,0 +1,5 @@
+tag,run_name,stage,T,sample_duration_ms,input_frontend_type,feature_dim,input_norm_type,spike_encoding,returncode,epochs_total,best_epoch,best_val_acc,best_test_acc,last_val_acc,last_test_acc
+t064_fixed1000,shdF_temporal_t064_fixed1000_seed0,short_screen,64,1000,identity,700,none,count,0,6,4.0,31.25,33.203125,29.6875,38.28125
+t064_adaptive,shdF_temporal_t064_adaptive_seed0,short_screen,64,none,identity,700,none,count,0,6,5.0,32.421875,28.90625,32.03125,28.125
+t128_fixed1000,shdF_temporal_t128_fixed1000_seed0,short_screen,128,1000,identity,700,none,count,0,6,4.0,28.90625,25.0,27.734375,27.734375
+t128_adaptive,shdF_temporal_t128_adaptive_seed0,short_screen,128,none,identity,700,none,count,0,6,5.0,26.5625,23.828125,26.171875,21.09375

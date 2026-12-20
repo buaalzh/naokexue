@@ -1,0 +1,12 @@
+dataset:
+  name: shd
+  root: data/shd
+  time_steps: 50
+  batch_size: 64
+  eval_batch_size: 128
+  num_workers: 0
+  encoding: binned_events
+  input_dim: 700
+  num_classes: 20
+  fallback_to_synthetic: false
+  val_split: 0.1

@@ -1,0 +1,20 @@
+_base_:
+  - configs/datasets/cifar10_real.yaml
+  - configs/model/deep_cifar.yaml
+  - configs/train/hybrid.yaml
+
+experiment:
+  name: cifar10_three_hybrid_formal
+  description: Formal three-compartment hybrid experiment on real CIFAR-10.
+  seeds: [7, 17, 27]
+
+model:
+  compartment_type: three
+
+training:
+  epochs: 12
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

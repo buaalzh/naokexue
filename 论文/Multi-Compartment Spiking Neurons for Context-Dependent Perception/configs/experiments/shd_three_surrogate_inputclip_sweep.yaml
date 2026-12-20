@@ -1,0 +1,21 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_highacc.yaml
+
+experiment:
+  name: shd_three_surrogate_inputclip_sweep
+  description: Quick clean-first SHD three-comp surrogate sweep over event-bin clip preservation.
+
+training:
+  epochs: 24
+  warmup_epochs: 4
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false
+
+ablation:
+  axis: dataset.clip_max
+  named_values:
+    clip1: 1.0
+    clip2: 2.0
+    unclipped: null

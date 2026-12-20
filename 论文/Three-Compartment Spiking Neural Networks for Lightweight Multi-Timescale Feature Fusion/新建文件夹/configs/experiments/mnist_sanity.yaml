@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/mnist.yaml
+  - configs/model/three_comp.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: mnist_sanity
+  description: Three-compartment mechanism validation on MNIST.
+  seeds: [7]
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

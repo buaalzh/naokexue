@@ -1,0 +1,20 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/hybrid.yaml
+
+experiment:
+  name: shd_three_hybrid_formal
+  description: Formal three-compartment hybrid experiment on real SHD.
+  seeds: [7, 17, 27]
+
+model:
+  compartment_type: three
+
+training:
+  epochs: 12
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

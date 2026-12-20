@@ -1,0 +1,10 @@
+model:
+  family: mlp_snn
+  compartment_type: two
+  input_dim: 784
+  hidden_dims: [256, 256]
+  num_classes: 10
+  readout_mode: rate
+  threshold: 1.0
+  detach_reset: true
+  use_adaptation: true

@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/shd.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: shd_temporal
+  description: Temporal benchmark for apical-modulated multi-compartment SNN.
+  seeds: [7]
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

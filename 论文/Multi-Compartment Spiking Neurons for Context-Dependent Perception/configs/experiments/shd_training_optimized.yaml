@@ -1,0 +1,43 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: shd_training_optimized
+  description: Optimized SHD surrogate baseline used to establish the clean upper bound.
+  seeds: [0, 7, 42]
+  # seeds: [0]
+
+dataset:
+  time_steps: 64
+  batch_size: 64
+  eval_batch_size: 128
+  time_normalization: fixed_duration
+  time_scale: 1.2
+  clip_max: 1.0
+
+model:
+  compartment_type: single
+  hidden_dims: [160, 160, 80]
+  recurrent: true
+  lambda_mem: 0.95
+  lambda_adp: 0.97
+  beta_adp: 0.15
+  threshold: 1.1
+
+training:
+  mode: surrogate_baseline
+  epochs: 120
+  lr: 0.001
+  scheduler: cosine
+  warmup_epochs: 6
+  min_lr_ratio: 0.05
+  amp: true
+  grad_clip: 0.5
+  weight_decay: 0.0
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

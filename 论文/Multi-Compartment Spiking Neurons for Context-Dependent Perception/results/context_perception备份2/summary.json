@@ -1,0 +1,171 @@
+{
+  "two_compartment": {
+    "num_params": {
+      "mean": 209762.0,
+      "std": 0.0
+    },
+    "best_val_acc": {
+      "mean": 0.8723926380368098,
+      "std": 0.007951829077801061
+    },
+    "best_epoch": {
+      "mean": 97.0,
+      "std": 8.286535263104035
+    },
+    "test_normal_acc": {
+      "mean": 0.7869552414605417,
+      "std": 0.005874539853727906
+    },
+    "test_zero_acc": {
+      "mean": 0.6519434628975265,
+      "std": 0.02691327548703763
+    },
+    "test_flipped_acc": {
+      "mean": 0.5041224970553593,
+      "std": 0.01295474611746697
+    },
+    "context_dependence": {
+      "mean": 0.1350117785630153,
+      "std": 0.022267598452353727
+    },
+    "test_ctx0_acc": {
+      "mean": 0.7472335745764972,
+      "std": 0.00162199102054838
+    },
+    "test_ctx1_acc": {
+      "mean": 0.8278319806162195,
+      "std": 0.011039008517423685
+    }
+  },
+  "single_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.8,
+    "epochs": 120,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "two_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.8,
+    "epochs": 120,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "three_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.8,
+    "epochs": 120,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "deltas": {},
+  "context_duration": 10
+}

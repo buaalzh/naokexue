@@ -1,0 +1,11 @@
+_base_:
+  - configs/experiments/shd_training_optimized.yaml
+
+experiment:
+  name: shd_single_surrogate_3seed
+  description: Frozen SHD clean reference for formal 3-seed evaluation.
+  seeds: [0, 1, 2]
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false

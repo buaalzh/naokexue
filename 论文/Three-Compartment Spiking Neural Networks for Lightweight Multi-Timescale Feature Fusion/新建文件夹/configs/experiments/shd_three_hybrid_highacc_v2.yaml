@@ -1,0 +1,16 @@
+_base_:
+  - configs/experiments/shd_three_hybrid_formal_v2.yaml
+
+experiment:
+  name: shd_three_hybrid_highacc_v2
+  description: Formal clean-first v2 hybrid candidate aligned to SHD three-comp upper-bound tuning.
+
+model:
+  feedback_scale: 0.08
+  g_a: 0.22
+
+training:
+  epochs: 26
+  local_lr: 0.00035
+  local_update_scale: 0.04
+  local_update_start_epoch: 20

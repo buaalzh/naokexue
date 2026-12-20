@@ -1,0 +1,14 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_timestep_formal.yaml
+
+experiment:
+  name: shd_three_surrogate_timestep128_3seed
+  description: Frozen SHD high-accuracy three-comp candidate for formal 3-seed evaluation.
+  seeds: [0, 1, 2]
+
+dataset:
+  time_steps: 128
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false

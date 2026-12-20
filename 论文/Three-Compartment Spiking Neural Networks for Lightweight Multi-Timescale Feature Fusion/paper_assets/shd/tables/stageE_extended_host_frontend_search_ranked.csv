@@ -1,0 +1,7 @@
+tag,run_name,stage,input_frontend_type,feature_dim,input_norm_type,spike_encoding,returncode,epochs_total,best_epoch,best_val_acc,best_test_acc,last_val_acc,last_test_acc
+linear_count_none_f256,shdE_host_frontier_linear_count_none_f256_seed0,short_screen,linear,256,none,count,0,6,6.0,33.59375,28.90625,33.59375,28.90625
+identity_binary_none_f700,shdE_host_frontier_identity_binary_none_f700_seed0,short_screen,identity,700,none,binary,0,6,6.0,33.203125,35.546875,33.203125,35.546875
+identity_count_none_f700,shdE_host_frontier_identity_count_none_f700_seed0,short_screen,identity,700,none,count,0,6,4.0,31.25,33.203125,29.6875,38.28125
+linear_count_none_f384,shdE_host_frontier_linear_count_none_f384_seed0,short_screen,linear,384,none,count,0,6,6.0,28.90625,27.734375,28.90625,27.734375
+linear_count_layernorm_f256,shdE_host_frontier_linear_count_layernorm_f256_seed0,short_screen,linear,256,layernorm,count,0,6,4.0,12.890625,6.640625,11.328125,7.03125
+linear_count_layernorm_f384,shdE_host_frontier_linear_count_layernorm_f384_seed0,short_screen,linear,384,layernorm,count,0,6,3.0,12.109375,7.8125,9.375,10.15625

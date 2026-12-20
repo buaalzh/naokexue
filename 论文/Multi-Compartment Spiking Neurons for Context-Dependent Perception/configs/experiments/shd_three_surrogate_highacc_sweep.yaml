@@ -1,0 +1,54 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: shd_three_surrogate_highacc_sweep
+  description: Clean-first SHD three-compartment surrogate sweep for a high-accuracy upper-bound branch.
+  seeds: [7]
+
+dataset:
+  time_steps: 112
+  batch_size: 64
+  eval_batch_size: 128
+  time_normalization: fixed_duration
+  time_scale: 1.2
+  clip_max: 1.0
+
+model:
+  compartment_type: three
+  hidden_dims: [160, 160, 80]
+  recurrent: true
+  readout_mode: voltage
+  threshold: 1.1
+  detach_reset: true
+  lambda_b: 0.96
+  lambda_a: 0.99
+  lambda_s: 0.9
+  lambda_adp: 0.98
+  beta_adp: 0.18
+  g_b: 1.0
+  g_a: 0.45
+
+training:
+  mode: surrogate_baseline
+  epochs: 28
+  lr: 0.00045
+  weight_decay: 0.00015
+  optimizer: adam
+  scheduler: cosine
+  warmup_epochs: 6
+  min_lr_ratio: 0.05
+  label_smoothing: 0.0
+  amp: true
+  grad_clip: 0.5
+  device: cuda
+
+ablation:
+  axis: dataset.time_scale
+  values: [1.15, 1.2, 1.25]
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

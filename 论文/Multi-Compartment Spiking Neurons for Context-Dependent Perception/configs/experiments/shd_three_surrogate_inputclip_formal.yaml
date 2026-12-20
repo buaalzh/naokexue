@@ -1,0 +1,10 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_highacc.yaml
+
+experiment:
+  name: shd_three_surrogate_inputclip_formal
+  description: Formal clean-first SHD three-comp surrogate rerun for the strongest event-bin clip candidate.
+
+training:
+  epochs: 56
+  warmup_epochs: 6

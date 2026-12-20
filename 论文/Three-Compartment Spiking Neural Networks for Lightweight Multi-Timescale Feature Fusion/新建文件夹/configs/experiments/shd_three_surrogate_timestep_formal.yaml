@@ -1,0 +1,10 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_highacc.yaml
+
+experiment:
+  name: shd_three_surrogate_timestep_formal
+  description: Formal clean-first SHD three-comp surrogate rerun for the strongest time-resolution candidate.
+
+training:
+  epochs: 52
+  warmup_epochs: 6

@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/mnist.yaml
+  - configs/model/three_comp.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: ablation_apical
+  description: Apical pathway ablation.
+  seeds: [7]
+
+ablation:
+  axis: feedback_mode
+  values: [none, random, fixed, learned]

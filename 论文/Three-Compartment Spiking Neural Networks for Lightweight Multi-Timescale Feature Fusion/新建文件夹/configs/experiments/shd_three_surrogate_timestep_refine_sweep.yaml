@@ -1,0 +1,21 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_highacc.yaml
+
+experiment:
+  name: shd_three_surrogate_timestep_refine_sweep
+  description: Quick clean-first SHD three-comp surrogate sweep over time resolution.
+
+training:
+  epochs: 20
+  warmup_epochs: 4
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false
+
+ablation:
+  axis: dataset.time_steps
+  named_values:
+    ts112: 112
+    ts128: 128
+    ts144: 144

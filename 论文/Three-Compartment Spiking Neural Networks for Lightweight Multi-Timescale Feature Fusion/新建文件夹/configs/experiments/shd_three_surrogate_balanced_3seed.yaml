@@ -1,0 +1,11 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_formal_v2.yaml
+
+experiment:
+  name: shd_three_surrogate_balanced_3seed
+  description: Frozen SHD balanced three-comp candidate for formal 3-seed evaluation.
+  seeds: [0, 1, 2]
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false

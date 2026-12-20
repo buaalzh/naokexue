@@ -1,0 +1,7 @@
+﻿Testing single-compartment...
+  Train loss=0.6773 acc=0.5687
+  Val loss=0.6522 acc=0.6307
+Testing three-compartment...
+  Train loss=0.6833 acc=0.5499
+  Val loss=0.6685 acc=0.5742
+Quick test completed successfully!

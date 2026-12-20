@@ -1,0 +1,21 @@
+_base_:
+  - configs/datasets/cifar10_real.yaml
+  - configs/model/deep_cifar.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: cifar10_structure_formal
+  description: Formal structural comparison on real CIFAR-10 under surrogate baseline.
+  seeds: [7, 17, 27]
+
+ablation:
+  axis: compartment_type
+  values: [single, two, three]
+
+training:
+  epochs: 12
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

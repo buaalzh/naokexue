@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/fashionmnist.yaml
+  - configs/model/three_comp.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: fashionmnist_sanity
+  description: Three-compartment mechanism validation on FashionMNIST.
+  seeds: [7]
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

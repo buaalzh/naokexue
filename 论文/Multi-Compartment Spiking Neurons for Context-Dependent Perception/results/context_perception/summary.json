@@ -1,0 +1,256 @@
+{
+  "single_compartment": {
+    "num_params": {
+      "mean": 208882.0,
+      "std": 0.0
+    },
+    "best_val_acc": {
+      "mean": 0.701840490797546,
+      "std": 0.007824591603152969
+    },
+    "best_epoch": {
+      "mean": 47.333333333333336,
+      "std": 24.513035081133648
+    },
+    "test_normal_acc": {
+      "mean": 0.6260306242638398,
+      "std": 0.004843016549881815
+    },
+    "test_zero_acc": {
+      "mean": 0.6138103651354534,
+      "std": 0.006883786647562418
+    },
+    "test_flipped_acc": {
+      "mean": 0.5630153121319199,
+      "std": 0.00395613334586116
+    },
+    "context_dependence": {
+      "mean": 0.012220259128386349,
+      "std": 0.010106597350842529
+    },
+    "test_ctx0_acc": {
+      "mean": 0.6116461050131753,
+      "std": 0.013491389379054955
+    },
+    "test_ctx1_acc": {
+      "mean": 0.6409258554062722,
+      "std": 0.004602928897115865
+    }
+  },
+  "two_compartment": {
+    "num_params": {
+      "mean": 209282.0,
+      "std": 0.0
+    },
+    "best_val_acc": {
+      "mean": 0.8523517382413087,
+      "std": 0.005870224987487657
+    },
+    "best_epoch": {
+      "mean": 81.33333333333333,
+      "std": 11.440668201153676
+    },
+    "test_normal_acc": {
+      "mean": 0.7753873969375736,
+      "std": 0.010310448409900846
+    },
+    "test_zero_acc": {
+      "mean": 0.6504017667844524,
+      "std": 0.0025245035629390547
+    },
+    "test_flipped_acc": {
+      "mean": 0.515017667844523,
+      "std": 0.021999245334183407
+    },
+    "context_dependence": {
+      "mean": 0.12502563015312131,
+      "std": 0.011360743064699932
+    },
+    "test_ctx0_acc": {
+      "mean": 0.7357137086704634,
+      "std": 0.016035470138878117
+    },
+    "test_ctx1_acc": {
+      "mean": 0.8038856838644758,
+      "std": 0.008425328885977176
+    }
+  },
+  "three_compartment": {
+    "num_params": {
+      "mean": 210562.0,
+      "std": 0.0
+    },
+    "best_val_acc": {
+      "mean": 0.8809815950920244,
+      "std": 0.008733806341129888
+    },
+    "best_epoch": {
+      "mean": 101.66666666666667,
+      "std": 9.177266598624136
+    },
+    "test_normal_acc": {
+      "mean": 0.7969670200235571,
+      "std": 0.015513255106150592
+    },
+    "test_zero_acc": {
+      "mean": 0.6328032979976443,
+      "std": 0.012665378779509164
+    },
+    "test_flipped_acc": {
+      "mean": 0.5175206124852768,
+      "std": 0.004896433789256775
+    },
+    "context_dependence": {
+      "mean": 0.16416372202591278,
+      "std": 0.021878700616819922
+    },
+    "test_ctx0_acc": {
+      "mean": 0.7519289914592641,
+      "std": 0.027616995530292957
+    },
+    "test_ctx1_acc": {
+      "mean": 0.8432923651301282,
+      "std": 0.0035888627791283247
+    }
+  },
+  "single_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 64,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.9,
+    "lambda_a": 0.92,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.95,
+    "lambda_adp": 0.97,
+    "beta_adp": 0.15,
+    "g_b": 1.0,
+    "g_a": 0.6,
+    "epochs": 120,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "two_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.8,
+    "epochs": 120,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "three_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\\u4e09\u8231\u5ba4\u5c0f\u8bba\u6587\\SHD-v4\\data\\shd",
+    "time_steps": 64,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "context_duration": null,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.8,
+    "epochs": 120,
+    "lr": 0.0003,
+    "weight_decay": 0.001,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0,
+      7,
+      42
+    ],
+    "device": "cuda"
+  },
+  "deltas": {
+    "two_compartment_vs_single_compartment": {
+      "test_acc_delta": 0.14325677267373382,
+      "context_dependence_delta": 0.10556537102473496
+    },
+    "three_compartment_vs_two_compartment": {
+      "test_acc_delta": 0.027679623085983485,
+      "context_dependence_delta": 0.046378091872791474
+    }
+  },
+  "context_duration": 10
+}

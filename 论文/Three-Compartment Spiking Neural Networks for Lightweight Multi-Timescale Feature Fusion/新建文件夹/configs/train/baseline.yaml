@@ -1,0 +1,16 @@
+training:
+  mode: surrogate_baseline
+  epochs: 3
+  lr: 0.001
+  weight_decay: 0.0
+  local_lr: 0.01
+  optimizer: adam
+  device: cuda
+  amp: false
+  seed: 7
+  log_interval: 20
+  grad_clip: 1.0
+  save_every_epoch: true
+  train_stem_with_grad_in_local_mode: true
+  train_feedback: false
+  local_rule_mode: full

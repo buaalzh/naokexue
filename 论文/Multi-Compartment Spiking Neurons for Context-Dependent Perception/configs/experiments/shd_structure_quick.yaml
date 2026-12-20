@@ -1,0 +1,25 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: shd_structure_quick
+  description: Quick structural sweep on real SHD under surrogate baseline.
+  seeds: [7]
+
+ablation:
+  axis: compartment_type
+  values: [single, two, three]
+
+model:
+  hidden_dims: [192, 192, 96]
+  recurrent: true
+
+training:
+  epochs: 3
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

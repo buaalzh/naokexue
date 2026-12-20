@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\研究生预备学习资料\multicomp_cifar10_pkg - 2\train_shd_host.py", line 11, in <module>
+    from multicomp_cifar10.configs import SHDMultiCompartmentConfig
+  File "D:\研究生预备学习资料\multicomp_cifar10_pkg - 2\multicomp_cifar10\configs\__init__.py", line 2, in <module>
+    from .shd_multicompartment_config import SHDMultiCompartmentConfig
+  File "D:\研究生预备学习资料\multicomp_cifar10_pkg - 2\multicomp_cifar10\configs\shd_multicompartment_config.py", line 8, in <module>
+    class SHDMultiCompartmentConfig:
+  File "D:\研究生预备学习资料\multicomp_cifar10_pkg - 2\multicomp_cifar10\configs\shd_multicompartment_config.py", line 36, in SHDMultiCompartmentConfig
+    sample_duration_ms: float | None = 1000.0
+TypeError: unsupported operand type(s) for |: 'type' and 'NoneType'

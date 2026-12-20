@@ -1,0 +1,9 @@
+data_batch_[1-5] filter=lfs diff=lfs merge=lfs -text
+test_batch filter=lfs diff=lfs merge=lfs -text
+cifar-10-python.tar.gz filter=lfs diff=lfs merge=lfs -text
+shd_*.h5 filter=lfs diff=lfs merge=lfs -text
+shd_*.h5.zip filter=lfs diff=lfs merge=lfs -text
+*-images-idx3-ubyte filter=lfs diff=lfs merge=lfs -text
+train-images-idx3-ubyte.gz filter=lfs diff=lfs merge=lfs -text
+best_host.pt filter=lfs diff=lfs merge=lfs -text
+last.pt filter=lfs diff=lfs merge=lfs -text

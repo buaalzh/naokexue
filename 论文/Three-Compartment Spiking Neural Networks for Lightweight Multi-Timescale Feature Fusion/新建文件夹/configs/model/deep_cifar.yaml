@@ -1,0 +1,12 @@
+model:
+  family: deep_cnn_snn
+  compartment_type: three
+  input_shape: [3, 32, 32]
+  hidden_dims: [512, 512, 256]
+  num_classes: 10
+  readout_mode: rate
+  threshold: 1.0
+  detach_reset: true
+  use_adaptation: true
+  stem_channels: [32, 64, 128]
+  recurrent: true

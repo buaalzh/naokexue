@@ -1,0 +1,76 @@
+{
+  "dataset": {
+    "name": "shd",
+    "root": "./data/shd",
+    "time_steps": 128,
+    "input_dim": 700,
+    "num_classes": 20,
+    "batch_size": 64,
+    "eval_batch_size": 128,
+    "num_workers": 0,
+    "encoding": "binned_events",
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "fallback_to_synthetic": false,
+    "val_split": 0.2,
+    "seed": 0,
+    "split_seed": 0
+  },
+  "model": {
+    "family": "temporal_snn",
+    "compartment_type": "three",
+    "input_dim": 700,
+    "hidden_dims": [
+      70
+    ],
+    "num_classes": 20,
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "detach_reset": true,
+    "recurrent": true,
+    "use_adaptation": true,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.45,
+    "local_rule_mode": "full",
+    "feedback_mode": "fixed"
+  },
+  "training": {
+    "mode": "surrogate_baseline",
+    "device": "cuda",
+    "seed": 0,
+    "epochs": 100,
+    "optimizer": "adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout_rate": 0.0,
+    "scheduler": "cosine",
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.1,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.01,
+    "amp": true,
+    "log_interval": 20,
+    "save_every_epoch": true,
+    "train_stem_with_grad_in_local_mode": true,
+    "train_feedback": false,
+    "local_rule_mode": "full"
+  },
+  "experiment": {
+    "name": "shd_three_surrogate_timestep128_cleanval_ls001_e80_2",
+    "description": "C1 minimal high-accuracy refinement: label_smoothing=0.01 on the clean-val SHD T=128 Adam surrogate baseline.",
+    "seeds": [
+      0
+    ]
+  },
+  "analysis": {
+    "save_dynamics_examples": 0,
+    "save_confusion_matrix": false
+  }
+}

@@ -1,0 +1,46 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: shd_three_surrogate_improved
+  description: Tuned three-compartment surrogate baseline on real SHD.
+  seeds: [7]
+
+dataset:
+  time_steps: 80
+  batch_size: 48
+  eval_batch_size: 96
+  time_normalization: fixed_duration
+  time_scale: 1.2
+  clip_max: 1.0
+
+model:
+  compartment_type: three
+  hidden_dims: [192, 192, 96]
+  recurrent: true
+  readout_mode: rate
+  lambda_b: 0.95
+  lambda_a: 0.97
+  lambda_s: 0.94
+  lambda_adp: 0.97
+  beta_adp: 0.12
+  g_b: 1.0
+  g_a: 0.45
+
+training:
+  mode: surrogate_baseline
+  epochs: 40
+  lr: 0.0005
+  weight_decay: 0.0001
+  scheduler: cosine
+  warmup_epochs: 5
+  min_lr_ratio: 0.05
+  amp: true
+  grad_clip: 0.5
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

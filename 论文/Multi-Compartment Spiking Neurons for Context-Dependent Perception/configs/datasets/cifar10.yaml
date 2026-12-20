@@ -1,0 +1,12 @@
+dataset:
+  name: cifar10
+  root: data/cifar10
+  time_steps: 12
+  batch_size: 64
+  eval_batch_size: 128
+  num_workers: 0
+  encoding: poisson
+  flatten: false
+  fallback_to_fake: true
+  fake_train_size: 4096
+  fake_test_size: 1024

@@ -1,0 +1,3 @@
+run_name,T,hidden_dim,fast_scale,slow_scale,batch_size,returncode,duration_sec,best_val_acc,best_test_acc,best_epoch,last_val_acc,last_test_acc,last_train_acc,save_dir
+shdA_host_full_t064_h384_fs025_ss025_seed0,64,384,0.25,0.25,128,0,2186.3,58.94607843137255,51.81095406360424,15,57.35294117647059,52.47349823321555,72.31607629427793,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_full_t064_h384_fs025_ss025_seed0
+shdA_host_full_t064_h384_fs05_ss05_seed0,64,384,0.5,0.5,128,0,1911.5,58.94607843137255,52.1643109540636,19,58.8235294117647,52.51766784452297,68.7465940054496,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_full_t064_h384_fs05_ss05_seed0

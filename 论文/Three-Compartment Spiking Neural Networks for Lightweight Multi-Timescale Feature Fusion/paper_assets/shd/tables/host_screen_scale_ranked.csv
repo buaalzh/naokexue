@@ -1,0 +1,7 @@
+run_name,T,hidden_dim,fast_scale,slow_scale,batch_size,returncode,duration_sec,best_val_acc,best_test_acc,last_val_acc,last_test_acc,last_train_acc,best_epoch,save_dir
+shdA_host_scale_t064_h384_fs05_ss05_seed0,64,384,0.5,0.5,64,0,259.0,40.625,35.9375,40.625,35.9375,49.560546875,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t064_h384_fs05_ss05_seed0
+shdA_host_scale_t100_h384_fs05_ss05_seed0,100,384,0.5,0.5,64,0,360.7,40.625,30.46875,40.625,30.46875,62.060546875,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t100_h384_fs05_ss05_seed0
+shdA_host_scale_t064_h384_fs025_ss025_seed0,64,384,0.25,0.25,64,0,260.3,39.453125,40.625,39.453125,40.625,57.470703125,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t064_h384_fs025_ss025_seed0
+shdA_host_scale_t064_h384_fs01_ss01_seed0,64,384,0.1,0.1,64,0,255.4,37.890625,36.328125,37.890625,36.328125,55.17578125,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t064_h384_fs01_ss01_seed0
+shdA_host_scale_t100_h384_fs025_ss025_seed0,100,384,0.25,0.25,64,0,363.4,33.203125,28.125,33.203125,28.125,72.900390625,6,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t100_h384_fs025_ss025_seed0
+shdA_host_scale_t100_h384_fs01_ss01_seed0,100,384,0.1,0.1,64,0,361.4,32.8125,24.609375,30.46875,23.828125,60.64453125,5,C:\Users\罗泽翰\Desktop\multicomp_cifar10_pkg\runs\shdA_host_scale_t100_h384_fs01_ss01_seed0

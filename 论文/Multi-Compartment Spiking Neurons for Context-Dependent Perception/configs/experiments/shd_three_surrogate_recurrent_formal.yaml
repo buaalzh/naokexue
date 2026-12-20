@@ -1,0 +1,9 @@
+_base_:
+  - configs/experiments/shd_three_surrogate_highacc.yaml
+
+experiment:
+  name: shd_three_surrogate_recurrent_formal
+  description: Formal recurrence-focused SHD three-comp surrogate candidate.
+
+training:
+  epochs: 48

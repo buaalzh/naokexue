@@ -1,0 +1,11 @@
+_base_:
+  - configs/experiments/shd_three_hybrid_formal_v2.yaml
+
+experiment:
+  name: shd_three_hybrid_mechanism_3seed
+  description: Frozen SHD mechanism three-comp candidate for formal 3-seed evaluation.
+  seeds: [0, 1, 2]
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: false

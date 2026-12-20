@@ -1,0 +1,87 @@
+
+开始消融0训练...
+模型参数量: 0.0400 M
+  Epoch 01 | Loss: 1.7245 | Train Acc: 23.33% | Test Acc: 36.67% | Best: 36.67%
+  Epoch 02 | Loss: 1.3661 | Train Acc: 44.58% | Test Acc: 56.94% | Best: 56.94%
+  Epoch 03 | Loss: 1.0356 | Train Acc: 61.18% | Test Acc: 72.22% | Best: 72.22%
+  Epoch 04 | Loss: 0.8495 | Train Acc: 70.42% | Test Acc: 76.11% | Best: 76.11%
+  Epoch 05 | Loss: 0.7737 | Train Acc: 71.88% | Test Acc: 81.39% | Best: 81.39%
+  Epoch 06 | Loss: 0.6456 | Train Acc: 76.88% | Test Acc: 73.33% | Best: 81.39%
+  Epoch 07 | Loss: 0.5924 | Train Acc: 79.17% | Test Acc: 82.50% | Best: 82.50%
+  Epoch 08 | Loss: 0.5068 | Train Acc: 81.39% | Test Acc: 84.72% | Best: 84.72%
+  Epoch 09 | Loss: 0.4875 | Train Acc: 82.57% | Test Acc: 91.39% | Best: 91.39%
+  Epoch 10 | Loss: 0.4328 | Train Acc: 84.65% | Test Acc: 82.78% | Best: 91.39%
+  Epoch 11 | Loss: 0.4077 | Train Acc: 86.53% | Test Acc: 92.78% | Best: 92.78%
+  Epoch 12 | Loss: 0.3544 | Train Acc: 87.71% | Test Acc: 91.67% | Best: 92.78%
+  Epoch 13 | Loss: 0.3547 | Train Acc: 87.78% | Test Acc: 75.00% | Best: 92.78%
+  Epoch 14 | Loss: 0.3192 | Train Acc: 88.61% | Test Acc: 93.33% | Best: 93.33%
+  Epoch 15 | Loss: 0.3712 | Train Acc: 87.85% | Test Acc: 92.22% | Best: 93.33%
+  Epoch 16 | Loss: 0.3350 | Train Acc: 88.06% | Test Acc: 96.67% | Best: 96.67%
+  Epoch 17 | Loss: 0.2859 | Train Acc: 90.21% | Test Acc: 92.50% | Best: 96.67%
+  Epoch 18 | Loss: 0.2629 | Train Acc: 91.39% | Test Acc: 93.61% | Best: 96.67%
+  Epoch 19 | Loss: 0.2681 | Train Acc: 90.62% | Test Acc: 92.50% | Best: 96.67%
+  Epoch 20 | Loss: 0.3739 | Train Acc: 87.71% | Test Acc: 93.89% | Best: 96.67%
+  Epoch 21 | Loss: 0.2594 | Train Acc: 91.94% | Test Acc: 93.33% | Best: 96.67%
+  Epoch 22 | Loss: 0.2710 | Train Acc: 90.62% | Test Acc: 95.28% | Best: 96.67%
+  Epoch 23 | Loss: 0.2257 | Train Acc: 92.36% | Test Acc: 96.39% | Best: 96.67%
+  Epoch 24 | Loss: 0.2494 | Train Acc: 91.39% | Test Acc: 95.00% | Best: 96.67%
+  Epoch 25 | Loss: 0.2399 | Train Acc: 92.01% | Test Acc: 97.78% | Best: 97.78%
+  Epoch 26 | Loss: 0.1846 | Train Acc: 93.75% | Test Acc: 97.50% | Best: 97.78%
+  Epoch 27 | Loss: 0.1760 | Train Acc: 94.10% | Test Acc: 95.83% | Best: 97.78%
+  Epoch 28 | Loss: 0.1853 | Train Acc: 94.51% | Test Acc: 93.61% | Best: 97.78%
+  Epoch 29 | Loss: 0.1962 | Train Acc: 93.96% | Test Acc: 97.78% | Best: 97.78%
+  Epoch 30 | Loss: 0.1880 | Train Acc: 93.82% | Test Acc: 96.11% | Best: 97.78%
+  Epoch 31 | Loss: 0.1822 | Train Acc: 94.17% | Test Acc: 96.67% | Best: 97.78%
+  Epoch 32 | Loss: 0.1529 | Train Acc: 95.56% | Test Acc: 96.39% | Best: 97.78%
+  Epoch 33 | Loss: 0.1385 | Train Acc: 95.62% | Test Acc: 98.06% | Best: 98.06%
+  Epoch 34 | Loss: 0.1482 | Train Acc: 95.00% | Test Acc: 96.67% | Best: 98.06%
+  Epoch 35 | Loss: 0.1488 | Train Acc: 94.38% | Test Acc: 91.94% | Best: 98.06%
+  Epoch 36 | Loss: 0.1308 | Train Acc: 95.76% | Test Acc: 97.50% | Best: 98.06%
+  Epoch 37 | Loss: 0.1254 | Train Acc: 96.11% | Test Acc: 97.78% | Best: 98.06%
+  Epoch 38 | Loss: 0.1352 | Train Acc: 95.56% | Test Acc: 97.78% | Best: 98.06%
+  Epoch 39 | Loss: 0.1304 | Train Acc: 95.76% | Test Acc: 98.06% | Best: 98.06%
+  Epoch 40 | Loss: 0.1315 | Train Acc: 95.62% | Test Acc: 97.78% | Best: 98.06%
+  Epoch 41 | Loss: 0.1079 | Train Acc: 96.53% | Test Acc: 98.61% | Best: 98.61%
+  Epoch 42 | Loss: 0.1177 | Train Acc: 96.60% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 43 | Loss: 0.1032 | Train Acc: 96.81% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 44 | Loss: 0.1400 | Train Acc: 94.93% | Test Acc: 97.78% | Best: 98.61%
+  Epoch 45 | Loss: 0.1080 | Train Acc: 96.60% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 46 | Loss: 0.0971 | Train Acc: 97.78% | Test Acc: 97.78% | Best: 98.61%
+  Epoch 47 | Loss: 0.0934 | Train Acc: 97.36% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 48 | Loss: 0.0973 | Train Acc: 97.43% | Test Acc: 97.50% | Best: 98.61%
+  Epoch 49 | Loss: 0.1079 | Train Acc: 97.08% | Test Acc: 97.50% | Best: 98.61%
+  Epoch 50 | Loss: 0.1044 | Train Acc: 96.60% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 51 | Loss: 0.1180 | Train Acc: 96.32% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 52 | Loss: 0.0932 | Train Acc: 97.43% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 53 | Loss: 0.1079 | Train Acc: 95.97% | Test Acc: 97.78% | Best: 98.61%
+  Epoch 54 | Loss: 0.0949 | Train Acc: 97.08% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 55 | Loss: 0.0888 | Train Acc: 97.43% | Test Acc: 98.61% | Best: 98.61%
+  Epoch 56 | Loss: 0.0918 | Train Acc: 96.88% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 57 | Loss: 0.0870 | Train Acc: 97.08% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 58 | Loss: 0.0916 | Train Acc: 97.15% | Test Acc: 97.78% | Best: 98.61%
+  Epoch 59 | Loss: 0.0900 | Train Acc: 97.08% | Test Acc: 98.06% | Best: 98.61%
+  Epoch 60 | Loss: 0.0806 | Train Acc: 97.92% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 61 | Loss: 0.0870 | Train Acc: 97.01% | Test Acc: 97.78% | Best: 98.61%
+  Epoch 62 | Loss: 0.0854 | Train Acc: 97.36% | Test Acc: 98.61% | Best: 98.61%
+  Epoch 63 | Loss: 0.0793 | Train Acc: 97.71% | Test Acc: 98.33% | Best: 98.61%
+  Epoch 64 | Loss: 0.0796 | Train Acc: 97.08% | Test Acc: 98.89% | Best: 98.89%
+  Epoch 65 | Loss: 0.0867 | Train Acc: 97.15% | Test Acc: 97.78% | Best: 98.89%
+  Epoch 66 | Loss: 0.0953 | Train Acc: 97.08% | Test Acc: 98.89% | Best: 98.89%
+  Epoch 67 | Loss: 0.0767 | Train Acc: 97.43% | Test Acc: 98.61% | Best: 98.89%
+  Epoch 68 | Loss: 0.0885 | Train Acc: 97.15% | Test Acc: 98.61% | Best: 98.89%
+  Epoch 69 | Loss: 0.0870 | Train Acc: 97.36% | Test Acc: 98.61% | Best: 98.89%
+  Epoch 70 | Loss: 0.0800 | Train Acc: 97.15% | Test Acc: 98.33% | Best: 98.89%
+
+============================================================
+                          消融1测试结果                           
+============================================================
+  模型参数量 (Params)    : 0.0400 M
+  总识别精度 (Accuracy)  : 98.89 %
+------------------------------------------------------------
+  宏精确率 (Macro-P)     : 98.89 %
+  宏召回率 (Macro-R)     : 98.85 %
+  宏F1分数 (Macro-F1)    : 98.83 %
+------------------------------------------------------------
+  平均脉冲发放率 (FR)    : 11.42 %
+============================================================
+✅ 训练日志已保存至 NEU_CLS_xiaorong0.csv，可用于绘图。

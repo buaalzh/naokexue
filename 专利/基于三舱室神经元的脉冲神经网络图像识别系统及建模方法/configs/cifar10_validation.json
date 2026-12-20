@@ -1,0 +1,5 @@
+{
+  "model": {"in_channels": 3, "num_classes": 10, "feature_dim": 384, "hidden_dim": 768, "steps": 6},
+  "data": {"dataset": "cifar10", "root": "./data", "image_size": 32, "channels": 3, "validation_fraction": 0.1, "split_seed": 42, "download": false},
+  "training": {"seed": 42, "epochs": 10, "batch_size": 256, "learning_rate": 0.001, "weight_decay": 0.0005, "label_smoothing": 0.05, "grad_clip": 1.0}
+}

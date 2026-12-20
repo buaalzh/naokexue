@@ -1,0 +1,21 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/baseline.yaml
+
+experiment:
+  name: shd_structure_formal
+  description: Formal structural comparison on real SHD under surrogate baseline.
+  seeds: [7, 17, 27]
+
+ablation:
+  axis: compartment_type
+  values: [single, two, three]
+
+training:
+  epochs: 12
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

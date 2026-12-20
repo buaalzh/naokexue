@@ -1,0 +1,5 @@
+numpy>=1.24
+torch>=2.2
+# CIFAR10-DVS AEDAT4 reader
+tonic>=1.5
+aedat>=2.0

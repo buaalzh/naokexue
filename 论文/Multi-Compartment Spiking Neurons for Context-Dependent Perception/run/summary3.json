@@ -1,0 +1,124 @@
+{
+  "three_compartment": {
+    "num_params": {
+      "mean": 210562.0,
+      "std": 0.0
+    },
+    "best_val_acc": {
+      "mean": 0.8723926380368098,
+      "std": 0.0
+    },
+    "best_epoch": {
+      "mean": 79.0,
+      "std": 0.0
+    },
+    "test_normal_acc": {
+      "mean": 0.7875441696113075,
+      "std": 0.0
+    },
+    "test_zero_acc": {
+      "mean": 0.5649293286219081,
+      "std": 0.0
+    },
+    "test_flipped_acc": {
+      "mean": 0.5057420494699647,
+      "std": 0.0
+    },
+    "context_dependence": {
+      "mean": 0.22261484098939932,
+      "std": 0.0
+    },
+    "test_ctx0_acc": {
+      "mean": 0.7360627177700348,
+      "std": 0.0
+    },
+    "test_ctx1_acc": {
+      "mean": 0.8405017921146953,
+      "std": 0.0
+    }
+  },
+  "single_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\SHD-v4\\data\\shd",
+    "time_steps": 256,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.55,
+    "epochs": 80,
+    "lr": 0.00045,
+    "weight_decay": 0.00045,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0
+    ],
+    "device": "cuda"
+  },
+  "three_config": {
+    "data_root": "C:\\Users\\yangyiyang\\Desktop\\SHD-v4\\data\\shd",
+    "time_steps": 256,
+    "input_dim": 700,
+    "batch_size": 640,
+    "eval_batch_size": 128,
+    "val_split": 0.1,
+    "time_normalization": "fixed_duration",
+    "time_scale": 1.2,
+    "clip_max": 1.0,
+    "hidden_dims": [
+      160,
+      160,
+      80
+    ],
+    "readout_mode": "voltage",
+    "threshold": 1.1,
+    "lambda_b": 0.96,
+    "lambda_a": 0.99,
+    "lambda_s": 0.9,
+    "lambda_mem": 0.9,
+    "lambda_adp": 0.98,
+    "beta_adp": 0.18,
+    "g_b": 1.0,
+    "g_a": 0.55,
+    "epochs": 80,
+    "lr": 0.00045,
+    "weight_decay": 0.00045,
+    "grad_clip": 0.5,
+    "label_smoothing": 0.0,
+    "warmup_epochs": 6,
+    "warmup_start_factor": 0.1,
+    "min_lr_ratio": 0.05,
+    "amp": true,
+    "optimizer_name": "adam",
+    "seeds": [
+      0
+    ],
+    "device": "cuda"
+  },
+  "advantage": {
+    "test_acc_delta": 0.0,
+    "context_dependence_delta": 0.0
+  }
+}

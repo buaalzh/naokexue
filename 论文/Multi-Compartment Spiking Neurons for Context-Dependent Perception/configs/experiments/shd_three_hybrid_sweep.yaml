@@ -1,0 +1,62 @@
+_base_:
+  - configs/datasets/shd_real.yaml
+  - configs/model/temporal_shd.yaml
+  - configs/train/hybrid.yaml
+
+experiment:
+  name: shd_three_hybrid_sweep
+  description: Fine SHD sweep around the current three-compartment hybrid baseline.
+  seeds: [7]
+
+ablation:
+  axis: training.local_update_layer_start
+  values: [0, 1, 2]
+
+dataset:
+  time_steps: 80
+  batch_size: 48
+  eval_batch_size: 96
+  time_normalization: fixed_duration
+  time_scale: 1.2
+  clip_max: 1.0
+
+model:
+  compartment_type: three
+  hidden_dims: [192, 192, 96]
+  recurrent: true
+  readout_mode: rate
+  threshold: 1.0
+  detach_reset: true
+  feedback_scale: 0.15
+  lambda_b: 0.95
+  lambda_a: 0.97
+  lambda_s: 0.94
+  lambda_adp: 0.97
+  beta_adp: 0.12
+  g_b: 1.0
+  g_a: 0.3
+  eligibility_lambda_e: 0.95
+  eligibility_lambda_c: 0.97
+  eligibility_alpha_z: 1.0
+  eligibility_alpha_a: 0.2
+
+training:
+  mode: hybrid
+  epochs: 22
+  lr: 0.0005
+  weight_decay: 0.0001
+  scheduler: cosine
+  warmup_epochs: 5
+  min_lr_ratio: 0.05
+  amp: true
+  grad_clip: 0.5
+  local_lr: 0.001
+  local_weight_decay: 0.0001
+  clip_local_update: 0.05
+  local_update_scale: 0.1
+  local_update_start_epoch: 12
+  device: cuda
+
+analysis:
+  save_dynamics_examples: 0
+  save_confusion_matrix: true

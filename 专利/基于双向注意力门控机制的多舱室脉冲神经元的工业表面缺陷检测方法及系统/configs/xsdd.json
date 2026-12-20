@@ -1,0 +1,21 @@
+{
+  "epochs": 100,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "image_size": 64,
+  "val_fraction": 0.2,
+  "test_fraction": 0.2,
+  "model": {
+    "time_steps": 10,
+    "initial_channels": 16,
+    "growth_rate": 16,
+    "dense_blocks": 5,
+    "tau_basal": 2.0,
+    "tau_apical": 2.0,
+    "tau_soma": 2.0,
+    "tau_lif": 2.0,
+    "threshold": 1.5,
+    "dropout": 0.5
+  }
+}

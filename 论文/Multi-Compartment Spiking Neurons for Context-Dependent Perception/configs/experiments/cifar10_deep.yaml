@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/cifar10.yaml
+  - configs/model/deep_cifar.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: cifar10_deep
+  description: Deep convolutional encoder plus multi-compartment SNN on CIFAR-10.
+  seeds: [7]
+
+analysis:
+  save_dynamics_examples: 2
+  save_confusion_matrix: true

@@ -1,0 +1,13 @@
+_base_:
+  - configs/datasets/mnist.yaml
+  - configs/model/three_comp.yaml
+  - configs/train/apical_three_factor.yaml
+
+experiment:
+  name: ablation_plasticity
+  description: Local plasticity-rule ablation.
+  seeds: [7]
+
+ablation:
+  axis: local_rule_mode
+  values: [pre_post, pre_post_calcium, pre_post_basal_apical, full]

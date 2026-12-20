@@ -1,0 +1,3 @@
+run_name,seed,astro_use_internal_proxies,astro_init_gain,duration_sec,returncode,epochs_total,best_epoch,best_val_acc,best_test_acc,last_val_acc,last_test_acc,last_train_acc,last_astro_gain,last_astro_mod_mean
+shdC_spike_screen_gain05_t064_h384_fs05_ss05_seed0,0,False,0.5,1649.5,0,20,17,54.65686274509804,50.35335689045937,52.083333333333336,50.88339222614841,67.19346049046321,0.5361036658287048,0.7550007793410071
+shdC_proxy_screen_gain05_t064_h384_fs05_ss05_seed0,0,True,0.5,1669.9,0,20,16,53.431372549019606,50.66254416961131,51.470588235294116,51.9434628975265,66.41689373297002,0.563808798789978,0.7446168373370993

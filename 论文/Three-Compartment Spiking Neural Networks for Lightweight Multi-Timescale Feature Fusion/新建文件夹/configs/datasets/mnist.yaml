@@ -1,0 +1,12 @@
+dataset:
+  name: mnist
+  root: data/mnist
+  time_steps: 16
+  batch_size: 64
+  eval_batch_size: 128
+  num_workers: 0
+  encoding: poisson
+  flatten: true
+  fallback_to_fake: true
+  fake_train_size: 2048
+  fake_test_size: 512

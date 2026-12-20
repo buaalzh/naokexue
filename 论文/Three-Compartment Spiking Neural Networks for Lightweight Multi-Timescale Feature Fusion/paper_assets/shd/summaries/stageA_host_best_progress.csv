@@ -1,0 +1,2 @@
+epochs_total,best_epoch,best_val_acc,best_test_acc,last_val_acc,last_test_acc,last_train_acc
+40,29,60.90686274509804,54.15194346289753,50.122549019607845,45.67137809187279,62.53405994550409
